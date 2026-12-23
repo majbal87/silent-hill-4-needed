@@ -1,7 +1,7 @@
 # What the Silent Hill 4 decompilation needs besides
 
-The project `silent-hill-4-decomp` writes the program of Silent Hill 4 (PC, Konami, 2004) back as C and proves it with the compiler of that time. This is its second repository: the files
-that it needs for that and that are other people's work. **Nothing here is ours.** The files are Microsoft's and GOG's, and we changed nothing in them. Nobody here can give you any rights to them, and none are given: no
+The project [silent-hill-4-decomp](https://github.com/majbal87/silent-hill-4-decomp) writes the program of Silent Hill 4 (PC, Konami, 2004) back as C and C++ and proves it with the compiler of that time. This is its second repository: the files
+that it needs for that and that are other people's work. **None of these files is ours.** The files are Microsoft's and GOG's, and we changed nothing in them. Nobody here can give you any rights to them, and none are given: no
 license, no permission to pass them on.
 
 **The game is not here:** not its program, no picture, sound, film or text of it. You bring your own copy.
@@ -30,7 +30,8 @@ If a file or `files.tsv` changes, `tools/needed.txt` in the first repository nee
 
 They serve two things in the first repository: the game itself, and its folder `package/`, which holds Konami's five small programs beside the game. Where a table says "`package/`", it means those.
 
-Only the files that are really read: of the big products those that the link takes and those that the compiler opens. Whoever wants to compile something else with them needs the products themselves.
+Of Microsoft's products only the files that are really read: those that the link takes and those that the compiler opens. The seven files of GOG's are read by no tool; they are for starting the game or a
+program built from the sources. Whoever wants to compile something else with them needs the products themselves.
 
 Not here, because they have a home of their own: [wibo](https://github.com/decompals/wibo/releases/tag/1.3.0), which runs the compiler without Windows (release 1.3.0, file `wibo-macos`), and the other free programs
 that the README of the first repository names.
