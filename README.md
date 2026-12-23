@@ -9,9 +9,9 @@ license, no permission to pass them on.
 ## How to use it
 Not by hand. The README of the first repository has the few lines that build the game, under "Build it"; the one that reads this repository is, in the first repository's folder:
 ```
-python3 -I tools/setup.py --fetch --game "<the folder with SILENT HILL 4.exe>"
+python3 -I tools/setup.py --fetch --check --game "<the folder with SILENT HILL 4.exe>"
 ```
-It loads each file from here, compares size and SHA-256, and puts it where the tools look for it. Address and checksum of the list stand there in `tools/needed.txt`.
+It loads each file from here, compares size and SHA-256, and puts it where the tools look for it; then it builds the game and compares it with yours. Address and checksum of the list stand there in `tools/needed.txt`.
 
 [files.tsv](files.tsv) is the same list for programs: path, bytes, sha256, owner, from, needed for, goes to (the place in the first repository). To check a copy of this folder:
 ```
