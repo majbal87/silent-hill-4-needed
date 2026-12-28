@@ -1,0 +1,4 @@
+# The settings of cl.exe 7.0 (13.00.9466) for D3DX8. The library itself was made with 13.00.9176 (front end) and 9178 (back end), which is not on this disk; ours gives the same bytes nearly everywhere.
+# /d2QIftol: the older compiler turned a float into a whole number with the runtime's _ftol, ours does it with _ftol2; this hidden setting of c2.dll brings _ftol back. /GX: for the destructors of tex/
+# /Zl: no names of default libraries in the object, as in the library. /Yc: the headers at the head of a file are compiled beforehand (libs/tools/judge_pc.py puts the name of the last one behind it)
+/O1 /Oi /GX /d2QIftol /Zl /Yc

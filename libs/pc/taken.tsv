@@ -1,0 +1,29 @@
+# Members of Microsoft's libraries that the linker took although nothing of them is in the program: something that it removed afterwards had asked for a name of theirs. For a link from our sources they matter
+# only as far as our sources ask for the same names. By tools/link/libs.py, take(), the rule by which the linker chooses members; the program itself cannot show it
+# library, member. A third column only where no other member of these lists asks for anything of it: who does
+D3DX8	cd3dxfile.obj
+D3DX8	cd3dxfont.obj
+D3DX8	cd3dxrendertosurface.obj
+D3DX8	cd3dxstack.obj
+D3DX8	d3dx8core.obj
+LIBCMT	_filbuf.obj
+LIBCMT	expand.obj
+LIBCMT	getenv.obj
+LIBCMT	initcoll.obj
+LIBCMT	initctyp.obj
+LIBCMT	input.obj
+LIBCMT	mbschr.obj
+LIBCMT	mbsnbico.obj
+LIBCMT	mbtowc.obj
+LIBCMT	read.obj
+LIBCMT	setenv.obj
+LIBCMT	snprintf.obj
+LIBCMT	sscanf.obj
+LIBCMT	strdup.obj
+LIBCMT	stricmp.obj
+LIBCMT	strnicmp.obj
+LIBCMT	ungetc.obj
+LIBCMT	vsnprint.obj
+LIBCMT	wcslen.obj	dxutil.cpp of the DirectX kit's samples, which the game has
+LIBCMT	wtombenv.obj
+LIBCMT	xtoa.obj

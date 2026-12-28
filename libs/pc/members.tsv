@@ -1,0 +1,287 @@
+# The members of Microsoft's library files that the linker took for the PC program, by library. Made from the library files, pieces.tsv and taken.tsv; for what is done by now ask libs/tools/judge_pc.py
+# bytes: only what the program has of the member. made by: the language and the build of the compiler (the record @comp.id in the object): 9466 is Visual Studio .NET 2002 as released, 9178 the back end of
+# 13.00.9176, ML the assembler, "ML 6 8444" the assembler of Visual C++ 6; the two Intel compilers name themselves in the object, "Version 4.5 00015" and "Special Edition W2.0 000316"
+# source: where the member's source is, as judge_pc.py named it in its last run (its line MEMBER). kit: in the compiler's kit (LIBCMT/from-kit.tsv). Xbox: a file of libs/xbox, unchanged (from-xbox.tsv).
+#   here: a file of libs/pc; behind it what there was on this disk to begin with, where there was something. none: there is none that gives these bytes. Every member with a source is equal in all that the program has of it
+# library, member, functions, bytes of code, pieces of data, bytes of data, made by, source
+LIBCMT	fpinit.obj	2	79	7	28	C 9466	here LIBCMT/fpinit.c (to begin with: Xbox fpinit.c)
+LIBCMT	ftol2.obj	1	117	0	0	ML 9466	Xbox ftol2.asm
+LIBCMT	seccook.obj	2	63	3	20	C 9466	kit seccook.c
+LIBCMT	chkstk.obj	1	61	0	0	ML 9466	kit intel/chkstk.asm
+LIBCMT	ieeemisc.obj	2	175	0	0	C 9466	here LIBCMT/ieeemisc.c (to begin with: Xbox fpclass.c)
+LIBCMT	sprintf.obj	1	88	0	0	C 9466	kit sprintf.c
+LIBCMT	splitpat.obj	1	328	0	0	C 9466	kit splitpat.c
+LIBCMT	chmod.obj	1	65	0	0	C 9466	kit chmod.c
+LIBCMT	delete.obj	1	5	0	0	C++ 9466	kit delete.cpp
+LIBCMT	new.obj	1	14	0	0	C++ 9466	kit new.cpp
+LIBCMT	access.obj	1	70	0	0	C 9466	kit access.c
+LIBCMT	trnsctrl.obj	12	867	0	0	C++ 9466	here LIBCMT/trnsctrl.cpp
+LIBCMT	exsup.obj	6	238	1	16	ML 9466	here LIBCMT/exsup.asm; the Xbox part has another version (exsup.asm)
+LIBCMT	pow.obj	4	650	2	12	ML 9466	here LIBCMT/pow.asm (to begin with: Xbox pow.asm)
+LIBCMT	onexit.obj	4	242	2	16	C 9466	kit onexit.c
+LIBCMT	llmul.obj	1	52	0	0	ML 9466	kit intel/llmul.asm
+LIBCMT	exsup3.obj	3	224	0	0	ML 9466	here LIBCMT/exsup3.asm; the Xbox part has another version (exsup3.asm)
+LIBCMT	lldiv.obj	1	170	0	0	ML 9466	kit intel/lldiv.asm
+LIBCMT	memmove.obj	1	829	0	0	ML 9466	kit intel/memmove.asm
+LIBCMT	throw.obj	1	58	2	36	C++ 9466	here LIBCMT/throw.cpp
+LIBCMT	stdexcpt.obj	5	154	7	95	C++ 9466	here LIBCMT/stdexcpt.cpp
+LIBCMT	typinfo.obj	2	69	7	97	C++ 9466	here LIBCMT/typinfo.cpp
+LIBCMT	printf.obj	1	102	1	12	C 9466	kit printf.c
+LIBCMT	free.obj	1	113	1	12	C 9466	kit free.c
+LIBCMT	malloc.obj	3	185	1	12	C 9466	kit malloc.c
+LIBCMT	rand.obj	1	34	0	0	C 9466	kit rand.c
+LIBCMT	qsort.obj	2	768	0	0	C 9466	kit qsort.c
+LIBCMT	align.obj	3	163	0	0	C 9466	kit align.c
+LIBCMT	llshl.obj	1	31	0	0	ML 9466	kit intel/llshl.asm
+LIBCMT	acos.obj	1	203	1	8	ML 9466	here LIBCMT/acos.asm (to begin with: Xbox acos.asm)
+LIBCMT	ullshr.obj	1	31	0	0	ML 9466	kit intel/ullshr.asm
+LIBCMT	asin.obj	1	203	1	8	ML 9466	here LIBCMT/asin.asm
+LIBCMT	strncpy.obj	1	292	0	0	ML 9466	kit intel/strncpy.asm
+LIBCMT	wincrt0.obj	3	539	6	32	C 9466	kit wincrt0.c
+LIBCMT	cvt.obj	11	1043	1	6	C 9466	Xbox cvt.c
+LIBCMT	cmiscdat.obj	0	0	1	24	C 9466	kit cmiscdat.c
+LIBCMT	fp8.obj	1	18	0	0	C 9466	kit intel/fp8.c
+LIBCMT	testfdiv.obj	2	105	4	51	C 9466	here LIBCMT/testfdiv.c
+LIBCMT	seccinit.obj	1	86	0	0	C 9466	kit seccinit.c
+LIBCMT	secfail.obj	1	330	11	490	C 9466	kit secfail.c
+LIBCMT	sehprolg.obj	2	76	0	0	ML 9466	Xbox sehprolg.asm
+LIBCMT	ldexp.obj	0	0	0	0	C 9466	here LIBCMT/ldexp.c
+LIBCMT	util.obj	3	319	5	40	C 9466	here LIBCMT/util.c (to begin with: Xbox util.c)
+LIBCMT	fpexcept.obj	7	1739	30	383	C 9466	here LIBCMT/fpexcept.c (to begin with: Xbox fpexcept.c)
+LIBCMT	fpctrl.obj	4	152	2	24	C 9466	here LIBCMT/fpctrl.c (to begin with: Xbox fpctrl.c)
+LIBCMT	_flsbuf.obj	1	281	0	0	C 9466	kit _flsbuf.c
+LIBCMT	output.obj	4	2083	4	111	C 9466	kit output.c
+LIBCMT	mbctype.obj	7	1373	6	280	C 9466	kit mbctype.c
+LIBCMT	mbsnbcpy.obj	1	147	0	0	C 9466	kit mbsnbcpy.c
+LIBCMT	strlen.obj	1	139	0	0	ML 9466	kit intel/strlen.asm
+LIBCMT	dosmap.obj	3	133	1	360	C 9466	kit dosmap.c
+LIBCMT	frame.obj	11	2155	5	76	C++ 9466	here LIBCMT/frame.cpp
+LIBCMT	hooks.obj	2	98	3	28	C++ 9466	here LIBCMT/hooks.cpp
+LIBCMT	tidtable.obj	3	254	1	4	C 9466	kit tidtable.c
+LIBCMT	lowhelpr.obj	1	76	0	0	ML 9466	here LIBCMT/lowhelpr.asm
+LIBCMT	cpu_disp.obj	2	140	2	16	C 9466	here LIBCMT/cpu_disp.c
+LIBCMT	pow_pentium4.obj	1	2896	21	14640	ML 9466	here LIBCMT/pow_pentium4.asm
+LIBCMT	87tran.obj	1	519	7	90	ML 9466	here LIBCMT/87tran.asm (to begin with: Xbox 87tran.asm)
+LIBCMT	87disp.obj	3	458	4	44	ML 9466	here LIBCMT/87disp.asm (to begin with: Xbox 87cdisp.asm)
+LIBCMT	genexcep.obj	2	83	0	0	ML 9466	here LIBCMT/genexcep.asm (to begin with: Xbox 87cerr.asm)
+LIBCMT	common.obj	9	396	9	68	ML 9466	here LIBCMT/common.asm
+LIBCMT	powhlp.obj	2	460	1	8	C 9466	here LIBCMT/powhlp.c (to begin with: Xbox powhlp.c)
+LIBCMT	realloc.obj	1	429	1	12	C 9466	kit realloc.c
+LIBCMT	crt0dat.obj	9	442	20	99	C 9466	kit crt0dat.c
+LIBCMT	msize.obj	1	118	1	12	C 9466	kit msize.c
+LIBCMT	unhandld.obj	3	102	3	12	C++ 9466	here LIBCMT/unhandld.cpp
+LIBCMT	strcat.obj	2	248	0	0	ML 9466	kit intel/strcat.asm
+LIBCMT	mlock.obj	5	355	2	624	C 9466	kit mlock.c
+LIBCMT	strcmp.obj	1	136	0	0	ML 9466	kit intel/strcmp.asm
+LIBCMT	_file.obj	6	353	4	652	C 9466	kit _file.c
+LIBCMT	_sftbuf.obj	2	178	1	8	C 9466	kit _sftbuf.c
+LIBCMT	heapinit.obj	2	107	1	4	C 9466	kit heapinit.c
+LIBCMT	sbheap.obj	7	2851	0	0	C 9466	kit sbheap.c
+LIBCMT	handler.obj	1	27	1	4	C++ 9466	kit handler.cpp
+LIBCMT	_newmode.obj	0	0	1	4	C 9466	kit _newmode.c
+LIBCMT	crt0msg.obj	2	432	21	904	C 9466	kit crt0msg.c
+LIBCMT	winxfltr.obj	1	356	5	136	C 9466	kit winxfltr.c
+LIBCMT	wincmdln.obj	1	105	0	0	C 9466	kit wincmdln.c
+LIBCMT	stdenvp.obj	1	199	0	0	C 9466	kit stdenvp.c
+LIBCMT	stdargv.obj	2	526	1	261	C 9466	kit stdargv.c
+LIBCMT	a_env.obj	1	290	1	4	C 9466	kit a_env.c
+LIBCMT	ioinit.obj	1	510	1	36	C 9466	kit ioinit.c
+LIBCMT	initsect.obj	2	136	6	40	C++ 9466	here LIBCMT/initsect.cpp
+LIBCMT	nlsdata1.obj	0	0	3	12	C 9466	kit nlsdata1.c
+LIBCMT	_ctype.obj	2	116	0	0	C 9466	kit _ctype.c
+LIBCMT	tolower.obj	2	234	0	0	C 9466	kit tolower.c
+LIBCMT	intrncvt.obj	11	938	2	48	C 9466	Xbox intrncvt.c
+LIBCMT	_fptostr.obj	1	119	0	0	C 9466	kit _fptostr.c
+LIBCMT	cfout.obj	2	300	0	0	C 9466	Xbox cfout.c
+LIBCMT	memset.obj	1	96	0	0	ML 9466	kit intel/memset.asm
+LIBCMT	crt0fp.obj	1	9	0	0	C 9466	kit crt0fp.c
+LIBCMT	ieee87.obj	4	360	0	0	C 9466	here LIBCMT/ieee87.c (to begin with: Xbox controlfp.c)
+LIBCMT	crtmbox.obj	1	249	11	128	C 9466	kit crtmbox.c
+LIBCMT	matherr.obj	0	0	1	4	C 9466	here LIBCMT/matherr.c
+LIBCMT	lseek.obj	2	287	1	12	C 9466	kit lseek.c
+LIBCMT	write.obj	2	592	1	12	C 9466	kit write.c
+LIBCMT	_getbuf.obj	1	68	0	0	C 9466	kit _getbuf.c
+LIBCMT	isatty.obj	1	42	0	0	C 9466	kit isatty.c
+LIBCMT	wctomb.obj	2	135	0	0	C 9466	kit wctomb.c
+LIBCMT	ctype.obj	0	0	4	1044	C 9466	kit ctype.c
+LIBCMT	ulldvrm.obj	1	149	0	0	ML 9466	kit intel/ulldvrm.asm
+LIBCMT	nlsdata2.obj	0	0	4	36	C 9466	kit nlsdata2.c
+LIBCMT	a_map.obj	1	956	3	44	C 9466	kit a_map.c
+LIBCMT	a_str.obj	1	442	2	16	C 9466	kit a_str.c
+LIBCMT	validate.obj	3	80	0	0	C++ 9466	here LIBCMT/validate.cpp
+LIBCMT	abort.obj	1	24	0	0	C 9466	kit abort.c
+LIBCMT	calloc.obj	1	187	1	12	C 9466	kit calloc.c
+LIBCMT	setlocal.obj	3	455	11	810	C 9466	kit setlocal.c
+LIBCMT	libm_error.obj	1	660	13	124	C 9466	here LIBCMT/libm_error.c
+LIBCMT	adj_fdiv.obj	22	3467	13	352	ML 9466	here LIBCMT/adj_fdiv.asm
+LIBCMT	87except.obj	1	254	0	0	C 9466	here LIBCMT/87except.c (to begin with: Xbox 87except.c)
+LIBCMT	frnd.obj	1	19	0	0	C 9466	Xbox frnd.c
+LIBCMT	memcpy.obj	1	829	0	0	ML 9466	kit intel/memcpy.asm
+LIBCMT	crt0init.obj	0	0	8	32	C 9466	kit crt0init.c
+LIBCMT	initcrit.obj	2	155	4	67	C 9466	kit initcrit.c
+LIBCMT	closeall.obj	1	155	1	12	C 9466	kit closeall.c
+LIBCMT	fflush.obj	4	361	1	24	C 9466	kit fflush.c
+LIBCMT	resetstk.obj	1	209	0	0	C 9466	kit resetstk.c
+LIBCMT	ismbbyte.obj	2	66	0	0	C 9466	kit ismbbyte.c
+LIBCMT	isctype.obj	1	119	0	0	C 9466	kit isctype.c
+LIBCMT	mantold.obj	5	446	0	0	C 9466	Xbox mantold.c
+LIBCMT	strgtold.obj	1	1082	0	0	C 9466	Xbox strgtold.c
+LIBCMT	x10fout.obj	1	660	4	26	C 9466	Xbox x10fout.c
+LIBCMT	winsig.obj	2	423	6	32	C 9466	kit winsig.c
+LIBCMT	osfinfo.obj	4	341	0	0	C 9466	kit osfinfo.c
+LIBCMT	lseeki64.obj	1	131	0	0	C 9466	kit lseeki64.c
+LIBCMT	convrtcp.obj	2	536	1	12	C 9466	kit convrtcp.c
+LIBCMT	strftime.obj	0	0	44	447	C 9466	kit strftime.c
+LIBCMT	lconv.obj	0	0	4	57	C 9466	kit lconv.c
+LIBCMT	inittime.obj	1	400	1	4	C 9466	kit inittime.c
+LIBCMT	initnum.obj	1	95	0	0	C 9466	kit initnum.c
+LIBCMT	initmon.obj	1	217	1	4	C 9466	kit initmon.c
+LIBCMT	strcspn.obj	1	70	0	0	ML 9466	kit intel/strcspn.asm
+LIBCMT	getqloc.obj	0	0	9	36	C 9466	kit getqloc.c
+LIBCMT	memcmp.obj	1	184	0	0	ML 9466	kit intel/memcmp.asm
+LIBCMT	nlsdata3.obj	0	0	1	36	C 9466	kit nlsdata3.c
+LIBCMT	strncmp.obj	1	57	0	0	ML 9466	kit intel/strncmp.asm
+LIBCMT	strpbrk.obj	1	64	0	0	ML 9466	kit intel/strpbrk.asm
+LIBCMT	fclose.obj	2	157	1	12	C 9466	kit fclose.c
+LIBCMT	commit.obj	1	188	1	12	C 9466	kit commit.c
+LIBCMT	tenpow.obj	2	708	0	0	C 9466	here LIBCMT/tenpow.c (to begin with: Xbox tenpow.c)
+LIBCMT	atox.obj	1	136	0	0	C 9466	kit atox.c
+LIBCMT	timeset.obj	0	0	8	213	C 9466	kit timeset.c
+LIBCMT	tzset.obj	0	0	6	208	C 9466	kit tzset.c
+LIBCMT	_stricmp.obj	1	78	0	0	ML 9466	kit intel/_stricmp.asm
+LIBCMT	inithelp.obj	0	0	1	8	C 9466	kit inithelp.c
+LIBCMT	close.obj	2	286	1	12	C 9466	kit close.c
+LIBCMT	_freebuf.obj	1	43	0	0	C 9466	kit _freebuf.c
+LIBCMT	constpow.obj	0	0	2	700	C 9466	here LIBCMT/constpow.c (to begin with: Xbox tenpow.c)
+LIBCMT	days.obj	0	0	2	104	C 9466	kit days.c
+LIBCMT	w_loc.obj	0	0	1	4	C 9466	kit w_loc.c
+LIBCMT	a_loc.obj	0	0	1	4	C 9466	kit a_loc.c
+LIBCMT	_strnicm.obj	1	97	0	0	ML 9466	kit intel/_strnicm.asm
+LIBCMT	a_cmp.obj	0	0	1	4	C 9466	kit a_cmp.c
+LIBCMT	strchr.obj	2	206	0	0	ML 9466	kit intel/strchr.asm
+LIBCMT	ehprolog.obj	1	31	0	0	ML 9466	here LIBCMT/ehprolog.asm
+LIBCMT	ehvecdtr.obj	2	190	2	24	C++ 9466	here LIBCMT/ehvecdtr.cpp
+LIBCMT	ehvecctr.obj	1	98	1	12	C++ 9466	here LIBCMT/ehvecctr.cpp
+LIBCMT	longjmp.obj	1	121	0	0	ML 9466	here LIBCMT/longjmp.asm; the Xbox part has another version (longjmp.asm)
+LIBCMT	setjmp3.obj	1	123	0	0	ML 9466	here LIBCMT/setjmp3.asm; the Xbox part has another version (setjmp3.asm)
+LIBCMT	ftol.obj	1	39	0	0	ML 9466	here LIBCMT/ftol.asm
+LIBCMT	floor_pentium4.obj	2	289	5	80	ML 9466	here LIBCMT/floor_pentium4.asm
+LIBCMT	purevirt.obj	1	9	0	0	C 9466	kit purevirt.c
+LIBCMT	ulldiv.obj	1	104	0	0	ML 9466	kit intel/ulldiv.asm
+LIBCMT	sehsupp.obj	1	66	1	12	C 9466	here LIBCMT/sehsupp.c
+LIBCMT	floor.obj	1	209	1	4	C 9466	here LIBCMT/floor.c (to begin with: Xbox floor.c)
+LIBCMT	_filbuf.obj	0	0	0	0	C 9466	kit _filbuf.c
+LIBCMT	expand.obj	0	0	0	0	C 9466	kit expand.c
+LIBCMT	getenv.obj	0	0	0	0	C 9466	kit getenv.c
+LIBCMT	initcoll.obj	0	0	0	0	C 9466	kit initcoll.c
+LIBCMT	initctyp.obj	0	0	0	0	C 9466	kit initctyp.c
+LIBCMT	input.obj	0	0	0	0	C 9466	kit input.c
+LIBCMT	mbschr.obj	0	0	0	0	C 9466	kit mbschr.c
+LIBCMT	mbsnbico.obj	0	0	0	0	C 9466	kit mbsnbico.c
+LIBCMT	mbtowc.obj	0	0	0	0	C 9466	kit mbtowc.c
+LIBCMT	read.obj	0	0	0	0	C 9466	kit read.c
+LIBCMT	setenv.obj	0	0	0	0	C 9466	kit setenv.c
+LIBCMT	snprintf.obj	0	0	0	0	C 9466	kit snprintf.c
+LIBCMT	sscanf.obj	0	0	0	0	C 9466	kit sscanf.c
+LIBCMT	strdup.obj	0	0	0	0	C 9466	kit strdup.c
+LIBCMT	stricmp.obj	0	0	0	0	C 9466	kit stricmp.c
+LIBCMT	strnicmp.obj	0	0	0	0	C 9466	kit strnicmp.c
+LIBCMT	ungetc.obj	0	0	0	0	C 9466	kit ungetc.c
+LIBCMT	vsnprint.obj	0	0	0	0	C 9466	kit vsnprint.c
+LIBCMT	wcslen.obj	0	0	0	0	C 9466	kit wcslen.c
+LIBCMT	wtombenv.obj	0	0	0	0	C 9466	kit wtombenv.c
+LIBCMT	xtoa.obj	0	0	0	0	C 9466	kit xtoa.c
+D3DX8	d3dx8tex.obj	6	581	3	1592	C++ 9178	here D3DX8/tex/d3dx8tex.cpp (to begin with: Xbox tex/d3dx8tex.cpp)
+D3DX8	d3dxmath.obj	125	13623	5	472	C++ 9178	here D3DX8/math/d3dxmath.cpp; the Xbox part has one function
+D3DX8	d3dx8dbg.obj	1	144	5	40	C++ 9178	here D3DX8/tex/d3dx8dbg.cpp
+D3DX8	cd3dximage.obj	18	7372	9	1433	C++ 9178	here D3DX8/tex/cd3dximage.cpp (to begin with: Xbox tex/cd3dximage.cpp)
+D3DX8	cd3dxblt.obj	44	14836	21	432	C++ 9178	here D3DX8/tex/cd3dxblt.cpp (to begin with: Xbox tex/cd3dxblt.cpp)
+D3DX8	cd3dxlock.obj	4	1169	0	0	C++ 9178	here D3DX8/tex/cd3dxlock.cpp
+D3DX8	cd3dxcodec.obj	125	21523	70	1428	C++ 9178	here D3DX8/tex/cd3dxcodec.cpp (to begin with: Xbox tex/cd3dxcodec.cpp)
+D3DX8	cd3dxresource.obj	4	200	0	0	C++ 9178	here D3DX8/tex/cd3dxresource.cpp
+D3DX8	cpudetect.obj	8	914	10	156	C++ 9178	here D3DX8/math/cpudetect.cpp
+D3DX8	cd3dxsprite.obj	0	0	0	0	C++ 9178	here D3DX8/core/cd3dxsprite.cpp
+D3DX8	cd3dxrendertoenvmap.obj	0	0	0	0	C++ 9178	here D3DX8/core/cd3dxrendertoenvmap.cpp
+D3DX8	cd3dxassembler.obj	0	0	20	4996	C++ 9178	here D3DX8/asm/cd3dxassembler.cpp; its tables are made from a grammar by libs/tools/yacc_tables.py
+D3DX8	jdapimin.obj	6	988	0	0	C++ 9178	public jpeg-6a; Xbox jpeg/jdapimin.cpp
+D3DX8	jdapistd.obj	3	494	0	0	C++ 9178	public jpeg-6a; Xbox jpeg/jdapistd.cpp
+D3DX8	jdmarker.obj	17	5863	0	0	C++ 9178	public jpeg-6a; Xbox jpeg/jdmarker.cpp
+D3DX8	jerror.obj	5	320	121	4801	C++ 9178	public jpeg-6a; Xbox jpeg/jerror.cpp
+D3DX8	pngerror.obj	6	286	1	16	C++ 9178	public libpng; Xbox png/pngerror.cpp
+D3DX8	pngread.obj	7	2094	23	439	C++ 9178	here D3DX8/png/pngread.cpp (to begin with: public libpng, Xbox png/pngread.cpp)
+D3DX8	pngget.obj	8	517	1	50	C++ 9178	public libpng; Xbox png/pngget.cpp
+D3DX8	pngtrans.obj	7	390	0	0	C++ 9178	here D3DX8/png/pngtrans.cpp (to begin with: public libpng, Xbox png/pngtrans.cpp)
+D3DX8	pngrtran.obj	14	5559	7	114	C++ 9178	here D3DX8/png/pngrtran.cpp (to begin with: public libpng, Xbox png/pngrtran.cpp)
+D3DX8	pngset.obj	6	379	2	71	C++ 9178	public libpng; Xbox png/pngset.cpp
+D3DX8	pngrio.obj	2	103	3	142	C++ 9178	public libpng; Xbox png/pngrio.cpp
+D3DX8	png.obj	7	299	1	8	C++ 9178	public libpng; Xbox png/png.cpp
+D3DX8	init.obj	0	0	2	32	C 9178	here D3DX8/core/init.c
+D3DX8	dxtn.obj	18	7092	18	300	C++ 9178	here D3DX8/tex/dxtn.cpp (to begin with: Xbox tex/dxtn.cpp)
+D3DX8	ssefasttable.obj	1	272	0	0	Intel C++ 4.5	none that gives these bytes: made by Intel's compiler. Written, and proven by behaviour, in libs/pc-by-behaviour/D3DX8/ssefasttable.cpp
+D3DX8	ssefasttable2.obj	1	272	0	0	Intel C++ W2.0	none that gives these bytes: made by Intel's compiler. Written, and proven by behaviour, in libs/pc-by-behaviour/D3DX8/ssefasttable2.cpp
+D3DX8	d3dxmathx3d.obj	2	763	38	314	C++ 9178	here D3DX8/math/d3dxmathx3d.cpp
+D3DX8	d3dxmathx86.obj	9	1176	3	4104	C++ 9178	here D3DX8/math/d3dxmathx86.cpp
+D3DX8	cd3dxtext.obj	0	0	1	4	C++ 9178	here D3DX8/text/cd3dxtext.cpp
+D3DX8	cd3dxbuffer.obj	0	0	0	0	C++ 9178	here D3DX8/core/cd3dxbuffer.cpp
+D3DX8	jutils.obj	6	222	3	577	C++ 9178	here D3DX8/jpeg/jutils.cpp (to begin with: public jpeg-6a, Xbox jpeg/jutils.cpp)
+D3DX8	jdinput.obj	8	1305	0	0	C++ 9178	public jpeg-6a; Xbox jpeg/jdinput.cpp
+D3DX8	jmemmgr.obj	15	2601	2	16	C++ 9178	public jpeg-6a; Xbox jpeg/jmemmgr.cpp
+D3DX8	jcomapi.obj	4	117	0	0	C++ 9178	public jpeg-6a; Xbox jpeg/jcomapi.cpp
+D3DX8	jdmaster.obj	7	1530	0	0	C++ 9178	public jpeg-6a; Xbox jpeg/jdmaster.cpp
+D3DX8	inflate.obj	5	1248	5	107	C++ 9178	public zlib; Xbox zlib/inflate.cpp
+D3DX8	pngmem.obj	6	242	1	14	C++ 9178	here D3DX8/png/pngmem.cpp (to begin with: public libpng, Xbox png/pngmem.cpp)
+D3DX8	pngrutil.obj	17	4872	49	1214	C++ 9178	public libpng; Xbox png/pngrutil.cpp
+D3DX8	crc32.obj	1	265	1	1024	C++ 9178	public zlib; Xbox zlib/crc32.cpp
+D3DX8	d3dxmathsse.obj	32	4224	47	704	Intel C++ 4.5	none that gives these bytes: made by Intel's compiler. Written, and proven by behaviour, in libs/pc-by-behaviour/D3DX8/d3dxmathsse.cpp
+D3DX8	d3dxquatsse.obj	7	912	19	224	Intel C++ 4.5	none that gives these bytes: made by Intel's compiler. Written, and proven by behaviour, in libs/pc-by-behaviour/D3DX8/d3dxquatsse.cpp
+D3DX8	d3dxmathsse2.obj	28	3280	31	480	Intel C++ W2.0	none that gives these bytes: made by Intel's compiler. Written, and proven by behaviour, in libs/pc-by-behaviour/D3DX8/d3dxmathsse2.cpp
+D3DX8	d3dxquatsse2.obj	3	496	17	192	Intel C++ W2.0	none that gives these bytes: made by Intel's compiler. Written, and proven by behaviour, in libs/pc-by-behaviour/D3DX8/d3dxquatsse2.cpp
+D3DX8	x3d_quat.obj	14	5482	1	8	C++ 9178	here D3DX8/math/x3d_quat.cpp
+D3DX8	x3d_matx.obj	22	15792	0	0	C++ 9178	here D3DX8/math/x3d_matx.cpp
+D3DX8	x3d_vec3.obj	12	2750	0	0	C++ 9178	here D3DX8/math/x3d_vec3.cpp
+D3DX8	x3d_vec2.obj	7	705	0	0	C++ 9178	here D3DX8/math/x3d_vec2.cpp
+D3DX8	x3d_vec4.obj	6	1066	0	0	C++ 9178	here D3DX8/math/x3d_vec4.cpp
+D3DX8	x3d_plane.obj	5	711	0	0	C++ 9178	here D3DX8/math/x3d_plane.cpp
+D3DX8	jmemnobs.obj	4	47	0	0	C++ 9178	here D3DX8/jpeg/jmemnobs.cpp (to begin with: public jpeg-6a, Xbox jpeg/jmemnobs.cpp)
+D3DX8	jdmainct.obj	9	1553	0	0	C++ 9178	public jpeg-6a; Xbox jpeg/jdmainct.cpp
+D3DX8	jdcoefct.obj	10	3172	0	0	C++ 9178	public jpeg-6a; Xbox jpeg/jdcoefct.cpp
+D3DX8	jdhuff.obj	7	2322	4	232	C++ 9178	here D3DX8/jpeg/jdhuff.cpp (to begin with: public jpeg-6a, Xbox jpeg/jdhuff.cpp)
+D3DX8	jdphuff.obj	7	3029	2	128	C++ 9178	public jpeg-6a; Xbox jpeg/jdphuff.cpp
+D3DX8	jddctmgr.obj	2	555	2	192	C++ 9178	public jpeg-6a; Xbox jpeg/jddctmgr.cpp
+D3DX8	jdpostct.obj	5	682	0	0	C++ 9178	public jpeg-6a; Xbox jpeg/jdpostct.cpp
+D3DX8	jdsample.obj	10	1533	0	0	C++ 9178	public jpeg-6a; Xbox jpeg/jdsample.cpp
+D3DX8	jdcolor.obj	7	1771	7	56	C++ 9178	here D3DX8/jpeg/jdcolor.cpp (to begin with: public jpeg-6a, Xbox jpeg/jdcolor.cpp)
+D3DX8	jdmerge.obj	7	1357	0	0	C++ 9178	public jpeg-6a; Xbox jpeg/jdmerge.cpp
+D3DX8	jquant2.obj	15	4115	0	0	C++ 9178	public jpeg-6a; Xbox jpeg/jquant2.cpp
+D3DX8	jquant1.obj	13	2566	2	268	C++ 9178	public jpeg-6a; Xbox jpeg/jquant1.cpp
+D3DX8	infblock.obj	4	2247	5	186	C++ 9178	here D3DX8/zlib/infblock.cpp (to begin with: public zlib, Xbox zlib/infblock.cpp)
+D3DX8	adler32.obj	1	281	0	0	C++ 9178	public zlib; Xbox zlib/adler32.cpp
+D3DX8	zutil.obj	1	16	8	140	C++ 9178	here D3DX8/zlib/zutil.cpp (to begin with: public zlib, Xbox zlib/zutil.cpp)
+D3DX8	d3dxtrigsse.obj	1	496	93	1504	Intel C++ 4.5	none that gives these bytes: made by Intel's compiler. Written, and proven by behaviour, in libs/pc-by-behaviour/D3DX8/d3dxtrigsse.cpp
+D3DX8	d3dxtrigsse2.obj	2	576	80	1312	Intel C++ W2.0	none that gives these bytes: made by Intel's compiler. Written, and proven by behaviour, in libs/pc-by-behaviour/D3DX8/d3dxtrigsse2.cpp
+D3DX8	math.obj	19	3256	61	344	ML 6 8444	here D3DX8/math/math.asm
+D3DX8	jidctred.obj	3	1296	0	0	C++ 9178	public jpeg-6a; Xbox jpeg/jidctred.cpp
+D3DX8	jidctint.obj	1	76	0	0	C++ 9178	public jpeg-6a; Xbox jpeg/jidctint.cpp
+D3DX8	jidctfst.obj	1	76	0	0	C++ 9178	public jpeg-6a; Xbox jpeg/jidctfst.cpp
+D3DX8	jidctflt.obj	1	993	3	12	C++ 9178	public jpeg-6a; Xbox jpeg/jidctflt.cpp
+D3DX8	infcodes.obj	3	1449	2	50	C++ 9178	here D3DX8/zlib/infcodes.cpp (to begin with: public zlib, Xbox zlib/infcodes.cpp)
+D3DX8	inftrees.obj	4	1334	15	5085	C++ 9178	here D3DX8/zlib/inftrees.cpp (to begin with: public zlib, Xbox zlib/inftrees.cpp)
+D3DX8	infutil.obj	1	277	1	68	C++ 9178	public zlib; Xbox zlib/infutil.cpp
+D3DX8	piint.obj	1	1122	15	60	C++ 9178	here D3DX8/jpeg/piint.cpp (to begin with: Xbox jpeg/piint.cpp)
+D3DX8	miint.obj	1	1720	25	200	C++ 9178	Xbox jpeg/miint.cpp
+D3DX8	pifst.obj	1	859	4	16	C++ 9178	here D3DX8/jpeg/pifst.cpp (to begin with: Xbox jpeg/pifst.cpp)
+D3DX8	mifst.obj	1	3539	5	40	C++ 9178	Xbox jpeg/mifst.cpp
+D3DX8	inffast.obj	1	693	0	0	C++ 9178	here D3DX8/zlib/inffast.cpp (to begin with: public zlib, Xbox zlib/inffast.cpp)
+D3DX8	cd3dxfile.obj	0	0	0	0	C++ 9178	here D3DX8/tex/cd3dxfile.cpp
+D3DX8	cd3dxfont.obj	0	0	0	0	C++ 9178	here D3DX8/core/cd3dxfont.cpp
+D3DX8	cd3dxrendertosurface.obj	0	0	0	0	C++ 9178	here D3DX8/core/cd3dxrendertosurface.cpp
+D3DX8	cd3dxstack.obj	0	0	0	0	C++ 9178	here D3DX8/core/cd3dxstack.cpp
+D3DX8	d3dx8core.obj	0	0	0	0	C++ 9178	here D3DX8/core/d3dx8core.cpp
+DINPUT8	dilib4.obj	0	0	3	3140	C 9178	here DINPUT8/dilib4.c
+DINPUT8	dilib5.obj	0	0	3	692	C 9178	here DINPUT8/dilib5.c
+DINPUT8	dilib2.obj	0	0	3	4612	C 9178	here DINPUT8/dilib2.c
+DXGUID	dxguid.obj	0	0	19	304	C++ 9178	here DXGUID/dxguid.cpp; out of the headers of the SDK
+STRMIIDS	strmiids.obj	0	0	31	496	C 9178	here STRMIIDS/strmiids.c
+UUID	unknwn_i.obj	0	0	1	16	C 9178	here UUID/unknwn_i.c
+UUID	objidl_i.obj	0	0	1	16	C 9178	here UUID/objidl_i.c
+UUID	cguid_i.obj	0	0	1	16	C 9178	here UUID/cguid_i.c

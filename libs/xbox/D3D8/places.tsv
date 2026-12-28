@@ -1,0 +1,331 @@
+# What stands where in the program. Read by libs/tools/judge.py, which says what the columns mean: name in the object file, address, kind, and for a static name its file
+?SwapSaveState@D3D@@YGXPAUSwapSavedState@1@@Z	0x17f160	function	present.cpp
+?SwapFirstFlip@D3D@@YGXPAVCDevice@1@@Z	0x17f240	function	present.cpp
+?SwapSetState@D3D@@YGXXZ	0x17f360	function	present.cpp
+?SwapRestoreState@D3D@@YGXPAUSwapSavedState@1@@Z	0x17f480	function	present.cpp
+?SwapSaveSurfaces@D3D@@YGXPAVCDevice@1@@Z	0x17f600	function	present.cpp
+?SwapRestoreSurfaces@D3D@@YGXPAVCDevice@1@@Z	0x17f690	function	present.cpp
+?SwapCopyBlt@D3D@@YGXPAVCDevice@1@@Z	0x17f700	function	present.cpp
+?SwapCopy@D3D@@YGXPAVCDevice@1@K@Z	0x17f880	function	present.cpp
+?SwapFlip@D3D@@YGXPAVCDevice@1@@Z	0x17fa70	function	present.cpp
+?SwapFinish@D3D@@YGXPAVCDevice@1@@Z	0x17fb80	function	present.cpp
+_D3DDevice_Swap@4	0x17fbc0	function
+?CopyFiltered@D3D@@YGXPAUD3DSurface@@PAUD3DBaseTexture@@M@Z	0x17fcb0	function
+_D3DDevice_Clear@24	0x17fd70	function
+_D3DDevice_GetDeviceCaps@4	0x180170	function
+_D3DDevice_SetTransform@8	0x180190	function
+_D3DDevice_KickPushBuffer@0	0x1802c0	function
+_D3DDevice_BlockUntilVerticalBlank@0	0x1802d0	function
+_D3DDevice_SetFlickerFilter@4	0x180300	function
+_D3DDevice_SetSoftDisplayFilter@4	0x180350	function
+?GetRefreshRate@CMiniport@D3D@@QAEKXZ	0x1803b0	function
+?GetPitch@PixelJar@D3D@@YGKPAUD3DPixelContainer@@@Z	0x180400	function
+?GetSlice@PixelJar@D3D@@YGKPAUD3DPixelContainer@@@Z	0x180470	function
+_D3DDevice_GetDisplayMode@4	0x1804f0	function
+_D3DDevice_Reset@4	0x1805c0	function
+_D3DDevice_SetRenderTarget@8	0x180670	function
+_D3DDevice_GetBackBuffer2@4	0x1808f0	function
+_D3DDevice_SetViewport@4	0x180cb0	function
+_D3DDevice_SetTexture@8	0x180ee0	function
+_D3DDevice_GetDisplayFieldStatus@4	0x1811e0	function
+_D3DDevice_SetRenderStateNotInline@8	0x181b80	function
+_D3D_UpdateProjectionViewportTransform@0	0x181d10	function
+_D3DDevice_SetRenderState_LineWidth@4	0x182070	function
+_D3DDevice_SetRenderState_Dxt1NoiseEnable@4	0x1820e0	function
+_D3DDevice_SetTextureStageStateNotInline@12	0x1825c0	function
+?CommonSetViewport@D3D@@YIPCKPAVCDevice@1@PCK@Z	0x182720	function
+?CommonSetControl0@D3D@@YIPCKPAVCDevice@1@PCK@Z	0x182910	function
+?InternalAddRefSurface@D3D@@YGXPAUD3DSurface@@@Z	0x1834b0	function
+_D3DResource_AddRef@4	0x1834f0	function
+_D3DResource_Release@4	0x183530	function
+?InternalReleaseSurface@D3D@@YGXPAUD3DSurface@@@Z	0x1836b0	function
+_D3DDevice_SetPixelShader@4	0x183770	function
+?ShadowVertexShaderState@D3D@@YGXPAUVertexShader@1@K@Z	0x183ab0	function
+_D3DDevice_LoadVertexShader@8	0x184270	function
+?LoadVertexShaderProgram@D3D@@YGXPBKK@Z	0x184490	function
+?CommonSetPassthroughProgram@D3D@@YIXPAVCDevice@1@@Z	0x1844d0	function
+_D3DDevice_SetVertexData2f@12	0x184d40	function
+_D3DDevice_Begin@4	0x184d80	function
+_D3DDevice_End@0	0x184dc0	function
+?FirstFlip@CMiniport@D3D@@QAEXXZ	0x185512	function
+?KickOff@CDevice@D3D@@QAEXXZ	0x185ef0	function
+?SetFence@D3D@@YGKK@Z	0x186010	function
+?BlockOnTime@D3D@@YGXKH@Z	0x1860d0	function
+_D3DDevice_MakeSpace@0	0x186380	function
+_D3DDevice_BeginStateBig@4	0x186390	function
+?KickOffAndWaitForIdle@D3D@@YGXXZ	0x1863e0	function
+?FloatToLong@D3D@@YGJM@Z	0x1864c0	function
+?SetState@D3D@@YGXXZ	0x187ba0	function
+?CaptureBeforeSwap@D3D@@YGXXZ	0x187f50	function
+?CaptureAfterSwap@D3D@@YGXXZ	0x188380	function
+?IsCompressedD3DFORMAT@D3D@@YG_NK@Z	0x1889c0	function
+?CalcTilePitch@D3D@@YGKKK@Z	0x188a10	function
+?GetSurfaceFormat@PixelJar@D3D@@YGKPAUD3DPixelContainer@@0@Z	0x188a50	function
+?GetDepthBufferScale@PixelJar@D3D@@YGXPAUD3DPixelContainer@@PAM@Z	0x188b70	function
+?FreeFrameBuffers@CDevice@D3D@@QAEXXZ	0x189e90	function
+?InitializeFrameBuffers@CDevice@D3D@@QAEJPAUD3DPRESENT_PARAMETERS@@@Z	0x189fc0	function
+?GetPresentFlagsFromAvInfo@CMiniport@D3D@@SGKK@Z	0x18abdc	function
+?SetVideoMode@CMiniport@D3D@@QAEJKKKKW4D3DFORMAT@@KK@Z	0x18acb4	function
+?IsFlipPending@CMiniport@D3D@@QAEHXZ	0x18af20	function
+?g_AntiAliasedTextureStates@D3D@@3QBKB	0x18d8b8	data
+?g_AntiAliasedRenderStates@D3D@@3QBKB	0x18d910	data
+?g_SwapVertexShader@D3D@@3QBKB	0x18d9b0	data
+?g_TextureFormat@D3D@@3QBEB	0x18d9d0	data
+?g_TilePitches@D3D@@3QBKB	0x18da40	data
+?g_TransformDirtyTable@D3D@@3QBKB	0x18daa8	data
+?g_SoftDisplayFilterValue@D3D@@3HA	0x18f0f4	data
+?g_FlickerFilterValue@D3D@@3KA	0x18f0f8	data
+?g_SoftDisplayFilterSet@D3D@@3HA	0x18f0fc	data
+?g_FlickerFilterSet@D3D@@3HA	0x18f100	data
+_D3D__DirtyFlags	0x18fd28	data
+_D3D__TextureState	0x18fd30	data
+_D3D__RenderState	0x18ff30	data
+_D3D__pDevice	0x1901c8	data
+_D3DDevice_GetDirect3D@4	0x180160	function
+_D3DDevice_BlockUntilIdle@0	0x1802b0	function
+_D3DDevice_CopyRects@20	0x180940	function
+?CommonSetMultiSampleModeAndScale@D3D@@YIXPAVCDevice@1@PBUD3DVIEWPORT8@@@Z	0x182a40	function
+?g_FullViewport@D3D@@3UD3DVIEWPORT8@@B	0x18da14	data
+?g_DeviceCaps@D3D@@3UD3DCAPS8@1@A	0x32ed70	data
+?KELVIN_BORDER@D3D@@3MB	0x18da2c	data
+?KELVIN_CAPS_GUARD_BAND_LEFT@D3D@@3MB	0x18da30	data
+?KELVIN_CAPS_GUARD_BAND_TOP@D3D@@3MB	0x18da34	data
+?KELVIN_CAPS_GUARD_BAND_RIGHT@D3D@@3MB	0x18da38	data
+?KELVIN_CAPS_GUARD_BAND_BOTTOM@D3D@@3MB	0x18da3c	data
+?ReserveInstMem@CMiniport@D3D@@QAEKK@Z	0x184f7c	function
+?InitGammaRamp@CMiniport@D3D@@QAEXK@Z	0x184f8f	function
+?BindToChannel@CMiniport@D3D@@QAEHPAUOBJECTINFO@2@@Z	0x185032	function
+?GetAddressInfo@CMiniport@D3D@@QAEXPAXPAPAXPAKH@Z	0x1851ed	function
+?CreateCtxDmaObject@CMiniport@D3D@@QAEHKKPAXKPAUOBJECTINFO@2@@Z	0x185247	function
+?CreateGrObject@CMiniport@D3D@@QAEHKKPAUOBJECTINFO@2@@Z	0x185316	function
+?MapToLinearD3DFORMAT@D3D@@YG?AW4D3DFORMAT@@W42@@Z	0x188900	function
+?EncodeFormat@PixelJar@D3D@@YGKKKKKW4D3DFORMAT@@KHHPAK1@Z	0x1890c0	function
+?GetDisplayCapabilities@CMiniport@D3D@@SGKXZ	0x18ac1c	function
+?GetTableForCurrentAvInfo@D3D@@YGPBUDISPLAYMODE@1@XZ	0x18ac3b	function
+?VBlank@CMiniport@D3D@@QAEKXZ	0x18b150	function
+?ServiceGrInterrupt@CMiniport@D3D@@QAEKXZ	0x18b6c0	function
+?InitializeSurface@D3D@@YGXPAUD3DSurface@@KKPAX@Z	0x18ba40	function
+?HalVideoControlInit@CMiniport@D3D@@QAEXXZ	0x18bde4	function
+?HalGrControlInit@CMiniport@D3D@@QAEXXZ	0x18be1a	function
+?HalGrIdle@CMiniport@D3D@@QAEXXZ	0x18bebb	function
+?HalGrUnloadChannelContext@CMiniport@D3D@@QAEXK@Z	0x18befa	function
+?HalFifoContextSwitch@CMiniport@D3D@@QAEXK@Z	0x18bf33	function
+?HalDacLoad@CMiniport@D3D@@QAEXXZ	0x18c130	function
+?HalFifoHashAdd@CMiniport@D3D@@QAEXKKKKK@Z	0x18c2cf	function
+?HalGrInitObjectContext@CMiniport@D3D@@QAEXKK@Z	0x18c308	function
+?HalGrInit3d@CMiniport@D3D@@QAEXXZ	0x18c37d	function
+?HalFifoControlLoad@CMiniport@D3D@@QAEXXZ	0x18ce7f	function
+?CombinerInput@D3D@@YGKKKK@Z	0x18d180	function	combiner.cpp
+?UpdateCombiners@D3D@@YGKPAVCDevice@1@K@Z	0x18d220	function
+?g_DisplayModes@D3D@@3QBUDISPLAYMODE@1@B	0x18e640	data
+?g_AvInfo@D3D@@3KA	0x18fd18	data
+?g_Device@D3D@@3VCDevice@1@A	0x1901d0	data
+_D3D_SetTileNoWait@8	0x181220	function
+_XMemAlloc@8	0x174707	function
+?Log2@D3D@@YIKK@Z	0x1888f0	function
+?GetColorBits@D3D@@YGKK@Z	0x1889e0	function
+?GetLevelSize@PixelJar@D3D@@YGXPAUD3DPixelContainer@@IPAI1111@Z	0x188be0	function
+?Get2DSurfaceDesc@PixelJar@D3D@@YGXPAUD3DPixelContainer@@IPAUD3DSURFACE_DESC@@@Z	0x188d30	function
+?FindSurface@PixelJar@D3D@@YGXPAUD3DPixelContainer@@KIPAK1111@Z	0x188df0	function
+?Lock2DSurface@PixelJar@D3D@@YGXPAUD3DPixelContainer@@KIPAUD3DLOCKED_RECT@@PBURECT@@K@Z	0x189020	function
+_D3DResource_GetType@4	0x183580	function
+_D3D_BlockOnResource@4	0x186400	function
+?CreateSurfaceOfTexture@D3D@@YGPAUD3DSurface@@KKPAUD3DBaseTexture@@K@Z	0x18b9e0	function
+_D3DSurface_GetDesc@8	0x18ba70	function
+_D3DSurface_LockRect@16	0x18ba90	function
+?TransformVector@D3D@@YGXPAUD3DVECTOR@@PBU2@MPBUD3DMATRIX@@@Z	0x189390	function
+?MatrixProduct4x4@D3D@@YGXPAUD3DMATRIX@@PBU2@1@Z	0x1893f0	function
+?SpecularParameters@D3D@@YGXMPAM0@Z	0x1894f0	function
+?InverseSqrt@D3D@@YGMM@Z	0x1895c0	function
+?Normalize@D3D@@YGXPAUD3DVECTOR@@@Z	0x189620	function
+?Exp@D3D@@YGMM@Z	0x1864d0	function
+?Log@D3D@@YGMM@Z	0x186530	function
+?InvertMatrix@D3D@@YGKPAUD3DMATRIX@@PBU2@H@Z	0x189670	function
+?LN_64@D3D@@3MB	0x18e360	data
+?INVERSE_LN_2@D3D@@3MB	0x18e364	data
+?g_SpecularSlope@D3D@@3QBMB	0x18e368	data
+?g_SpecularBias@D3D@@3QBMB	0x18e3e8	data
+?g_InverseSqrtSlope@D3D@@3MA	0x32ef08	data
+?g_InverseSqrtStart@D3D@@3MA	0x32ef0c	data
+?OpenChannel@CMiniport@D3D@@QAEHKPAXPAUOBJECTINFO@2@KPAPAX@Z	0x184fcf	function
+?MapRegisters@CMiniport@D3D@@QAEHXZ	0x185066	function
+?ReadChipInfo@CMiniport@D3D@@QAEHXZ	0x185091	function
+?InitEngines@CMiniport@D3D@@QAEHXZ	0x1850d2	function
+?LoadEngines@CMiniport@D3D@@QAEHXZ	0x185155	function
+?StopFifo@CMiniport@D3D@@QAEXPAK@Z	0x1853a6	function
+?GetTimer@CMiniport@D3D@@QAE_KXZ	0x185411	function
+?EnableTimerInterrupt@CMiniport@D3D@@QAEXH@Z	0x185426	function
+?SetTimerAlarm@CMiniport@D3D@@QAEX_KH@Z	0x185444	function
+?InitHardware@CMiniport@D3D@@QAEHXZ	0x185559	function
+?SetTile@CMiniport@D3D@@QAEHKKKKKKK@Z	0x1856bb	function
+?ClearTile@CMiniport@D3D@@QAEHKK@Z	0x1858a9	function
+?ShutdownEngines@CMiniport@D3D@@QAEXXZ	0x18596b	function
+?ServiceFifoInterrupt@CMiniport@D3D@@QAEKXZ	0x18b770	function
+?HalMcControlInit@CMiniport@D3D@@QAEXXZ	0x18bab0	function
+?HalFbControlInit@CMiniport@D3D@@QAEXXZ	0x18bc17	function
+?HalDacControlInit@CMiniport@D3D@@QAEXXZ	0x18bd15	function
+?HalFifoControlInit@CMiniport@D3D@@QAEXXZ	0x18be4a	function
+?HalFifoOpenChannel@CMiniport@D3D@@QAEXKKKPAUOBJECTINFO@2@@Z	0x18c142	function
+?HalGrLoadChannelContext@CMiniport@D3D@@QAEXK@Z	0x18cd5c	function
+?HalGrControlLoad@CMiniport@D3D@@QAEXXZ	0x18cf00	function
+?ServiceInterrupt@D3D@@YGEPAUKINTERRUPT@@PAX@Z	0x18af50	function
+?ServiceDpc@D3D@@YGXPAUKDPC@@PAX11@Z	0x18b900	function
+?ShutdownNotification@D3D@@YGXPAUHAL_SHUTDOWN_REGISTRATION@@@Z	0x18b390	function
+_D3DDevice_SetRenderState_PSTextureModes@4	0x181b20	function
+_D3DDevice_SetRenderState_EdgeAntiAlias@4	0x181e50	function
+_D3DDevice_SetRenderState_ShadowFunc@4	0x181e90	function
+_D3DDevice_SetRenderState_FrontFace@4	0x181f90	function
+_D3DDevice_SetRenderState_NormalizeNormals@4	0x181fd0	function
+_D3DDevice_SetRenderState_ZBias@4	0x182160	function
+_D3DDevice_SetRenderState_LogicOp@4	0x1821e0	function
+_D3DDevice_SetRenderState_BackFillMode@4	0x182290	function
+_D3DDevice_SetRenderState_TwoSidedLighting@4	0x1822f0	function
+_D3DDevice_SetTextureState_TexCoordIndex@8	0x1823c0	function
+_D3DDevice_SetTextureState_BumpEnv@12	0x1824d0	function
+_D3DDevice_SetTextureState_BorderColor@8	0x182540	function
+_D3DDevice_SetTextureState_ColorKeyColor@8	0x182580	function
+?CommonSetDebugRegisters@D3D@@YGXXZ	0x182970	function
+_D3DDevice_SetRenderState_YuvEnable@4	0x182f40	function
+_D3DDevice_SetRenderState_OcclusionCullEnable@4	0x182f70	function
+_D3DDevice_SetRenderState_RopZCmpAlwaysRead@4	0x183050	function
+_D3DDevice_SetRenderState_RopZRead@4	0x183070	function
+_D3DDevice_SetRenderState_DoNotCullUncompressed@4	0x183090	function
+_D3DDevice_SetRenderState_MultiSampleMode@4	0x1830b0	function
+_D3DDevice_SetRenderState_MultiSampleRenderTargetMode@4	0x1830e0	function
+_D3DDevice_SetRenderState_MultiSampleMask@4	0x183190	function
+_D3DDevice_SetRenderState_SampleAlpha@4	0x1831e0	function
+?GetViewportOffsetAndScale@D3D@@YGXPAM0@Z	0x181be0	function
+?CommonSetPassthroughCombiners@D3D@@YIPCKPAVCDevice@1@PCK@Z	0x1826b0	function
+?g_SuperSampleLODBiasTable@D3D@@3QBMB	0x18defc	data
+?g_RenderStateTable@D3D@@3QBQ6GXK@ZB	0x18df18	data
+?g_TextureStateDirty@D3D@@3QBKB	0x1fc830	data
+?g_RenderStateDirty@D3D@@3QBKB	0x1fc888	data
+?g_SimpleRenderState@D3D@@3QBKB	0x1fc938	data
+?FreePrivateData@D3D@@YGXPAUD3DResource@@@Z	0x183380	function
+?IsResourceSetInDevice@D3D@@YGHPAUD3DResource@@@Z	0x183470	function
+?g_pPrivateData@D3D@@3PAUPrivateData@1@A	0x192670	data
+_XMemFree@8	0x1747a7	function
+_D3D_DestroyResource@4	0x1833d0	function
+?HalDacSetStart@CMiniport@D3D@@QAEXK@Z	0x1892b5	function
+?HalDacLoadGammaRamp@CMiniport@D3D@@QAEXPBUD3DGAMMARAMP@@@Z	0x189337	function
+?ReadClock@CMiniport@D3D@@QAEKXZ	0x18af40	function
+?ShowDueFlips@CMiniport@D3D@@QAEKXZ	0x18b070	function
+?ServiceTimerInterrupt@CMiniport@D3D@@QAEKXZ	0x18b260	function
+?ReportError@D3D@@YGXKKKK@Z	0x18b400	function	interrupt.cpp
+?ServiceSoftwareMethod@CMiniport@D3D@@QAEXK@Z	0x18b450	function
+?DebugPrint@D3D@@YAXPBDZZ	0x18d7e0	function
+?FinishPushRuns@D3D@@YGXPAUPUSHRUN@1@@Z	0x18d820	function
+?FlushWriteBuffer@D3D@@YGXXZ	0x185ec0	function
+_g_ShownOffset	0x1929b0	data	interrupt.cpp
+_DbgPrint	0x178278	function
+__vsnprintf	0x17842d	function
+_D3DDevice_SetVertexShader@4	0x1845c0	function
+_D3DDevice_SelectVertexShader@8	0x1842d0	function
+?TranslateFvf@D3D@@YGXPAUVertexShader@1@K@Z	0x183970	function
+?g_SelectedFixedFunctionShader@D3D@@3UVertexShader@1@A	0x192850	data
+_D3DDevice_EnableOverlay@4	0x184730	function
+?CopyToPusher@D3D@@YGXPAKPBKK@Z	0x1847a0	function
+_D3DDevice_DrawVerticesUP@16	0x184830	function
+_D3DDevice_DrawIndexedVerticesUP@20	0x1849a0	function
+_D3DDevice_DrawIndexedVertices@12	0x184ae0	function
+_D3DDevice_CreateIndexBuffer2@4	0x184e10	function
+_D3DDevice_CreateVertexBuffer2@4	0x184e50	function
+_D3DVertexBuffer_Lock2@8	0x184ea0	function
+_D3DDevice_CreatePalette2@4	0x184ef0	function
+_D3DPalette_Lock2@8	0x184f50	function
+_D3DPalette_GetSize@4	0x184f70	function
+?g_PaletteBytes@D3D@@3QBKB	0x18e258	data
+?BlockOnNonSurfaceResource@D3D@@YGXPAUD3DResource@@@Z	0x186480	function
+?SetStateVB@CDevice@D3D@@QAEXK@Z	0x187c20	function
+?SetStateUP@CDevice@D3D@@QAEXXZ	0x187dc0	function
+?InitializePushBuffer@CDevice@D3D@@QAEJXZ	0x185bf0	function
+?FreePushBuffer@CDevice@D3D@@QAEXXZ	0x185c90	function
+?GetReadAddress@CDevice@D3D@@QAEKXZ	0x185dc0	function
+?KickOffAndWait@CDevice@D3D@@QAEXXZ	0x185fa0	function
+?PushProgram@D3D@@YGPAKPAKPBKK@Z	0x183b60	function
+?SetSlotsFromDeclaration@D3D@@YGXPAUVertexShader@1@PBKH@Z	0x183bd0	function
+?PushDeclarationConstants@D3D@@YGKPBKPAK@Z	0x183d70	function
+?PushMatrix@D3D@@YGPCKPCKKPBUD3DMATRIX@@@Z	0x185b80	function
+?g_Unread18df90@D3D@@3MB	0x18df90	data
+?g_TypeSize@D3D@@3QBEB	0x18df94	data
+?g_TypeCount@D3D@@3QBEB	0x18df9c	data
+?g_IdentityMatrix@D3D@@3UD3DMATRIX@@B	0x18dfa8	data
+?g_FixedFunctionConstants@D3D@@3QBMB	0x18dfe8	data
+?g_PassthroughProgramFogW@D3D@@3QBKB	0x18e018	data
+?g_PassthroughProgramFogZ@D3D@@3QBKB	0x18e0d8	data
+?g_PassthroughProgram@D3D@@3QBKB	0x18e188	data
+?g_TexCoordSize@D3D@@3QBKB	0x18e248	data
+?g_VertexShaderConstants@D3D@@3PAY03MA	0x18f110	data
+?g_Stream@D3D@@3PAUStream@1@A	0x192678	data
+@D3DDevice_SetVertexShaderConstantNotInlineFast@12	0x1840c0	function
+?ShortDelay@D3D@@YGXXZ	0x185b30	function
+?DistanceToMark@D3D@@YIKPAVCDevice@1@PAUPUSHMARK@1@K@Z	0x185b50	function
+?FindMark@D3D@@YGPAUPUSHMARK@1@K@Z	0x185cc0	function	pusher.cpp
+?GetReadPointer@D3D@@YGKPAVCDevice@1@H@Z	0x185e40	function
+_D3D_MakeRequestedSpace@8	0x186240	function
+?g_KickOffSize@D3D@@3KA	0x1929a8	data
+?g_PushBufferSize@D3D@@3KA	0x1929ac	data
+?g_NoChip@D3D@@3HA	0x18fd20	data
+_D3DDevice_IsBusy@0	0x1811b0	function
+?g_NoChannel@D3D@@3PAKA	0x18fd10	data
+_D3DDevice_SetScissors@12	0x181300	function
+?DebugGet@D3D@@YAJKPAK@Z	0x181650	function
+_Direct3DCreate8@4	0x1818a0	function
+_D3D__IndexData	0x18fd24	data
+_D3DDevice_SetScreenSpaceOffset@8	0x181600	function
+?g_AdapterIdentifier@D3D@@3UD3DADAPTER_IDENTIFIER8@@B	0x18dad0	data
+?Init@CDevice@D3D@@QAEJPAUD3DPRESENT_PARAMETERS@@@Z	0x18a560	function
+?UnInit@CDevice@D3D@@QAEXXZ	0x18aa30	function
+?InitializeKelvin@D3D@@YGXXZ	0x189bc0	function	dxgcreate.cpp
+?InitializeObjects@D3D@@YGXXZ	0x189cb0	function	dxgcreate.cpp
+?InitializeStates@D3D@@YGXXZ	0x189dc0	function	dxgcreate.cpp
+?g_PassthroughShader@D3D@@3UVertexShader@1@A	0x192738	data
+?g_NvBase@D3D@@3PAXA	0x18fd1c	data
+?g_InitialTextureStates@D3D@@3QBEB	0x18e468	data
+?g_InitialRenderStates@D3D@@3QBKB	0x18e488	data
+?g_MethodNames@D3D@@3QBUMETHODNAME@1@B	0x18ef98	data
+?InitializeCaptureTexture@D3D@@YGXKKKPAUD3DSurface@@PAXK@Z	0x187f00	function
+?CapturePicture@D3D@@YGXXZ	0x188000	function
+_g_CaptureTicksPerPicture	0x192968	data	capture.cpp
+_g_CaptureLastTicks	0x192970	data	capture.cpp
+_g_CaptureIoStatus	0x192978	data	capture.cpp
+_g_CaptureFilmNextPlace	0x192980	data	capture.cpp
+_g_CapturePictureNumber	0x192988	data	capture.cpp
+_g_CaptureFile	0x19298c	data	capture.cpp
+_g_CaptureGameInterval	0x192990	data	capture.cpp
+_g_CaptureFilmWantedFlags	0x192994	data	capture.cpp
+_g_CaptureBytes	0x192998	data	capture.cpp
+_g_CaptureVersionKind	0x19299c	data	capture.cpp
+_g_CaptureRequestWord3	0x1929a0	data	capture.cpp
+_g_CaptureWord2	0x1929a4	data	capture.cpp
+_g_CaptureFileName	0x32ef00	data	capture.cpp
+_GetDiskFreeSpaceExA@16	0x17245d	function
+_GetLastError@0	0x173df5	function
+_WaitForSingleObject@8	0x173d93	function
+_Sleep@4	0x173da5	function
+_QueryPerformanceFrequency@4	0x1722c1	function
+_SetFilePointerEx@20	0x172ea7	function
+_SetEndOfFile@4	0x172d29	function
+_sprintf	0x178491	function
+_QueryPerformanceCounter@4	0x1722b0	function
+_g_CaptureFilePath	0x32eed0	data	capture.cpp
+?GetColorMaterial@D3D@@YGKXZ	0x186540	function
+?LazySetPointParams@D3D@@YGXPAVCDevice@1@@Z	0x1865e0	function
+?LazySetShaderStageProgram@D3D@@YGXPAVCDevice@1@@Z	0x186750	function
+?LazySetTextureState@D3D@@YGXPAVCDevice@1@K@Z	0x186ad0	function
+?LazySetFog@D3D@@YGXPAVCDevice@1@@Z	0x186cc0	function
+?LazySetTextureTransform@D3D@@YGXPAVCDevice@1@@Z	0x186ea0	function
+?SetLightColors@D3D@@YGPCKPCKPAULIGHT@1@KK@Z	0x187260	function	lazystate.cpp
+?SetMaterialColors@D3D@@YGPCKPCKK@Z	0x187350	function	lazystate.cpp
+?SetMaterialPower@D3D@@YGPCKPCK@Z	0x187510	function	lazystate.cpp
+?LazySetLights@D3D@@YGXPAVCDevice@1@K@Z	0x187650	function
+?LazySetTransform@D3D@@YGXPAVCDevice@1@K@Z	0x1879a0	function
+?g_VertexSlotMap@D3D@@3PAY0BA@EA	0x32ee44	data
+?g_MinFilter@D3D@@3QAY02$$CBKA	0x18e268	data
+# ---- globals.cpp: three tables that nothing reads
+?g_UnreadOnes@@3PAMA	0x32ee70	data
+?g_UnreadColorScales@@3PAMA	0x32ee80	data
+?g_UnreadNibbles@@3PAKA	0x32ee90	data
+# ---- lazystate.cpp: two numbers with a name of their own
+?g_MaxPointSize@D3D@@3MB	0x18e280	data
+?g_FogScaleWithoutRange@D3D@@3MB	0x18e284	data

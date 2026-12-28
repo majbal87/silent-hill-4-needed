@@ -1,0 +1,14 @@
+# Where functions or tables end otherwise than functions.tsv or the judge can see: address, bytes, kind, reason. Read by libs/tools/judge.py
+0x1abf4a	704	function	inflate_fast ends with its ret at 0x1ac209; then 6 bytes of filler (cc) up to the first text of the section, "read error", at 0x1ac210
+0x3301c8	68	data	inflate_mask has 17 numbers in zlib's source (one for each count of bits, 0 to 16); the last, 0xffff, stands at 0x330208. What the 8 bytes behind it are is not known
+0x1ad8bc	8	data	png_sig is the 8 bytes of the mark at the beginning of every PNG file, ended by the zeros behind it; what the 260 zeros up to 0x1ad9c8 belong to is not known
+0x19c7fc	27	function	error_exit of libjpeg: functions.tsv has it and the next function as one; its end is the int 3 behind the call of exit
+0x19c817	49	function	emit_message of libjpeg, the second part of that one
+0x32f088	8	data	mask_highd is one 64-bit number. Behind it stands 0x00ffffff00ffffff, const_invert of the PC kit's library, which only its two routines for pictures with alpha use; they are not in the program
+0x1ae4c0	64	data	extend_offset has 16 numbers in libjpeg; behind it stand the two tables that nothing reads (see jpeg/jdhuff.cpp)
+0x1ae500	52	data	twoexpnminusone: 13 numbers, then oneminustwoexpn begins with 0 at 0x1ae534 (the same distances as in jdhuff.obj of the PC kit's d3dx8.lib)
+0x1ad598	22	data	the first text of the list of messages, "Bogus message code %d", ends with its 0; behind it stands png_libpng_ver of pngread.cpp at 0x1ad5b0
+0x196339	28	function	d3dx_jpeg_error_exit: functions.tsv has it and the next as one; longjmp and pop esi, and no ret, because longjmp never comes back
+0x196355	29	function	d3dx_jpeg_output_message, the second part of that one
+0x32f090	8	data	const_invert is one 64-bit number; z_errmsg of zlib follows, which nothing in the program reads
+0x20e9c6	1	data	the empty text "" of z_errmsg; the linker puts the next text behind it without a gap

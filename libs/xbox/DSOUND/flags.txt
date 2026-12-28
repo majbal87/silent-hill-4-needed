@@ -1,0 +1,3 @@
+# The settings of cl.exe 7.1 for this library, one line. /O1 /Oi: found by trial. /Gz: a function without a word about it is __stdcall (the reference has it so).
+# Tried on 175 matching functions: /Ob1 and /G6 change nothing; /O2, /arch:SSE, /GX and /Oy- lose most or some of them
+/O1 /Oi /Gz

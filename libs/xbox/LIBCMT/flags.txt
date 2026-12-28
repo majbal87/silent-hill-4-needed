@@ -1,0 +1,2 @@
+# The settings of cl.exe 7.1 for this library, one line. Found by trial
+/O1 /Oi

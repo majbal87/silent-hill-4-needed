@@ -1,0 +1,18 @@
+# address, bytes, function or data, reason. Read by libs/tools/judge.py
+0x1bb6b4	18	data	the wave format of the silent voices is 18 bytes long (tWAVEFORMATEX); behind it stand two zeros and a table of 16-bit numbers that nothing leads to directly
+0x1ce018	32	data	m_aflShortReverbInputFactor is 4 by 2 numbers; behind it stands m_aflShortReverbFeedbackDelay, which nothing uses (the reference has both tables, in this order)
+0x1ce048	32	data	m_aflLongReverbInputDelay is 2 by 4 numbers; behind it stands m_dwSamplesPerSec, which the compiler wrote into the instructions
+0x1ce068	4	data	m_dwSamplesPerSec is one number, 24000; behind it another file's table begins
+0x1cddc0	48	data	DirectSoundI3DL2ListenerPreset_Default has the twelve numbers of DSI3DL2LISTENER, and the program copies twelve; behind it begins DirectSoundDefault3DListener with its size, 0x40
+0x1cde30	36	data	DirectSoundDefaultI3DL2Buffer has the nine numbers of DSI3DL2BUFFER, and the program copies nine; behind it 4 zeros and DirectSoundDefault3DBuffer with its size, 0x4c
+0x1cdea4	8	data	DSMIXBINS is a number and a pointer; behind it stands DirectSoundRequiredMixBins_3D, of which only the pointer is used
+0x1cdf64	16	data	two pairs, as the number 2 of DirectSoundDefaultMixBins_Stereo says; behind it another file's table begins
+0x1bb6c8	32	data	g_anImaIndexStep: 16 numbers of 2 bytes, as the public IMA ADPCM format has them; g_anImaStep follows, which nothing leads to
+0x1ce0b0	4	data	m_dwRefCount is one number: 0x1b0c29 and 0x1b0c4e count it up and down; behind it stand 3, 2, 9 and 0, to which nothing leads
+0x1bb54f	306	function	the last function of the library's code; behind it stands filler up to 0x1bb688, where its constants begin with m_wfxMixDest (1, 1, 48000 ...)
+0x1ce078	4	data	the number of samples that 0x1ba5b6 works out at its first call; behind it another file's (ac97.cpp) constants begin, to which nothing leads
+0x1ce07c	4	data	g_pbAc97Codec is one address, fec00000; behind it stands the next one
+0x1ce080	4	data	g_pbAc97Controller is one address, fec00100; behind it stands a wave format (1, 2, 48000, 192000, 4, 16, 0)
+0x1ce098	8	data	g_adwChannelRegisters is two numbers, 0x10 and 0x70, for the two channels; behind it stands g_dwAc97BufferSize, which the compiler wrote into the instructions
+0x1ce0b4	4	data	one number: .XTLID has the next one at 0x1ce0b8 by itself
+0x1ce0b8	4	data	one number, as the one in front of it; the 9 behind it is not in .XTLID

@@ -1,0 +1,32 @@
+# Where functions.tsv divides the code otherwise than the compiler, and where tables end: address, bytes, kind, reason (libs/tools/judge.py)
+0x178ea0	829	function	_memmove: one routine with jump tables in it; functions.tsv begins new functions at labels behind the tables
+0x178f60	0	function	no function: a label of _memmove
+0x1790e8	0	function	no function: a label of _memmove
+0x17913c	0	function	no function: a label of _memmove
+0x17f0f6	6	function	_RtlUnwind@16: one jump; behind it only filler and the notes for the debugger
+0x20f4d8	12	data	the exception table of __rt_probe_read4: one entry of 12 bytes; behind it zeros
+0x20fe48	12	data	the exception table of __close: one entry of 12 bytes; the notes for the debugger ("RSDS") follow
+0x33020c	4	data	_fltused: a number; _ldused follows, which nothing in the program uses
+0x330280	8	data	_d_max: a double; _d_min follows, which nothing in the program uses
+0x3303ca	8	data	half: a double; the table for exp follows, which nothing in this program uses
+0x3307c8	360	data	errtable: 45 lines, as the loop in _dosmaperr at 0x17bd88 counts; behind it zeros up to the next line of 16
+0x330dd8	348	data	_pow10neg: 29 powers like _pow10pos; behind it only zeros to the end of what the file holds
+0x33094c	4	data	__decimal_point: "." with its zero, filled up to 4; __decimal_point_length follows
+0x330a20	120	data	_XcptActTab: ten lines of 12 bytes; _First_FPE_Indx follows
+0x330a98	4	data	a number
+0x330a9c	4	data	a number
+0x330aa0	4	data	a number: the 120 bytes of _XcptActTab
+0x330940	4	data	_pctype: an address; _pwctype follows
+0x20f4e8	768	data	__newctype: 384 numbers; _wctype follows, to which only the variable _pwctype leads
+0x20feb0	4	data	__xc_a: the 0 in front of a list; the entries behind it come from the game and other libraries
+0x330f38	24	data	offsetsFromUTF8 has 6 numbers, one for each length of a UTF-8 letter; bytesFromUTF8 follows, which nothing leads to
+0x330f50	256	data	bytesFromUTF8 has one entry for each byte; the single numbers of the same source follow
+0x331050	4	data	kReplacementCharacter: one number; the next one of convertutf.c follows
+0x331054	4	data	kMaximumUCS2: one number; the next one of convertutf.c follows
+0x331058	4	data	kMaximumUTF16: one number; the next one of convertutf.c follows
+0x33105c	4	data	halfShift: one number; the next one of convertutf.c follows
+0x331060	4	data	halfBase: one number; the next one of convertutf.c follows
+0x331064	4	data	halfMask: one number; the next one of convertutf.c follows
+0x331068	4	data	kSurrogateHighStart: one number; the next one of convertutf.c follows
+0x33106c	4	data	kSurrogateLowStart: one number; behind it stands ffffffff, the last bytes of the program's variables with a value, of which nothing is known
+0x331070	4	data	the last number that .data has in the file (its contents end at 0x331074); behind it begins the memory without values

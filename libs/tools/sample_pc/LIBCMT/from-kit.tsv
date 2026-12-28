@@ -1,0 +1,16 @@
+# The members of libcmt.lib in the PC program whose source ships with Visual Studio .NET 2002 (Vc7/crt/src). It is Microsoft's and is not copied into this repository: judge_pc.py and a build compile it
+# from where it lies in the owner's own kit. The settings are those of the runtime's makefile and makefile.sub for libcmt.lib, the release build with BLD_ASM=1, with two differences that touch the
+# records for the debugger only: -Z7 for -Zi (records in the object, no .pdb), and -nologo, -c, -WX and -Fd left out
+# lines: settings, a word, the settings | member, its name, the source seen from crt/src, the word for its settings, equal or not equal (the judge checks it) | none, a member, what Microsoft made it from, its bytes in the program
+settings	c	-Zelp8 -W3 -GFy -DWIN32 -GB -Gi- -GS -Zc:wchar_t -Zc:forScope -DWIN32_LEAN_AND_MEAN -DNOSERVICE -D_MBCS -D_MB_MAP_DIRECT -D_CRTBLD -DWINHEAP -D_RTC -D_MT -O1 -Z7 -Wp64
+settings	cpp	-Zelp8 -W3 -GFy -DWIN32 -GB -Gi- -GS -Zc:wchar_t -Zc:forScope -DWIN32_LEAN_AND_MEAN -DNOSERVICE -D_MBCS -D_MB_MAP_DIRECT -D_CRTBLD -DWINHEAP -D_RTC -D_MT -O1 -Z7 -Wp64 -GR -GX -d1Binl
+settings	asm	-Cx -Zm -DQUIET -D?QUIET -Di386 -D_WIN32 -DWIN32 -D_MBCS -D_MB_MAP_DIRECT -D_CRTBLD -DWINHEAP -D_RTC -D_MT -Zi
+# No source of these ships. 47 come ready-made from Microsoft's folder crt/prebuild (exceptions, conversion of numbers, mathematics), 6 are objects that the makefile copies out of crt/src/intel/mt_lib. (And ldexp.obj, of which nothing stays in the program)
+# They are written by us: put <member>.c, .cpp or .asm into this folder and take the line out
+member	a_loc.obj	a_loc.c	c	equal
+member	delete.obj	delete.cpp	cpp	equal
+member	onexit.obj	onexit.c	c	equal
+member	rand.obj	rand.c	c	equal
+member	strlen.obj	intel/strlen.asm	asm	equal
+member	tolower.obj	tolower.c	c	equal
+member	ulldiv.obj	intel/ulldiv.asm	asm	equal

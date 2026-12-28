@@ -1,0 +1,310 @@
+# What stands where in the program. Read by libs/tools/judge.py, which says what the columns mean: name in the object file, address, kind, and for a static name its file
+# Names: the open table of the numbers in .XTLID (the program has only the numbers), an open set of byte patterns, and the reference (libs/README.md) for some functions that neither of the two has. Which name came by which of the first two: work/xbox/libnames.tsv; what they are: libs/README.md, "Names"
+_WaitForSingleObjectEx@12	0x173cfd	function
+_WaitForSingleObject@8	0x173d93	function
+_GetLastError@0	0x173df5	function
+_SetLastError@4	0x173e1d	function
+_XapiSetLastNTError@4	0x173e4b	function
+_GetOverlappedResult@16	0x173e62	function
+_LocalFree@4	0x175b5e	function
+_RtlFreeHeap@12	0x177886	function
+_XapiProcessHeap	0xfb9354	data
+__tls_index	0xf98c74	data
+# numbers: where a thread finds its own variables (fs:[4]), and how far into them the error number lies
+__tls_array	0x4	number
+_XapiLastErrorCode	0x8	number
+# the first stretch of functions, 0x172251 to 0x17330d
+_XGetLanguage@0	0x172251	function
+_OutputDebugStringA@4	0x17227e	function
+_QueryPerformanceCounter@4	0x1722b0	function
+_QueryPerformanceFrequency@4	0x1722c1	function
+_CloseHandle@4	0x1722d5	function
+_XLaunchNewImageA@8	0x1722f3	function
+_XWriteTitleInfoNoReboot@24	0x172335	function
+_XWriteTitleInfoAndRebootA@20	0x172416	function
+_GetDiskFreeSpaceExA@16	0x17245d	function
+_XapiSelectCachePartition@12	0x172551	function
+_XMountUtilityDrive@4	0x17279c	function
+_XGetDiskClusterSizeA@4	0x1728a1	function
+_XGetDiskSectorSizeA@4	0x172940	function
+_CreateFileA@28	0x1729db	function
+_ReadFile@20	0x172b66	function
+_WriteFile@20	0x172c53	function
+_SetEndOfFile@4	0x172d29	function
+_SetFilePointer@16	0x172dad	function
+_SetFilePointerEx@20	0x172ea7	function
+_FlushFileBuffers@4	0x172f6f	function
+_GetFileSizeEx@8	0x172f96	function
+_GetFileSize@8	0x172fd4	function
+_DeleteFileA@4	0x17300f	function
+_lstrcpynA@12	0x1746a2	function
+_XapiLaunchNewImage@16	0x1743bc	function
+__snprintf	0x179466	function
+__allmul	0x179200	function
+_XapiLaunchRoutineTableBegin	0x20fef8	data
+_XapiLaunchRoutineTableEnd	0x20fefc	data
+_g_DDosDevicePrefix	0x20e9c8	data	launch.c
+_g_szDVDDevicePrefix	0x20e9d0	data	launch.c
+_g_cchDVDDevicePrefix	0x20e9e0	data	launch.c
+_XapiFormatFATVolumeEx@8	0x174e8e	function
+_XapiValidateDiskPartitionEx@8	0x1747c1	function
+_memmove	0x178ea0	function
+_XapiHardDisk	0x20eafc	data
+_g_iCacheDBIndex	0x32e808	data
+_WDrive	0x32e7f8	data	pathmisc.c
+_XDrive	0x32e800	data	pathmisc.c
+_ZDrive	0x20eacc	data	pathmisc.c
+_NDrive	0x20ead4	data	pathmisc.c
+_CacheDriveFormat	0x20eadc	data	pathmisc.c
+_g_cszSaveMetaFileName	0x20e9ec	data	pathmisc.c
+_g_cchSaveMetaFileName	0x20e9fc	data	pathmisc.c
+_g_cszTitleMetaFileName	0x20ea00	data	pathmisc.c
+_g_cchTitleMetaFileName	0x20ea10	data	pathmisc.c
+_g_cszTitleImageFileName	0x20ea14	data	pathmisc.c
+_g_cchTitleImageFileName	0x20ea24	data	pathmisc.c
+_g_cszSaveImageFileName	0x20ea28	data	pathmisc.c
+_g_cchSaveImageFileName	0x20ea38	data	pathmisc.c
+_g_cszContentMetaFileName	0x20ea3c	data	pathmisc.c
+_g_cchContentMetaFileName	0x20ea50	data	pathmisc.c
+_g_cszNameTag	0x20ea54	data	pathmisc.c
+_g_cszTitleNameTag	0x20ea60	data	pathmisc.c
+_g_cszStar	0x20ea74	data	pathmisc.c
+_g_cchStar	0x20ea78	data	pathmisc.c
+_g_cszContentStar	0x20ea7c	data	pathmisc.c
+_g_cchContentStar	0x20ea84	data	pathmisc.c
+_g_cszContentDirectory	0x20ea88	data	pathmisc.c
+_g_cchContentDirectory	0x20ea8c	data	pathmisc.c
+_g_cszDefaultTag	0x20ea90	data	pathmisc.c
+_g_cszCRLF	0x20eaa4	data	pathmisc.c
+_g_cszNoCopyTrue	0x20eaac	data	pathmisc.c
+_g_chEqual	0x20eac4	data	pathmisc.c
+_g_chUnicodeSignature	0x20eac8	data	pathmisc.c
+_ExQueryNonVolatileSetting@20	0x17825a	function
+_XQueryValue@20	0x175476	function
+_XapiFormatTimeOut@8	0x175498	function
+_XGetAVPack@0	0x1754c6	function
+_XGetParentalControlSetting@0	0x175c2c	function
+_XPhysicalAlloc@16	0x173c87	function
+_XPhysicalAllocEx@20	0x173cca	function
+_XPhysicalFree@4	0x173cf7	function
+_SleepEx@8	0x173d41	function
+_Sleep@4	0x173da5	function
+_XGetAudioFlags@0	0x173db3	function
+_HexDigitToChar@4	0x17309d	function
+_XapiSaveGameHashEncode@12	0x1730b1	function
+_XapiValidateAndSkipUnicodeSignature@8	0x173143	function
+_XapiFindValueInMetaFile@16	0x17318b	function
+_XapiFillInSaveGameData@12	0x17330e	function
+_XapiVerifyGameName@8	0x17340f	function
+_XapiTouchDirectoryTimestamp@4	0x17348f	function
+_XCreateSaveGame@24	0x1734eb	function
+_XFindFirstSaveGame@8	0x17374e	function
+_XFindNextSaveGame@8	0x173858	function
+_XFindClose@4	0x17389f	function
+_XMemAlloc@8	0x174707	function
+_XMemFree@8	0x1747a7	function
+_CreateDirectoryA@8	0x1751b2	function
+_RemoveDirectoryA@4	0x17521e	function
+_FindFirstFileA@8	0x175318	function
+_FindNextFileA@8	0x175425	function
+_wcslen	0x178558	function
+_wcscmp	0x17858a	function
+_wcsncpy	0x179535	function
+_wcsstr	0x179572	function
+__snwprintf	0x1795d0	function
+__aullshr	0x1791e0	function
+__aullrem	0x1794c0	function
+_g_cszSaveMetaFileName	0x20eb4c	data	xsaveapi.c
+_g_cchSaveMetaFileName	0x20eb5c	data	xsaveapi.c
+_g_cszTitleMetaFileName	0x20eb60	data	xsaveapi.c
+_g_cchTitleMetaFileName	0x20eb70	data	xsaveapi.c
+_g_cszTitleImageFileName	0x20eb74	data	xsaveapi.c
+_g_cchTitleImageFileName	0x20eb84	data	xsaveapi.c
+_g_cszSaveImageFileName	0x20eb88	data	xsaveapi.c
+_g_cchSaveImageFileName	0x20eb98	data	xsaveapi.c
+_g_cszContentMetaFileName	0x20eb9c	data	xsaveapi.c
+_g_cchContentMetaFileName	0x20ebb0	data	xsaveapi.c
+_g_cszNameTag	0x20ebb4	data	xsaveapi.c
+_g_cszTitleNameTag	0x20ebc0	data	xsaveapi.c
+_g_cszStar	0x20ebd4	data	xsaveapi.c
+_g_cchStar	0x20ebd8	data	xsaveapi.c
+_g_cszContentStar	0x20ebdc	data	xsaveapi.c
+_g_cchContentStar	0x20ebe4	data	xsaveapi.c
+_g_cszContentDirectory	0x20ebe8	data	xsaveapi.c
+_g_cchContentDirectory	0x20ebec	data	xsaveapi.c
+_g_cszDefaultTag	0x20ebf0	data	xsaveapi.c
+_g_cszCRLF	0x20ec04	data	xsaveapi.c
+_g_cszNoCopyTrue	0x20ec0c	data	xsaveapi.c
+_g_chEqual	0x20ec24	data	xsaveapi.c
+_g_chUnicodeSignature	0x20ec28	data	xsaveapi.c
+_RtlpCreateUnCommittedRange@4	0x175c51	function
+_RtlpDestroyUnCommittedRange@8	0x175d71	function
+_RtlpInsertUnCommittedPages@12	0x175d92	function
+_RtlpFindAndCommitPages@16	0x175e25	function
+_RtlpCoalesceFreeBlocks@16	0x175fb0	function
+_RtlpInsertFreeBlock@12	0x176255	function
+_RtlpGetExtraStuffPointer@4	0x17634f	function
+_RtlpGrowBlockInPlace@20	0x17636b	function
+_RtlSizeHeap@12	0x176769	function
+_RtlpInitializeHeapSegment@28	0x176798	function
+_RtlpExtendHeap@8	0x1768b6	function
+_RtlpDeCommitFreeBlock@12	0x176a3d	function
+_RtlCreateHeap@24	0x176ce7	function
+_RtlAllocateHeap@12	0x17710b	function
+_RtlReAllocateHeap@16	0x177a7a	function
+_NtGlobalFlag	0xfb9350	data
+_MmHeapSegmentReserve	0x32ed10	data
+_MmHeapSegmentCommit	0x32ed14	data
+_MmHeapDeCommitTotalFreeThreshold	0x32ed18	data
+_MmHeapDeCommitFreeBlockThreshold	0x32ed1c	data
+@RtlFindFirstSetRightMember@4	0x178220	function
+__SEH_prolog	0x179234	function
+__SEH_epilog	0x17926f	function
+__except_handler3	0x179288	function
+_mainXapiStartup@4	0x173ec7	function
+_mainCRTStartup	0x173f3b	function
+_XapiInitProcess@0	0x174d1f	function
+_XapiBootToDash@12	0x174ca9	function
+_XapiPatchKernel@0	0x1755b3	function
+_CreateThread@24	0x175823	function
+__cinit@0	0x1754ce	function
+__rtinit@0	0x175526	function
+__tls_used	0x20ee50	data
+_XapiTlsSize	0xfb9434	data
+_XcSHAUpdate@12	0x178260	function
+_XcSHAInit@4	0x178266	function
+_XcSHAFinal@8	0x17826c	function
+_XcHMAC@28	0x178272	function
+_DbgPrint	0x178278	function
+_XapiSwapCodeSegment@8	0x178224	function
+_XapiDiskFinished@0	0x1781a8	function
+_XapiDiskNothingNext@8	0x1781c1	function
+_XapiShutdownNotification@4	0x1781c4	function
+_XapiShutdownRegistration	0x32ed20	data
+_XapiDiskIdleEvent	0x32ed30	data
+_XapiOldCodeSegment	0xfb9438	data
+_XapiFormatUpdatePath@12	0x173fad	function
+_XapiReadCertificate@8	0x173ff7	function
+_XapiGetLaunchOrigin@12	0x1740c3	function
+_XapiGetDDrivePath@8	0x174127	function
+_XapiSetLaunchOrigin@8	0x1741b9	function
+_XapiCheckTitleUpdate@16	0x17423a	function
+_XapiLaunchTitleUpdate@0	0x17453d	function
+_XapiReadContentMetaHeader@16	0x175a43	function
+_DDrive	0x32e878	data
+_g_szUtilityLaunchDevice	0x32e810	data	launchx.c
+_g_szUpdateDeviceFormat	0x32e830	data	launchx.c
+__strnicmp	0x179764	function
+_strncpy	0x179640	function
+__chkstk	0x178350	function
+# the functions without an older version to look at, written from the program (signatures, threads, power, content, sections)
+_XapiHmacInit@12	0x1738f5	function
+_XapiHmacUpdate@12	0x173957	function
+_XapiHmacFinal@16	0x17395c	function
+_XapiSignForThisConsole@12	0x1739ce	function
+_XapiKeyedSignatureBegin@8	0x173a43	function
+_XapiKeyedSignatureUpdate@12	0x173ac3	function
+_XapiPlainSignatureUpdate@12	0x173ac3	merged
+_XapiKeyedSignatureEnd@8	0x173add	function
+_XapiPlainSignatureBegin@0	0x173b3f	function
+_XapiPlainSignatureEnd@8	0x173b75	function
+_XCalculateSignatureBeginEx@8	0x173b9f	function
+_XCalculateSignatureBegin@4	0x173be0	function
+_XCalculateSignatureUpdate@12	0x173bf4	function
+_XCalculateSignatureEnd@8	0x173c42	function
+_XapiOnlineSignatureBegin	0xf98bc4	data
+_XapiOnlineSignatureUpdate	0xf98bc8	data
+_XapiOnlineSignatureEnd	0xf98bcc	data
+_XapiProtections	0x32e868	data	xmem.c
+_XapiFindDataFromEntry@8	0x1752ac	function
+_XapiCallThreadNotifyRoutines@4	0x175678	function
+_RaiseException@16	0x1756b0	function
+_XRegisterThreadNotifyRoutine@8	0x175706	function
+_UnhandledExceptionFilter@4	0x17574f	function
+_XapiThreadStartup@8	0x17578b	function
+_GetCurrentThreadId@0	0x175891	function
+_XapiThreadNotifyLock	0x32e8b0	data
+_XapiThreadNotifyList	0x32e8cc	data
+_g_XapiCurrentTopLevelFilter	0xfb9430	data
+_XAutoPowerDownResetTimer@0	0x17589e	function
+_XapiPowerDownDpcRoutine@16	0x1758b9	function
+_XapiInitAutoPowerDown@0	0x1758cb	function
+_XapiPowerDownDpc	0xfb93e0	data
+_XapiPowerDownTimer	0xfb9400	data
+_XapiPowerDownWanted	0xfb9428	data
+_XapiPowerDownUnknown	0xfb942c	data
+_XComputeContentSignatureKey@8	0x17593f	function
+_XapiSignContentMeta@16	0x17595e	function
+_HeapFree@12	0x175b24	function
+_GetProcessHeap@0	0x175b3b	function
+_LocalAlloc@8	0x175b41	function
+_XGetSectionHandleA@4	0x175b7c	function
+_XLoadSectionByHandle@4	0x175be3	function
+_XFreeSectionByHandle@4	0x175c04	function
+_XGetSectionSize@4	0x175c22	function
+_XapiWriteSectionToFile@16	0x174839	function
+_XapiMapLetterToDirectory@24	0x174920	function
+_XapiMapTitleDrives@8	0x174c54	function
+_XapiValidateDiskPartition@4	0x174d0e	function
+_CdDevice	0x32e880	data
+_DataPartition	0x32e888	data
+_TDrive	0x32e890	data
+_TitleData	0x32e898	data
+_UDrive	0x32e8a0	data
+_UserData	0x32e8a8	data
+_sprintf	0x178491	function
+_XapiLimitCodeSegment@0	0x17554f	function
+_g_cszSaveMetaFileName	0x20ed4c	data	xapiinit.c
+_g_cchSaveMetaFileName	0x20ed5c	data	xapiinit.c
+_g_cszTitleMetaFileName	0x20ed60	data	xapiinit.c
+_g_cchTitleMetaFileName	0x20ed70	data	xapiinit.c
+_g_cszTitleImageFileName	0x20ed74	data	xapiinit.c
+_g_cchTitleImageFileName	0x20ed84	data	xapiinit.c
+_g_cszSaveImageFileName	0x20ed88	data	xapiinit.c
+_g_cchSaveImageFileName	0x20ed98	data	xapiinit.c
+_g_cszContentMetaFileName	0x20ed9c	data	xapiinit.c
+_g_cchContentMetaFileName	0x20edb0	data	xapiinit.c
+_g_cszNameTag	0x20edb4	data	xapiinit.c
+_g_cszTitleNameTag	0x20edc0	data	xapiinit.c
+_g_cszStar	0x20edd4	data	xapiinit.c
+_g_cchStar	0x20edd8	data	xapiinit.c
+_g_cszContentStar	0x20eddc	data	xapiinit.c
+_g_cchContentStar	0x20ede4	data	xapiinit.c
+_g_cszContentDirectory	0x20ede8	data	xapiinit.c
+_g_cchContentDirectory	0x20edec	data	xapiinit.c
+_g_cszDefaultTag	0x20edf0	data	xapiinit.c
+_g_cszCRLF	0x20ee04	data	xapiinit.c
+_g_cszNoCopyTrue	0x20ee0c	data	xapiinit.c
+_g_chEqual	0x20ee24	data	xapiinit.c
+_g_chUnicodeSignature	0x20ee28	data	xapiinit.c
+# ---- data that no function of the program uses, and the tables of the linker
+_g_cszSaveMetaFileName	0x20ee74	data	xcontent.c
+_g_cchSaveMetaFileName	0x20ee84	data	xcontent.c
+_g_cszTitleMetaFileName	0x20ee88	data	xcontent.c
+_g_cchTitleMetaFileName	0x20ee98	data	xcontent.c
+_g_cszTitleImageFileName	0x20ee9c	data	xcontent.c
+_g_cchTitleImageFileName	0x20eeac	data	xcontent.c
+_g_cszSaveImageFileName	0x20eeb0	data	xcontent.c
+_g_cchSaveImageFileName	0x20eec0	data	xcontent.c
+_g_cszContentMetaFileName	0x20eec4	data	xcontent.c
+_g_cchContentMetaFileName	0x20eed8	data	xcontent.c
+_g_cszNameTag	0x20eedc	data	xcontent.c
+_g_cszTitleNameTag	0x20eee8	data	xcontent.c
+_g_cszStar	0x20eefc	data	xcontent.c
+_g_cchStar	0x20ef00	data	xcontent.c
+_g_cszContentStar	0x20ef04	data	xcontent.c
+_g_cchContentStar	0x20ef0c	data	xcontent.c
+_g_cszContentDirectory	0x20ef10	data	xcontent.c
+_g_cchContentDirectory	0x20ef14	data	xcontent.c
+_g_cszDefaultTag	0x20ef18	data	xcontent.c
+_g_cszCRLF	0x20ef2c	data	xcontent.c
+_g_cszNoCopyTrue	0x20ef34	data	xcontent.c
+_g_chEqual	0x20ef4c	data	xcontent.c
+_g_chUnicodeSignature	0x20ef50	data	xcontent.c
+_g_szContentPathFormat	0x20ef54	data	xcontent.c
+_WDrive	0x32e8d4	data	xcontent.c
+_YDrive	0x32e860	data	launchx.c
+_g_Unread32e80c	0x32e80c	data
+_g_CharacterKinds	0x32e8e0	data
+_g_UnreadNumbers	0x32ece0	data	charkinds.c
+_g_UnreadNumbers	0x32ed40	data	unread.c

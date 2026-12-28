@@ -1,0 +1,15 @@
+# What stands where in the program. Read by libs/tools/judge.py, which says what the columns mean: name in the object file, address, kind, and for a static name its file
+# names from the list inside the program (.XTLID) and from signatures, see work/xbox/libnames.tsv
+_WaitForSingleObjectEx@12	0x173cfd	function
+_WaitForSingleObject@8	0x173d93	function
+_GetLastError@0	0x173df5	function
+_SetLastError@4	0x173e1d	function
+_XapiSetLastNTError@4	0x173e4b	function
+_GetOverlappedResult@16	0x173e62	function
+_LocalFree@4	0x175b5e	function
+_RtlFreeHeap@12	0x177886	function
+_XapiProcessHeap	0xfb9354	data
+__tls_index	0xf98c74	data
+# numbers: where a thread finds its own variables (fs:[4]), and how far into them the error number lies
+__tls_array	0x4	number
+_XapiLastErrorCode	0x8	number

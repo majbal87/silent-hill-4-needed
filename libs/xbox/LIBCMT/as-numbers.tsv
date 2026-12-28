@@ -1,0 +1,2 @@
+# Bytes of code that stand in the sources as numbers and must: address, bytes, reason. Without a line here such a function does not count (libs/tools/judge.py)
+0x179280	8	the letters VC20XC00 in front of __except_handler3, by which debuggers know the handler. A text between the code and no instruction: nothing leads there, and the function in front ends with its ret at 0x17927f

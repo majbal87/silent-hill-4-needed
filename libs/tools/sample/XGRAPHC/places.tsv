@@ -1,0 +1,5 @@
+# What stands where in the program. Read by libs/tools/judge.py, which says what the columns mean: name in the object file, address, kind, and for a static name its file
+_XGSetVertexBufferHeader@24	0x1aed4a	function
+_XGBytesPerPixelFromFormat@4	0x1af4e6	function
+# the next name is ours
+?SwizzleU@Swizzler@@QAEII@Z	0x1aedfa	function

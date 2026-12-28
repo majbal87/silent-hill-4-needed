@@ -1,0 +1,3 @@
+# address	bytes	kind	reason
+0x1fc5eb	134	function	the last function of the section; behind it stand three zeros and then the table of kernel functions
+0x1f63e8	12	data	directly behind it stands ?XID_DefaultGamepad@@3U_XINPUT_GAMEPAD@@A, which nothing in the program leads to

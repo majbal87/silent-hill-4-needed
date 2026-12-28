@@ -1,0 +1,41 @@
+# Names that the library members in the program ask for and none of them holds in a section: where each stands in the program. libs/tools/judge_pc.py checks that every link by such a name leads there.
+# Variables without a value (`int x;` in C: the linker gives it its room), functions of the game, numbers. Imported functions (__imp_...) are not here: the program's import table gives their places
+# name, address, how many links lead there. With 1 the place rests on that one link
+__except_list	0x0	19
+??_H@YGXPAXIHP6EPAX0@Z@Z	0x408a90	24
+_WinMain@16	0x414a50	1
+_RtlUnwind@16	0x5b54f6	2
+___ctype1_refcount	0x13dc3fc	1
+___lconv_mon_refcount	0x13dc400	1
+___lconv_num_refcount	0x13dc404	1
+__nhandle	0x13dc408	13
+___pioinfo	0x13dc420	20
+___sbh_pHeaderDefer	0x13dc520	13
+___sbh_cntHeaderList	0x13dc524	8
+___sbh_pHeaderList	0x13dc528	8
+___sbh_threshold	0x13dc52c	4
+___sbh_pHeaderScan	0x13dc530	4
+___sbh_sizeHeaderList	0x13dc534	3
+___sbh_indGroupDefer	0x13dc538	5
+__crtheap	0x13dc53c	14
+___active_heap	0x13dc540	7
+___piob	0x13dc544	10
+__bufin	0x13dc560	2
+__nstream	0x13dd560	5
+___env_initialized	0x13dd564	1
+___onexitend	0x13dd568	8
+___onexitbegin	0x13dd56c	9
+___mbctype_initialized	0x13dd570	5
+___use_sse2_mathfcns	0x13dd574	5
+___sse2_available	0x13dd578	2
+___mblcid	0x13dd57c	8
+___ptmbcinfo	0x13dd580	7
+___ismbcodepage	0x13dd584	5
+__mbctype	0x13dd5a0	16
+___mbcodepage	0x13dd6a4	9
+___mbulinfo	0x13dd6b0	4
+__mbcasemap	0x13dd6c0	5
+__acmdln	0x13dd7c0	3
+?fvecf0pt5@?1??rsqrt_nr@@YA?AVF32vec1@@ABV2@@Z@4V2@B	0x13dd7d0	4
+?fvecf3pt0@?1??rsqrt_nr@@YA?AVF32vec1@@ABV2@@Z@4V2@B	0x13dd7e0	4
+??_B?1??rsqrt_nr@@YA?AVF32vec1@@ABV1@@Z@51	0x13dd7f0	6

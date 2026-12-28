@@ -1,0 +1,28 @@
+# Where the division of the code in functions.tsv is wrong: address, bytes, kind, reason (libs/tools/judge.py)
+0x17f160	223	function	SwapSaveState: functions.tsv stops at a jump target in the middle; the function goes on to its ret at 0x17f23e
+0x17f600	138	function	SwapSaveSurfaces: functions.tsv stops in the middle of an instruction; the ret stands at 0x17f689
+0x180940	803	function	D3DDevice_CopyRects: functions.tsv stops after the store at 0x180c5a; the add esp and the second ret 0x14 follow up to 0x180c62
+0x18da2c	4	data	KELVIN_BORDER is one float (0x181600 reads it as one); the four behind it are the limits of the guard band, and nothing in the code names those
+0x18da30	4	data	KELVIN_CAPS_GUARD_BAND_LEFT is one float
+0x18da34	4	data	KELVIN_CAPS_GUARD_BAND_TOP is one float
+0x18da38	4	data	KELVIN_CAPS_GUARD_BAND_RIGHT is one float
+0x18e360	4	data	LN_64 is one float: INVERSE_LN_2 follows, and no instruction names either, because the compiler wrote their values into the code (0x1894f0)
+0x18b070	210	function	CMiniport::ShowDueFlips (name ours): functions.tsv stops before the pops; the second ret, for the way out at the top, stands at 0x18b141
+0x18b900	215	function	ServiceDpc (name ours): functions.tsv stops in the middle of the store to 0x140; the ret 0x10 stands at 0x18b9d4
+0x18defc	28	data	g_SuperSampleLODBiasTable: seven floats, one for each number of half samples up to 6; the table of functions g_RenderStateTable begins right behind, which the program reads from 0x18dcf8 + 4 * state on (0x181bd2), so nothing leads to its start
+0x18df18	120	data	g_RenderStateTable: one function for each state from 0x88 to 0xa5, the last one that Direct3D has; the four bytes behind it are the float -8.0 and no function
+0x18d820	145	function	FinishPushRuns (name ours): the ret 4 stands at 0x18d8ae; behind it begin the constants (0x18d8b8)
+0x18ef38	91	data	the text "GPU generated ... help.": it ends with its zero at 0x18ef92; the table at 0x18ef98 behind it is another thing that no instruction names
+0x1847a0	144	function	CopyToPusher: functions.tsv stops in the middle of the last instructions; emms, the pops and ret 0xc follow up to 0x18482f
+0x1840c0	210	function	D3DDevice_SetVertexShaderConstantNotInlineFast: behind its last jump at 0x18418b stands an emms (0f 77) that is never reached; then comes filler
+0x185e40	123	function	GetReadPointer: functions.tsv stops in the middle; the add, the pop and ret 8 follow up to 0x185eba
+0x185fa0	107	function	KickOffAndWait: functions.tsv stops in front of its last loop; the call, the jump and the ret follow up to 0x18600a
+0x189dc0	194	function	InitializeStates (name ours): functions.tsv stops in the middle of the last call; the ret stands at 0x189e81
+0x186ea0	950	function	functions.tsv stops in the middle of the table that belongs to its switch; the table has 38 bytes and ends at 0x187255
+0x187350	436	function	functions.tsv stops in the middle of an instruction; the jump back, the pops and ret 4 follow up to 0x187503
+0x18e258	16	data	g_PaletteBytes: four sizes, one for each number that a palette's size can be; g_MinFilter begins behind them, which the program reads from 0x18e25c + 4 * (3 * D3DTSS_MINFILTER + ...) on (0x186ad0), so nothing leads to its start
+0x1fc830	88	data	g_TextureStateDirty: one number for each texture stage state below 22 (0x1825c0 compares with 22); g_RenderStateDirty begins behind it, which the program reads from 0x1fc718 + 4 * state on (0x181b80), so nothing leads to its start
+0x32ee44	32	data	g_VertexSlotMap: two rows of 16 bytes; behind them zeros fill up a line of 16 bytes, then come tables that nothing reads
+0x32ee70	16	data	g_UnreadOnes: four times 1.0; nothing leads to the four times 255.0 behind it
+0x32ee80	16	data	g_UnreadColorScales: four times 255.0; the 16 numbers behind it are of another kind, and nothing leads there
+0x18e35c	3	data	the text "t:" in CaptureAfterSwap; behind it one zero as filling, then LN_64 (0x18e360) and INVERSE_LN_2 of math.cpp, to which no address in the code leads by itself

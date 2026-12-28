@@ -1,0 +1,9 @@
+# What stands where in the program. Read by libs/tools/judge.py, which says what the columns mean: name in the object file, address, kind, and for a static name its file
+_D3DXMatrixTranspose@8	0x1933de	function
+??8D3DXCOLOR@@QBEHABU0@@Z	0x1980c4	function
+_png_error	0x19aad2	function
+_png_warning	0x19aaf0	function
+_png_set_gamma	0x19d4bf	function
+_png_read_data	0x19ebd8	function
+_png_set_read_fn	0x19ec00	function
+_png_memset_check	0x1a169d	function

@@ -1,0 +1,33 @@
+# What stands where in the program. Read by libs/tools/judge.py, which says what the columns mean: name in the object file, address, kind, and for a static name its file
+# header.cpp. Log2 is the reference's name for it
+?Log2@@YIKK@Z	0x1aed40	function
+_XGSetVertexBufferHeader@24	0x1aed4a	function
+_XGSetIndexBufferHeader@24	0x1aed62	function
+# swizzle.cpp. The names without XG in front are ours; the program and the reference have none
+??0Swizzler@@QAE@XZ	0x1aed7a	function
+?Init@Swizzler@@QAEXIII@Z	0x1aed99	function
+?SwizzleU@Swizzler@@QAEII@Z	0x1aedfa	function
+?SwizzleV@Swizzler@@QAEII@Z	0x1aee23	function
+?GetMasks@@YGXKKPAK0@Z	0x1aee4c	function
+?SwizzleWhole1@@YGXPBXPAXKK@Z	0x1aeec0	function
+?SwizzleWhole2@@YGXPBXPAXKK@Z	0x1aefc0	function
+?SwizzleWhole4@@YGXPBXPAXKK@Z	0x1af0be	function
+?UnswizzleWhole1@@YGXPBXPAXKK@Z	0x1af1b7	function
+?UnswizzleWhole2@@YGXPBXPAXKK@Z	0x1af29a	function
+?UnswizzleWhole4@@YGXPBXPAXKK@Z	0x1af3ac	function
+_XGIsSwizzledFormat@4	0x1af4a2	function
+_XGBytesPerPixelFromFormat@4	0x1af4e6	function
+?SwizzleColumn4@@YGXPAUSwizzleJob@@@Z	0x1af562	function
+?UnswizzleColumn4@@YGXPAUSwizzleJob@@@Z	0x1af5e3	function
+?SwizzlePairs2@@YGXPAUSwizzleJob@@@Z	0x1af664	function
+?UnswizzlePairs2@@YGXPAUSwizzleJob@@@Z	0x1af738	function
+?SwizzleColumn2@@YGXPAUSwizzleJob@@@Z	0x1af80c	function
+?UnswizzleColumn2@@YGXPAUSwizzleJob@@@Z	0x1af88f	function
+?SwizzlePairs1@@YGXPAUSwizzleJob@@@Z	0x1af912	function
+?UnswizzlePairs1@@YGXPAUSwizzleJob@@@Z	0x1af9de	function
+?SwizzleColumn1@@YGXPAUSwizzleJob@@@Z	0x1afaaa	function
+?UnswizzleColumn1@@YGXPAUSwizzleJob@@@Z	0x1afb25	function
+?SwizzlePairs4@@YGXPAUSwizzleJob@@@Z	0x1afba0	function
+?UnswizzlePairs4@@YGXPAUSwizzleJob@@@Z	0x1afc7c	function
+_XGSwizzleRect@32	0x1afd58	function
+_XGUnswizzleRect@32	0x1b04a9	function

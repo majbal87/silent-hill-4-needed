@@ -1,0 +1,225 @@
+# Every place in the PC library sources (libs/pc) where the text serves the bytes, and all assembly. What the kinds mean: forms-for-the-bytes.md. `grep -v '^#' libs/pc/forms-for-the-bytes.tsv | cut -f1 | sort | uniq -c` counts the kinds
+# Not in it: the files of libs/xbox that the PC uses unchanged (their places are in libs/xbox/forms-for-the-bytes.tsv), Microsoft's files from the kit, and what is odd in the public libraries' own text
+# kind	sort	file	function, helper or variables	what stands there	what was tried, or for assembly what speaks for it
+trick	volatile	D3DX8/tex/f2i.h	F2I	the whole number is read back through volatile, so that the compiler takes it out of memory at once	without it 36 functions of the program differ (31 in cd3dxcodec, 4 in dxtn, 1 in cd3dxblt), each a conversion from float. 8 other texts tried by one of us, 8 by another (two __asm lines, eax by hand, union, array, pointer, `i = 0`, DWORD and others): none gives all bytes
+trick	volatile	D3DX8/core/d3dx8core.cpp	D3DXGetErrorStringW (not in the program)	a number that nothing reads goes into a volatile variable; the library does put it away	without volatile, and the call alone: 88 bytes for 91
+trick	a second name	D3DX8/math/d3dxmath.cpp	c_D3DXPlaneTransform	a second pointer to the same plane, through which the function reads it	through pP itself: another order of the four products. A reference, or a pointer to a vector: the bytes
+trick	names picked	D3DX8/math/cpudetect.cpp	IsIntelSSEProcessor	the names of five local variables decide where each lies on the stack	503 sets of names: 5 give the bytes. So they cannot tell the original's names
+trick	a function kept apart	D3DX8/math/cpudetect.cpp	isX3Dprocessor	a pragma keeps the function out of its only caller	without it D3DXIsProcessorFeaturePresent has 221 bytes for 180. __declspec(noinline), /Ob1 or /Ob0 for the file do it too
+trick	stand-in	LIBCMT/libm_error.c	__libm_error_support	an array that nothing uses, so that the compiler guards the stack of this function as in the library	without it 638 bytes for 660. Any array of char or short of 5 bytes or more gives the bytes; what stood there cannot be seen
+trick	stand-in	D3DX8/jpeg/jdhuff.cpp	faster_decoder	a function that nothing calls. It names two tables and process_restart, so that the tables stay in the object and process_restart takes its argument from the stack	without it process_restart and decode_mcu differ and the tables are gone
+trick	stand-in	D3DX8/jpeg/pifst.cpp	name_the_constants	a function that nothing calls, so that four constants stay in the object as in the library	without it, and with extern in place of static, they are gone. No function changes
+trick	stand-in	D3DX8/jpeg/piint.cpp	name_the_constants	the same for 15 constants	without it they are gone. No function changes
+trick	the older compiler	D3DX8/jpeg/pifst.cpp	pidct8x8aan	the instructions have the number itself (N_...) where the library's source must have named the constant beside it	with the constants' names 869 bytes for 859: ours reads them from memory
+trick	the older compiler	D3DX8/jpeg/piint.cpp	pidct8x8llm	the same	with the constants' names 1,149 bytes for 1,122
+trick	the older compiler	D3DX8/png/pngrtran.cpp	png_do_unpack	6 - (x << 1) in place of the public file's (3 - x) << 1	the public text: differs
+trick	the older compiler	D3DX8/math/x3d_inline.h	x3d_D3DXMatrixMultiply_inline, for x3d_D3DXVec3Project	two pragmas, so that our compiler does not throw away the identity that Vec3Project makes	without them Vec3Project has 306 bytes for 392
+trick	the older compiler	D3DX8/tex/cd3dximage.cpp	CD3DXImage::Load	a pragma, so that `delete` calls the function that the compiler makes for it (the scalar deleting destructor); ours would write that function out	without it 482 bytes for 469. Eleven functions of seven members show the same, so it is a difference of the compiler
+trick	the older compiler	D3DX8/core/cd3dxfont.cpp	CD3DXFont::Release (not in the program)	a pragma, so that `delete` calls the function that the compiler makes for it (the scalar deleting destructor); ours would write that function out	without it 33 bytes for 24. Eleven functions of seven members show the same, so it is a difference of the compiler
+trick	the older compiler	D3DX8/core/cd3dxsprite.cpp	CD3DXSprite::Release (not in the program)	a pragma, so that `delete` calls the function that the compiler makes for it (the scalar deleting destructor); ours would write that function out	without it 33 bytes for 24. Eleven functions of seven members show the same, so it is a difference of the compiler
+trick	the older compiler	D3DX8/core/cd3dxrendertosurface.cpp	CD3DXRenderToSurface::Release (not in the program)	a pragma, so that `delete` calls the function that the compiler makes for it (the scalar deleting destructor); ours would write that function out	without it 41 bytes for 31. Eleven functions of seven members show the same, so it is a difference of the compiler
+trick	the older compiler	D3DX8/core/cd3dxrendertoenvmap.cpp	CD3DXRenderToEnvMap::Release (not in the program)	a pragma, so that `delete` calls the function that the compiler makes for it (the scalar deleting destructor); ours would write that function out	without it 41 bytes for 31. Eleven functions of seven members show the same, so it is a difference of the compiler
+trick	the older compiler	D3DX8/text/cd3dxtext.cpp	CD3DXText::Create and Release (not in the program)	a pragma, so that `delete` calls the function that the compiler makes for it (the scalar deleting destructor); ours would write that function out	without it 122 bytes for 117, 21 for 12. Eleven functions of seven members show the same, so it is a difference of the compiler
+trick	the older compiler	D3DX8/core/d3dx8core.cpp	four functions that make objects (not in the program)	a pragma, so that `delete` calls the function that the compiler makes for it (the scalar deleting destructor); ours would write that function out	without it 5 bytes more in each. Eleven functions of seven members show the same, so it is a difference of the compiler
+trick	only an order	D3DX8/tex/cd3dxcodec.cpp	the functions of YUV and DXT	how some lines are divided, two small macros (MASK_OF and the row of cases) and `pColor->` or `pColor[0]`: so that the 308 pieces of the object stand in the library's order	no function changes. The order follows from how much text stands in front of a function; the plain division of the last run left 60 lines of the list of pieces elsewhere
+trick	only an order	D3DX8/asm/cd3dxassembler.cpp	ten variables of the parser	`= 0` behind each, only for their order	without it, in this order and in the reverse one: the order is lost. No function changes
+ordinary	which words	D3DX8/tex/dxtn.cpp	DecodePremult, D3DXEncodeDXT5	comparisons with the constant on the left	turned round: 134 bytes for 126, 1,118 for 1,106. The rest of the file does not mind
+ordinary	which words	D3DX8/tex/cd3dximage.cpp	LoadPPM, SaveDDS	the same	turned round: both differ
+ordinary	which words	D3DX8/math/d3dxmath.cpp	D3DXFresnelTerm (not in the program)	brackets round one factor, which change nothing for the reader	without them, and 7 other wordings: differ
+ordinary	which words	D3DX8/math/d3dxmath.cpp	c_D3DXMatrixInverse	the same few variables take one value after the other	32 ways to give the values variables of their own: only this one gives the bytes. So it is the original's way
+ordinary	which words	D3DX8/math/d3dxmath.cpp	c_D3DXMatrixfDeterminant	a pair of rows is worked out by a macro; that it was one is our guess	written out it wants brackets that look needless
+ordinary	which words	D3DX8/tex/cd3dxblt.cpp	the ten box filters by format	the four points are added in one expression, a macro	in two or more steps two of the ten differ
+ordinary	which words	LIBCMT/libm_error.c	__libm_error_support	each case whole, by macros; the compiler joins the ends	not tried otherwise
+ordinary	needed for the meaning	LIBCMT/trnsctrl.cpp	_UnwindNestedFrames, _CallSETranslator	two pragmas: the functions go on at a label that only assembly names, and the compiler must not know better	without them 72 bytes for 82, 160 for 175, and the way back would be lost
+ordinary	a setting	LIBCMT/floor.c	floor.c, fpexcept.c, ieeemisc.c, ldexp.c, powhlp.c, util.c	the setting /Op (numbers are rounded to 64 bits after each step)	without it each of the six has a function that differs
+ordinary	a setting	LIBCMT/pow.asm	ten assembly files	the setting /Zi (records for the debugger): it gives nameless stretches of code a name, and the members have such names	pow.asm without it: _pow and a name differ
+ordinary	a setting	D3DX8/math/math.asm	the sections of math.obj	EDITBIN sets them on a line of 64 bytes after the assembler	ML 7.0 cannot say 64. The library was made with ML 6.14
+ordinary	a setting	D3DX8/flags.txt	D3DX8 as a whole	precompiled headers (/Yc) and /d2QIftol	libs/pc/README.md says what each does
+shown	a statement without effect	D3DX8/tex/cd3dxcodec.cpp	CD3DXCodecDXT::Encode	pRow->pColor = NULL a second time	without the first or the second: 1,015 and 1,014 bytes for 1,018
+shown	a statement without effect	D3DX8/tex/cd3dxresource.cpp	CD3DXResource	GetLastError() four times, the answer dropped	the calls stand in the library
+shown	a statement without effect	D3DX8/tex/cd3dxblt.cpp	BltTriangle2D, BltTriangle3D	a pointer that is always NULL is deleted	without it 923 bytes for 930
+shown	a statement without effect	D3DX8/tex/d3dx8tex.cpp	D3DXFillTexture (not in the program)	a variable that nothing uses: the object has the empty constructor of its class, so some function had one. Which one is our guess	without it the constructor is not in the object
+shown	a statement without effect	D3DX8/math/d3dxmathx3d.cpp	get_feature_flags	a jump to the next line, in assembly	without it 211 bytes for 213
+shown	a statement without effect	D3DX8/core/cd3dxbuffer.cpp	CD3DXBufferA16::Init (not in the program)	a size that the next line writes over	the store stands in the library
+shown	a statement without effect	LIBCMT/sehsupp.c	_ValidateRead	four bytes are read and dropped: the function asks whether they can be read	a read for its own sake
+shown	an instruction without effect	LIBCMT/pow.asm	between pow and _CIpow	a nop; behind it a second `.code`, which is there only for the listing that the judge reads	without the nop a name of the member is gone
+shown	not optimised	D3DX8/math/cpudetect.cpp	IsIntelSSEProcessor	a pragma: the library's function is not optimised	without it: differs. `optimize("g", off)` alone gives the bytes too
+shown	sections	DINPUT8/dataformat.h	dilib2.c, dilib4.c, dilib5.c	lists that stand among the code, by data_seg(".text")	the library has them there
+memory	nobody reads it	D3DX8/math/d3dxmathx86.cpp	a1, a2	two numbers	the library has them, with these names
+memory	nobody reads it	LIBCMT/libm_error.c	nine tables	INF, BIG, ZERO and so on	the library has them, with these names
+memory	nobody reads it	LIBCMT/frame.cpp	CallCatchBlock	a variable that nothing sets	its name stands in the records for the debugger
+memory	nobody reads it	LIBCMT/adj_fdiv.asm	fprem_scale, one, fpcw	three variables	the library has them, with these names
+memory	nobody reads it	D3DX8/asm/cd3dxassembler.cpp	the parser's tables and stacks	4,996 bytes: the linker threw the parser out, but never a variable	the program has them
+memory	nobody reads it	LIBCMT/ftol.asm	an empty data segment	nothing stands in it	the member has it
+numbers for code	as-numbers.tsv	LIBCMT/exsup3.asm	in front of __except_handler3	eight letters	a text, no code; the program has them
+numbers for code	as-numbers.tsv	LIBCMT/pow_pentium4.asm	macro movsd_, 14 places	the byte F2 in front of movups: that is movsd between two registers	ML 7.0 refuses `movsd xmm1, xmm2`
+not equal	not in the program	D3DX8/core/cd3dxrendertoenvmap.cpp	CD3DXRenderToEnvMap::Setup	3,887 bytes for 3,892: two sums. The comment at the function says which	about 5,000 wordings of the one sum, 1,600 of the other
+not equal	not in the program	D3DX8/asm/cd3dxassembler.cpp	CD3DXAssembler::Token	1,309 bytes for 1,304, where a #line is read. The comment at the function says what differs	some 3,000 texts of the piece, put together by a program (before: 1,289 bytes, 90% equal)
+assembly	the signs	D3DX8/jpeg/jdcolor.cpp	ycc_rgb_convert	assembly in C++	one emms: C has no word for it
+assembly	the signs	D3DX8/jpeg/jdcolor.cpp	MYCbCr2RGB	assembly in C++	MMX by hand; this compiler makes MMX only from __asm or from the functions of mmintrin.h
+assembly	the signs	D3DX8/jpeg/jdcolor.cpp	MYCbCrA2RGBA	assembly in C++	MMX by hand; this compiler makes MMX only from __asm or from the functions of mmintrin.h
+assembly	the signs	D3DX8/jpeg/jdcolor.cpp	MYCbCrA2RGBALegacy	assembly in C++	MMX by hand; this compiler makes MMX only from __asm or from the functions of mmintrin.h
+assembly	the signs	D3DX8/jpeg/jutils.cpp	IsMMX	assembly in C++	cpuid, pushfd: the compiler cannot make them
+assembly	the signs	D3DX8/jpeg/pifst.cpp	pidct8x8aan	assembly in C++	halves of registers all through
+assembly	the signs	D3DX8/jpeg/piint.cpp	pidct8x8llm	assembly in C++	instructions in pairs for the Pentium, readings only to fill the cache
+assembly	the signs	D3DX8/math/cpudetect.cpp	_asm_isMMX	assembly in C++	cpuid, pushad: the compiler cannot make them
+assembly	the signs	D3DX8/math/cpudetect.cpp	isMMXprocessor	assembly in C++	cpuid, pushad: the compiler cannot make them
+assembly	the signs	D3DX8/math/cpudetect.cpp	isX3Dprocessor	assembly in C++	cpuid, pushad: the compiler cannot make them
+assembly	the signs	D3DX8/math/cpudetect.cpp	IsIntelSSEProcessor	assembly in C++	cpuid, pushad: the compiler cannot make them
+assembly	the signs	D3DX8/math/d3dxmath.cpp	macro THROUGH_TABLE	assembly in C++	x87 by hand: fxch between sums, fsincos, a jump through a table
+assembly	the signs	D3DX8/math/d3dxmath.cpp	sincosf	assembly in C++	x87 by hand: fxch between sums, fsincos, a jump through a table
+assembly	the signs	D3DX8/math/d3dxmath.cpp	c_D3DXVec2TransformCoord	assembly in C++	x87 by hand: fxch between sums, fsincos, a jump through a table
+assembly	the signs	D3DX8/math/d3dxmath.cpp	c_D3DXVec3TransformCoord	assembly in C++	x87 by hand: fxch between sums, fsincos, a jump through a table
+assembly	the signs	D3DX8/math/d3dxmath.cpp	c_D3DXQuaternionMultiply	assembly in C++	x87 by hand: fxch between sums, fsincos, a jump through a table
+assembly	the signs	D3DX8/math/d3dxmathx3d.cpp	get_feature_flags	assembly in C++	cpuid, rep cmpsb
+assembly	the signs	D3DX8/math/d3dxmathx86.cpp	x86_D3DXVec2Transform	assembly in C++	ffree, which this compiler never wrote in the 17,425 objects of the game's build; fxch by turns between several sums
+assembly	the signs	D3DX8/math/d3dxmathx86.cpp	x86_D3DXVec2TransformNormal	assembly in C++	ffree, which this compiler never wrote in the 17,425 objects of the game's build; fxch by turns between several sums
+assembly	the signs	D3DX8/math/d3dxmathx86.cpp	x86_D3DXVec3Transform	assembly in C++	ffree, which this compiler never wrote in the 17,425 objects of the game's build; fxch by turns between several sums
+assembly	the signs	D3DX8/math/d3dxmathx86.cpp	x86_D3DXVec3TransformNormal	assembly in C++	ffree, which this compiler never wrote in the 17,425 objects of the game's build; fxch by turns between several sums
+assembly	the signs	D3DX8/math/d3dxmathx86.cpp	x86_D3DXVec4Transform	assembly in C++	ffree, which this compiler never wrote in the 17,425 objects of the game's build; fxch by turns between several sums
+assembly	the signs	D3DX8/math/d3dxmathx86.cpp	TableInvSqrt	assembly in C++	ffree, which this compiler never wrote in the 17,425 objects of the game's build; fxch by turns between several sums
+assembly	the signs	D3DX8/math/d3dxmathx86.cpp	x86_D3DXVec3Normalize	assembly in C++	ffree, which this compiler never wrote in the 17,425 objects of the game's build; fxch by turns between several sums
+assembly	the signs	D3DX8/math/d3dxmathx86.cpp	x86_D3DXMatrixMultiply	assembly in C++	ffree, which this compiler never wrote in the 17,425 objects of the game's build; fxch by turns between several sums
+assembly	the signs	D3DX8/math/d3dxmathx86.cpp	x86_D3DXMatrixMultiplyTranspose	assembly in C++	ffree, which this compiler never wrote in the 17,425 objects of the game's build; fxch by turns between several sums
+assembly	the signs	D3DX8/math/x3d.h	macro X3D_ROW_TIMES	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d.h	macro X3D_ROW_STORE_AND_NEXT	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d.h	macro X3D_MATRIX_MULTIPLY	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d.h	macro X3D_TRANSPOSE_1	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d.h	macro X3D_TRANSPOSE_2	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d.h	macro X3D_ROTATION_FROM_QUATERNION	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d.h	macro X3D_ROTATION_FROM_QUATERNION_K7	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d.h	macro X3D_QUATERNION_FROM_ANGLES	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d.h	macro X3D_INVERSE_COLUMNS	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d.h	macro X3D_NORMALIZE	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d.h	macro X3D_HERMITE_WEIGHTS	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_inline.h	macro X3D_MINORS	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_inline.h	x3d_D3DXMatrixInverse_inline	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_inline.h	x3d_D3DXVec3TransformCoord_inline	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_inline.h	x3d_D3DXMatrixMultiply_inline	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	macro X3D_ROW_TIMES_COLUMNS	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixMultiply	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixfDeterminant	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixTranslation	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixShadow	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixReflect	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixRotationX	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixRotationY	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixRotationZ	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixScaling	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixTranspose	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixIdentity	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixRotationQuaternion	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixRotationQuaternion_K7	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	macro X3D_SCALING	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	macro X3D_MOVE	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixTransformation	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixRotationYawPitchRoll	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixAffineTransformation	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixRotationAxis	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	macro X3D_CROSS	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	macro X3D_LOOK_AT_REST	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixLookAtLH	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixLookAtRH	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixTransformation_K7	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixInverse_K7	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixMultiplyTranspose	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_matx.cpp	x3d_D3DXMatrixInverse	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_plane.cpp	x3d_D3DXPlaneFromPointNormal	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_plane.cpp	x3d_D3DXPlaneFromPoints	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_plane.cpp	x3d_D3DXPlaneIntersectLine	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_plane.cpp	x3d_D3DXPlaneNormalize	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_plane.cpp	x3d_D3DXPlaneTransform	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_plane.cpp	x3d_D3DXColorAdjustContrast	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_plane.cpp	x3d_D3DXColorAdjustSaturation	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	x3d_D3DXQuaternionMultiply	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	x3d_D3DXQuaternionNormalize	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	x3d_D3DXQuaternionToAxisAngle	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	macro X3D_DIAGONAL	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	macro X3D_W_GREATEST	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	macro X3D_X_GREATEST	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	macro X3D_Y_GREATEST	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	macro X3D_Z_GREATEST	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	x3d_D3DXQuaternionRotationMatrix	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	x3d_D3DXQuaternionRotationMatrix_K7	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	x3d_D3DXQuaternionRotationYawPitchRoll	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	x3d_D3DXQuaternionRotationAxis	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	x3d_D3DXQuaternionSlerp	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	x3d_D3DXQuaternionBaryCentric	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	x3d_D3DXQuaternionSquad	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	x3d_D3DXQuaternionInverse	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	x3d_D3DXQuaternionLn	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	x3d_D3DXQuaternionExp	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	x3d_D3DXQuaternionExp_K7	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	macro X3D_INVERSE_QUATERNION	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	macro X3D_MULTIPLY_QUATERNIONS	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	macro X3D_LN_QUATERNION	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	macro X3D_MINUS_QUARTER_OF_SUM	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	macro X3D_EXP_QUATERNION	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_quat.cpp	x3d_D3DXQuaternionSquadSetup	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec2.cpp	x3d_D3DXVec2Transform	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec2.cpp	x3d_D3DXVec2TransformNormal	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec2.cpp	x3d_D3DXVec2TransformCoord	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec2.cpp	x3d_D3DXVec2Hermite	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec2.cpp	x3d_D3DXVec2BaryCentric	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec2.cpp	x3d_D3DXVec2Normalize	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec2.cpp	x3d_D3DXVec2CatmullRom	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec3.cpp	x3d_D3DXVec3Transform	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec3.cpp	x3d_D3DXVec3TransformNormal	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec3.cpp	x3d_D3DXVec3Normalize	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec3.cpp	x3d_D3DXVec3BaryCentric	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec3.cpp	x3d_D3DXVec3Hermite	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec3.cpp	x3d_D3DXVec3CatmullRom	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec3.cpp	x3d_D3DXVec3TransformCoord	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec3.cpp	x3d_D3DXVec3Project	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec3.cpp	macro X3D_OUT_OF_VIEWPORT	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec3.cpp	x3d_D3DXVec3Unproject	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec4.cpp	x3d_D3DXVec4Transform	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec4.cpp	x3d_D3DXVec4Normalize	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec4.cpp	x3d_D3DXVec4Cross	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec4.cpp	x3d_D3DXVec4BaryCentric	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec4.cpp	x3d_D3DXVec4Hermite	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/math/x3d_vec4.cpp	x3d_D3DXVec4CatmullRom	assembly in C++	3DNow! by hand: no frame, the arguments fetched from [esp] again and again, results that nobody uses
+assembly	the signs	D3DX8/tex/cd3dxblt.cpp	mmx_BoxFilter2D_A8R8G8B8	assembly in C++	MMX by hand
+assembly	the signs	D3DX8/tex/f2i.h	F2IBegin	assembly in C++	fldcw, fistp
+assembly	the signs	D3DX8/tex/f2i.h	F2I	assembly in C++	fldcw, fistp
+assembly	the signs	D3DX8/tex/f2i.h	F2IEnd	assembly in C++	fldcw, fistp
+assembly	the signs	LIBCMT/cpu_disp.c	has_osfxsr_set	assembly in C	cpuid, pushfd; without `naked` 81 bytes for 87
+assembly	the signs	LIBCMT/cpu_disp.c	__sse2_available_init	assembly in C	cpuid, pushfd; without `naked` 81 bytes for 87
+assembly	the signs	LIBCMT/fpctrl.c	_statfp	assembly in C	control and status word of the x87: C has no words for them
+assembly	the signs	LIBCMT/fpctrl.c	_clrfp	assembly in C	control and status word of the x87: C has no words for them
+assembly	the signs	LIBCMT/fpctrl.c	_ctrlfp	assembly in C	control and status word of the x87: C has no words for them
+assembly	the signs	LIBCMT/fpctrl.c	_set_statfp	assembly in C	control and status word of the x87: C has no words for them
+assembly	the signs	LIBCMT/fpinit.c	_fpmath	assembly in C	fnclex: C has no word for it
+assembly	the signs	LIBCMT/ieee87.c	_fpreset	assembly in C	control and status word of the x87: C has no words for them
+assembly	the signs	LIBCMT/ieee87.c	_statusfp	assembly in C	control and status word of the x87: C has no words for them
+assembly	the signs	LIBCMT/ieee87.c	_clearfp	assembly in C	control and status word of the x87: C has no words for them
+assembly	the signs	LIBCMT/ieee87.c	_control87	assembly in C	control and status word of the x87: C has no words for them
+assembly	not known	LIBCMT/testfdiv.c	_ms_p5_test_fdiv	assembly in C	five x87 instructions of one sum; about 110 texts in C do not give them
+assembly	the signs	LIBCMT/trnsctrl.cpp	_JumpToContinuation	assembly in C++	esp, ebp, fs:[0]: C has no words for them
+assembly	the signs	LIBCMT/trnsctrl.cpp	_CallMemberFunction0	assembly in C++	esp, ebp, fs:[0]: C has no words for them
+assembly	the signs	LIBCMT/trnsctrl.cpp	_CallMemberFunction1	assembly in C++	esp, ebp, fs:[0]: C has no words for them
+assembly	the signs	LIBCMT/trnsctrl.cpp	_CallMemberFunction2	assembly in C++	esp, ebp, fs:[0]: C has no words for them
+assembly	the signs	LIBCMT/trnsctrl.cpp	_UnwindNestedFrames	assembly in C++	esp, ebp, fs:[0]: C has no words for them
+assembly	the signs	LIBCMT/trnsctrl.cpp	__CxxFrameHandler	assembly in C++	esp, ebp, fs:[0]: C has no words for them
+assembly	the signs	LIBCMT/trnsctrl.cpp	CatchGuardHandler	assembly in C++	esp, ebp, fs:[0]: C has no words for them
+assembly	the signs	LIBCMT/trnsctrl.cpp	TranslatorGuardHandler	assembly in C++	esp, ebp, fs:[0]: C has no words for them
+assembly	the signs	LIBCMT/trnsctrl.cpp	_CallCatchBlock2	assembly in C++	esp, ebp, fs:[0]: C has no words for them
+assembly	the signs	LIBCMT/trnsctrl.cpp	_CallSETranslator	assembly in C++	esp, ebp, fs:[0]: C has no words for them
+assembly	proved	D3DX8/math/math.asm	the whole file	20 routines (PROC; macros not counted out)	the record in the library's object says that the assembler made it (made by ML, members.tsv)
+assembly	proved	LIBCMT/87disp.asm	the whole file	2 routines (PROC; macros not counted out)	the record in the library's object says that the assembler made it (made by ML, members.tsv)
+assembly	proved	LIBCMT/87tran.asm	the whole file	0 routines (PROC; macros not counted out)	the record in the library's object says that the assembler made it (made by ML, members.tsv)
+assembly	proved	LIBCMT/acos.asm	the whole file	1 routines (PROC; macros not counted out)	the record in the library's object says that the assembler made it (made by ML, members.tsv)
+assembly	proved	LIBCMT/adj_fdiv.asm	the whole file	22 routines (PROC; macros not counted out)	the record in the library's object says that the assembler made it (made by ML, members.tsv)
+assembly	proved	LIBCMT/asin.asm	the whole file	1 routines (PROC; macros not counted out)	the record in the library's object says that the assembler made it (made by ML, members.tsv)
+assembly	proved	LIBCMT/common.asm	the whole file	9 routines (PROC; macros not counted out)	the record in the library's object says that the assembler made it (made by ML, members.tsv)
+assembly	proved	LIBCMT/ehprolog.asm	the whole file	1 routines (PROC; macros not counted out)	the record in the library's object says that the assembler made it (made by ML, members.tsv)
+assembly	proved	LIBCMT/exsup.asm	the whole file	6 routines (PROC; macros not counted out)	the record in the library's object says that the assembler made it (made by ML, members.tsv)
+assembly	proved	LIBCMT/exsup3.asm	the whole file	2 routines (PROC; macros not counted out)	the record in the library's object says that the assembler made it (made by ML, members.tsv)
+assembly	proved	LIBCMT/floor_pentium4.asm	the whole file	2 routines (PROC; macros not counted out)	the record in the library's object says that the assembler made it (made by ML, members.tsv)
+assembly	proved	LIBCMT/ftol.asm	the whole file	1 routines (PROC; macros not counted out)	the record in the library's object says that the assembler made it (made by ML, members.tsv)
+assembly	proved	LIBCMT/genexcep.asm	the whole file	2 routines (PROC; macros not counted out)	the record in the library's object says that the assembler made it (made by ML, members.tsv)
+assembly	proved	LIBCMT/longjmp.asm	the whole file	1 routines (PROC; macros not counted out)	the record in the library's object says that the assembler made it (made by ML, members.tsv)
+assembly	proved	LIBCMT/lowhelpr.asm	the whole file	1 routines (PROC; macros not counted out)	the record in the library's object says that the assembler made it (made by ML, members.tsv)
+assembly	proved	LIBCMT/pow.asm	the whole file	3 routines (PROC; macros not counted out)	the record in the library's object says that the assembler made it (made by ML, members.tsv)
+assembly	proved	LIBCMT/pow_pentium4.asm	the whole file	1 routines (PROC; macros not counted out)	the record in the library's object says that the assembler made it (made by ML, members.tsv)
+assembly	proved	LIBCMT/setjmp3.asm	the whole file	1 routines (PROC; macros not counted out)	the record in the library's object says that the assembler made it (made by ML, members.tsv)

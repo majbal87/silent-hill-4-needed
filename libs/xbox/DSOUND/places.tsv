@@ -1,0 +1,603 @@
+# What stands where in the program. Read by libs/tools/judge.py, which says what the columns mean: name in the object file, address, kind, and for a static name its file
+# dsapi.cpp
+?RemoveEntryList@@YGPAULIST_ENTRY@@PAU1@@Z	0x1b0bc0	function
+??2@YAPAXI@Z	0x1b0bdf	function	dsapi.cpp
+?Raise@CIrql@DirectSound@@QAEXXZ	0x1b0bf0	function
+?Lower@CIrql@DirectSound@@QAEXXZ	0x1b0c12	function
+?Save@CFpState@DirectSound@@QAEXXZ	0x1b0c29	function
+?Restore@CFpState@DirectSound@@QAEXXZ	0x1b0c4e	function
+?AddRef@CRefCount@DirectSound@@UAGKXZ	0x1b0c6c	function
+?Destroy@CRefCount@DirectSound@@UAGXXZ	0x1b0c79	function
+?Release@CRefCount@DirectSound@@UAGKXZ	0x1b0c8a	function
+?AmplitudeToVolume@Math@DirectSound@@YGJM@Z	0x1b0cab	function
+?lsb@Math@DirectSound@@YIII@Z	0x1b0cf4	function	dsapi.cpp
+?GetDirection@CHrtfSource@DirectSound@@SGXKPBUD3DVECTOR@@000MPAM1@Z	0x1b0cf8	function
+?GetDistanceVolume@CHrtfSource@DirectSound@@SGXMMMPBMKMHPAJ@Z	0x1b0d21	function
+?GetConeVolume@CHrtfSource@DirectSound@@SGXKKJMPAJ@Z	0x1b0d58	function
+?GetFrontRearVolume@CHrtfSource@DirectSound@@SGXMMMMHPAJ0@Z	0x1b0d78	function
+?GetCenterVolume@CHrtfSource@DirectSound@@SGXMMPAJ0@Z	0x1b0dac	function
+?GetDopplerPitch@CHrtfSource@DirectSound@@SGXMMMPAJ@Z	0x1b0dce	function
+?DirectSoundEnterCriticalSection@@YGHXZ	0x1b0df5	function
+?DownloadEffectsImage@CMcpxAPU@DirectSound@@QAEJPBXKPAPAUDSEFFECTIMAGEDESC@@@Z	0x1b0e13	function
+?GetMaxLookahead@CMcpxStream@DirectSound@@QAEKXZ	0x1b0e42	function
+_IDirectSound_Release@4	0x1b0e81	function
+_IDirectSoundBuffer_Release@4	0x1b0e97	function
+_DirectSoundUseFullHRTF@0	0x1b0ead	function
+_XAudioCalculatePitch@4	0x1b0ecc	function
+_XAudioCreatePcmFormat@16	0x1b0f16	function
+?SetEffectImageLocations@CDirectSoundSettings@DirectSound@@QAEXPBUDSEFFECTIMAGELOC@@@Z	0x1b0f1b	function
+??0CDirectSound@DirectSound@@QAE@XZ	0x1b0f3d	function
+??1CDirectSound@DirectSound@@UAE@XZ	0x1b0f5a	function
+?DownloadEffectsImage@CDirectSound@DirectSound@@QAGJPBXKPBUDSEFFECTIMAGELOC@@PAPAUDSEFFECTIMAGEDESC@@@Z	0x1b0f94	function
+?SynchPlayback@CDirectSound@DirectSound@@QAGJXZ	0x1b0ff8	function
+?DoWork@CDirectSound@DirectSound@@QAGXXZ	0x1b1045	function
+?SetMixBinVolumes@CDirectSoundVoiceSettings@DirectSound@@QAEXPBUDSMIXBINS@@@Z	0x1b1076	function
+?AddSubmixBin@CDirectSoundVoiceSettings@DirectSound@@QAEXK@Z	0x1b109b	function
+??1CDirectSoundVoice@DirectSound@@UAE@XZ	0x1b1109	function
+?SetVolume@CDirectSoundVoice@DirectSound@@QAGJJ@Z	0x1b1156	function
+?SetMixBinVolumes@CDirectSoundVoice@DirectSound@@QAGJPBUDSMIXBINS@@@Z	0x1b1172	function
+?CommitDeferredSettings@CDirectSoundVoice@DirectSound@@QAGJXZ	0x1b118f	function
+?SetNotificationPositions@CDirectSoundBufferSettings@DirectSound@@QAEJKPBUDSBPOSITIONNOTIFY@@@Z	0x1b11a0	function
+??1CDirectSoundBuffer@DirectSound@@UAE@XZ	0x1b1275	function
+?AddRef@CDirectSoundBuffer@DirectSound@@UAGKXZ	0x1b12a8	function
+?Release@CDirectSoundBuffer@DirectSound@@UAGKXZ	0x1b12ef	function
+?Play@CDirectSoundBuffer@DirectSound@@QAGJKKK@Z	0x1b1339	function
+?PlayEx@CDirectSoundBuffer@DirectSound@@QAGJ_JK@Z	0x1b138a	function
+?Stop@CDirectSoundBuffer@DirectSound@@QAGJXZ	0x1b13e3	function
+?Pause@CDirectSoundBuffer@DirectSound@@QAGJK@Z	0x1b1432	function
+?GetStatus@CDirectSoundBuffer@DirectSound@@QAGJPAK@Z	0x1b1483	function
+?SetLoopRegion@CDirectSoundBuffer@DirectSound@@QAGJKK@Z	0x1b14d4	function
+??1CDirectSoundStream@DirectSound@@UAE@XZ	0x1b1559	function
+?AddRef@CDirectSoundStream@DirectSound@@UAGKXZ	0x1b1597	function
+?Release@CDirectSoundStream@DirectSound@@UAGKXZ	0x1b15de	function
+?GetInfo@CDirectSoundStream@DirectSound@@UAGJPAUXMEDIAINFO@@@Z	0x1b162c	function
+?Discontinuity@CDirectSoundStream@DirectSound@@UAGJXZ	0x1b1693	function
+?Flush@CDirectSoundStream@DirectSound@@UAGJXZ	0x1b16e0	function
+?GetStatus@CDirectSoundStream@DirectSound@@UAGJPAK@Z	0x1b172b	function
+?Process@CDirectSoundStream@DirectSound@@UAGJPBUXMEDIAPACKET@@0@Z	0x1b177c	function
+?Pause@CDirectSoundStream@DirectSound@@QAGJK@Z	0x1b17f3	function
+?FlushEx@CDirectSoundStream@DirectSound@@QAGJ_JK@Z	0x1b1844	function
+?GetVoiceData@CDirectSound3DCalculator@DirectSound@@SGXPBUHRTFLISTENERPARAMS@@PBUHRTFSOURCEPARAMS@@PBUI3DL2LISTENERPARAMS@@PBUI3DL2SOURCEPARAMS@@PAUDS3DVOICEDATA@@@Z	0x1b18ae	function
+?GetI3dl2ListenerData@CDirectSound3DCalculator@DirectSound@@SGXPBUI3DL2LISTENERPARAMS@@PAUDSFX_I3DL2REVERB_PARAMS@@@Z	0x1b1b8f	function
+??$__AddRef@VCDirectSound@DirectSound@@@DirectSound@@YGPAVCDirectSound@0@PAV10@@Z	0x1b1bc6	function
+?AddRef@CDirectSoundStream@DirectSound@@W3AGKXZ	0x1b1bdb	function
+?Release@CDirectSoundStream@DirectSound@@W3AGKXZ	0x1b1be5	function
+?SetVolume@CDirectSoundBuffer@DirectSound@@QAGJJ@Z	0x1b1bef	function
+?SetMixBinVolumes@CDirectSoundBuffer@DirectSound@@QAGJPBUDSMIXBINS@@@Z	0x1b1c3d	function
+?SetVolume@CDirectSoundStream@DirectSound@@QAGJJ@Z	0x1b1c8b	function
+?SetMixBinVolumes@CDirectSoundStream@DirectSound@@QAGJPBUDSMIXBINS@@@Z	0x1b1cdd	function
+_IDirectSound_SynchPlayback@4	0x1b1d2f	function
+_IDirectSoundBuffer_SetVolume@8	0x1b1d47	function
+_IDirectSoundBuffer_SetMixBinVolumes@8	0x1b1d63	function
+_IDirectSoundBuffer_Play@16	0x1b1d7f	function
+_IDirectSoundBuffer_PlayEx@16	0x1b1da3	function
+_IDirectSoundBuffer_Stop@4	0x1b1dc7	function
+_IDirectSoundBuffer_Pause@8	0x1b1ddf	function
+_IDirectSoundBuffer_SetLoopRegion@12	0x1b1dfb	function
+_IDirectSoundBuffer_GetStatus@8	0x1b1e1b	function
+_IDirectSoundStream_SetVolume@8	0x1b1e37	function
+_IDirectSoundStream_SetMixBinVolumes@8	0x1b1e3c	function
+_IDirectSoundStream_Pause@8	0x1b1e41	function
+_IDirectSoundStream_FlushEx@16	0x1b1e46	function
+_DirectSoundDoWork@0	0x1b1e5e	function
+_XAudioDownloadEffectsImage@16	0x1b1e87	function
+?SetMixBins@CDirectSoundVoiceSettings@DirectSound@@QAEXPBUDSMIXBINS@@@Z	0x1b20a4	function
+??0CDirectSoundVoice@DirectSound@@QAE@PAVCDirectSound@1@@Z	0x1b2242	function
+?Initialize@CDirectSoundVoice@DirectSound@@QAGXPAVCMcpxVoiceClient@2@PAVCDirectSoundVoiceSettings@2@@Z	0x1b2287	function
+?SetMixBins@CDirectSoundVoice@DirectSound@@QAGJPBUDSMIXBINS@@@Z	0x1b231e	function
+?SetMaxDistance@CDirectSoundVoice@DirectSound@@QAGJMK@Z	0x1b233b	function
+?SetMinDistance@CDirectSoundVoice@DirectSound@@QAGJMK@Z	0x1b236e	function
+?SetPosition@CDirectSoundVoice@DirectSound@@QAGJMMMK@Z	0x1b23a1	function
+?SetVelocity@CDirectSoundVoice@DirectSound@@QAGJMMMK@Z	0x1b23f3	function
+?SetDopplerFactor@CDirectSoundVoice@DirectSound@@QAGJMK@Z	0x1b2445	function
+?SetRolloffFactor@CDirectSoundVoice@DirectSound@@QAGJMK@Z	0x1b2478	function
+?SetPlayRegion@CDirectSoundBufferSettings@DirectSound@@QAEXKK@Z	0x1b24ab	function
+?SetPlayRegion@CDirectSoundBuffer@DirectSound@@QAGJKK@Z	0x1b2502	function
+?SetMixBins@CDirectSoundBuffer@DirectSound@@QAGJPBUDSMIXBINS@@@Z	0x1b259d	function
+?SetMaxDistance@CDirectSoundBuffer@DirectSound@@QAGJMK@Z	0x1b25eb	function
+?SetMinDistance@CDirectSoundBuffer@DirectSound@@QAGJMK@Z	0x1b2641	function
+?SetPosition@CDirectSoundBuffer@DirectSound@@QAGJMMMK@Z	0x1b2697	function
+?SetVelocity@CDirectSoundBuffer@DirectSound@@QAGJMMMK@Z	0x1b26fe	function
+?SetDopplerFactor@CDirectSoundBuffer@DirectSound@@QAGJMK@Z	0x1b2765	function
+?SetRolloffFactor@CDirectSoundBuffer@DirectSound@@QAGJMK@Z	0x1b27bb	function
+_IDirectSoundBuffer_SetMixBins@8	0x1b2811	function
+_IDirectSoundBuffer_SetMaxDistance@12	0x1b282d	function
+_IDirectSoundBuffer_SetMinDistance@12	0x1b2851	function
+_IDirectSoundBuffer_SetPosition@20	0x1b2875	function
+_IDirectSoundBuffer_SetVelocity@20	0x1b28aa	function
+_IDirectSoundBuffer_SetDopplerFactor@12	0x1b28df	function
+_IDirectSoundBuffer_SetRolloffFactor@12	0x1b2903	function
+_IDirectSoundBuffer_SetPlayRegion@12	0x1b2927	function
+?Release@CDirectSound@DirectSound@@UAGKXZ	0x1b2947	function
+?SetDopplerFactor@CDirectSound@DirectSound@@QAGJMK@Z	0x1b356c	function
+?SetRolloffFactor@CDirectSound@DirectSound@@QAGJMK@Z	0x1b35cb	function
+?SetOrientation@CDirectSound@DirectSound@@QAGJMMMMMMK@Z	0x1b362a	function
+?SetPosition@CDirectSound@DirectSound@@QAGJMMMK@Z	0x1b36b7	function
+?SetVelocity@CDirectSound@DirectSound@@QAGJMMMK@Z	0x1b372a	function
+?SetI3DL2Listener@CDirectSound@DirectSound@@QAGJPBUDSI3DL2LISTENER@@K@Z	0x1b379d	function
+_IDirectSound_SetDopplerFactor@12	0x1b38c0	function
+_IDirectSound_SetOrientation@32	0x1b38e4	function
+_IDirectSound_SetPosition@20	0x1b392e	function
+_IDirectSound_SetRolloffFactor@12	0x1b3963	function
+_IDirectSound_SetVelocity@20	0x1b3987	function
+_IDirectSound_SetI3DL2Listener@12	0x1b39bc	function
+?Initialize@CDirectSound@DirectSound@@QAGJXZ	0x1b39dc	function
+?DirectSoundCreateInternal@@YGJPAPAVCDirectSound@DirectSound@@@Z	0x1b3b15	function
+_DirectSoundCreate@12	0x1b3b82	function
+_DirectSoundCreateBuffer@8	0x1b3bc9	function
+_DirectSoundCreateStream@8	0x1b3c20	function
+?AddRef@CDirectSound@DirectSound@@UAGKXZ	0x1b12a8	merged
+?SetOutputBuffer@CDirectSoundVoiceSettings@DirectSound@@QAEXPAVCDirectSoundBuffer@2@@Z	0x1b216f	function
+??0CDirectSoundBuffer@DirectSound@@QAE@PAVCDirectSound@1@@Z	0x1b24cf	function
+??1CDirectSoundVoiceSettings@DirectSound@@UAE@XZ	0x1b2a10	function
+?SetFormat@CDirectSoundVoiceSettings@DirectSound@@QAEHPBUtWAVEFORMATEX@@H@Z	0x1b2a5d	function
+?SetFormat@CDirectSoundVoice@DirectSound@@QAGJPBUtWAVEFORMATEX@@@Z	0x1b2ae3	function
+?SetBufferData@CDirectSoundBufferSettings@DirectSound@@QAEJPAXK@Z	0x1b2b27	function
+?SetBufferData@CDirectSoundBuffer@DirectSound@@QAGJPAXK@Z	0x1b2bb3	function
+??0CDirectSoundStream@DirectSound@@QAE@PAVCDirectSound@1@@Z	0x1b2c61	function
+?Calculate3D@CDirectSound3DCalculator@DirectSound@@SGXPAUHRTFLISTENERPARAMS@@PAUHRTFSOURCEPARAMS@@@Z	0x1b2c86	function
+?SetFormat@CDirectSoundBuffer@DirectSound@@QAGJPBUtWAVEFORMATEX@@@Z	0x1b2ec6	function
+_IDirectSoundBuffer_SetFormat@8	0x1b2f14	function
+_IDirectSoundBuffer_SetBufferData@12	0x1b2f30	function
+??0CDirectSoundSettings@DirectSound@@QAE@XZ	0x1b2f50	function
+?CommitDeferredSettings@CDirectSound@DirectSound@@QAGJXZ	0x1b2ffb	function
+?Initialize@CDirectSoundVoiceSettings@DirectSound@@QAEJKPBUtWAVEFORMATEX@@PBUDSMIXBINS@@@Z	0x1b30b0	function
+??1CDirectSoundBufferSettings@DirectSound@@UAE@XZ	0x1b31b2	function
+?Initialize@CDirectSoundBufferSettings@DirectSound@@QAEJPBUDSBUFFERDESC@@@Z	0x1b31d7	function
+?Initialize@CDirectSoundBuffer@DirectSound@@QAGJPBUDSBUFFERDESC@@@Z	0x1b323c	function
+?Initialize@CDirectSoundStreamSettings@DirectSound@@QAEJPBUDSSTREAMDESC@@@Z	0x1b3344	function
+?Initialize@CDirectSoundStream@DirectSound@@QAGJPBUDSSTREAMDESC@@@Z	0x1b337d	function
+_IDirectSound_CommitDeferredSettings@4	0x1b3427	function
+?CreateSoundBuffer@CDirectSound@DirectSound@@QAGJPBUDSBUFFERDESC@@PAPAUIDirectSoundBuffer@@PAUIUnknown@@@Z	0x1b343f	function
+?CreateSoundStream@CDirectSound@DirectSound@@QAGJPBUDSSTREAMDESC@@PAPAVIDirectSoundStream@@PAUIUnknown@@@Z	0x1b34db	function
+?GetDirection@CHrtfSource@DirectSound@@SGXKPBUD3DVECTOR@@000MPAM1@Z	0x1b0cf8	function
+??_GCDirectSound@DirectSound@@UAEPAXI@Z	0x1b2089	function
+??_GCDirectSoundVoice@DirectSound@@UAEPAXI@Z	0x1b226c	function
+??_GCDirectSoundBuffer@DirectSound@@UAEPAXI@Z	0x1b24e7	function
+??_GCDirectSoundStream@DirectSound@@UAEPAXI@Z	0x1b2582	function
+??_ECDirectSoundStream@DirectSound@@W3AEPAXI@Z	0x178249	function
+??_GCDirectSoundSettings@DirectSound@@UAEPAXI@Z	0x1b2fdf	function
+??_GCDirectSoundVoiceSettings@DirectSound@@UAEPAXI@Z	0x1b3095	function
+??_GCDirectSoundStreamSettings@DirectSound@@UAEPAXI@Z	0x1b3323	function
+??_GCDirectSoundBufferSettings@DirectSound@@UAEPAXI@Z	0x1b38a5	function
+# the linker kept one of several equal functions
+??_GCRefCount@DirectSound@@UAEPAXI@Z	0x1b2fdf	merged
+??$__AddRef@VCDirectSoundBuffer@DirectSound@@@DirectSound@@YGPAVCDirectSoundBuffer@0@PAV10@@Z	0x1b1bc6	merged
+??$__AddRef@VCMcpxVoiceClient@DirectSound@@@DirectSound@@YGPAVCMcpxVoiceClient@0@PAV10@@Z	0x1b1bc6	merged
+??$__AddRef@VCDirectSoundVoiceSettings@DirectSound@@@DirectSound@@YGPAVCDirectSoundVoiceSettings@0@PAV10@@Z	0x1b1bc6	merged
+# tables of methods
+??_7CRefCount@DirectSound@@6B@	0x20f16c	data
+??_7CDirectSound@DirectSound@@6B@	0x20f17c	data
+??_7CDirectSoundVoiceSettings@DirectSound@@6B@	0x20f18c	data
+??_7CDirectSoundVoice@DirectSound@@6B@	0x20f19c	data
+??_7CDirectSoundBuffer@DirectSound@@6B@	0x20f1ac	data
+??_7CDirectSoundStream@DirectSound@@6BCDirectSoundVoice@1@@	0x20f1bc	data
+??_7CDirectSoundStream@DirectSound@@6BIDirectSoundStream@@@	0x20f1cc	data
+??_7CDirectSoundBufferSettings@DirectSound@@6B@	0x20f1e8	data
+??_7CDirectSoundStreamSettings@DirectSound@@6B@	0x20f1f8	data
+??_7CDirectSoundSettings@DirectSound@@6B@	0x20f16c	merged
+# variables and tables
+?m_dwRefCount@CFpState@DirectSound@@0KA	0x1ce0b0	data
+?m_fps@CFpState@DirectSound@@0UKFLOATING_SAVE@@A	0x1ce774	data
+?g_dwDirectSoundSpeakerConfig@@3KA	0x1ce0e8	data
+?g_dwDirectSoundOverrideSpeakerConfig@@3KA	0x1ce0ec	data
+?g_fDirectSoundInFinalRelease@@3HA	0x1ce0f0	data
+?g_fInitializeI3dl2Data@@3HA	0x1ce0f8	data
+?g_DirectSoundCriticalSection@@3URTL_CRITICAL_SECTION@@A	0x1ce0fc	data
+?m_pDirectSound@CDirectSound@DirectSound@@2PAV12@A	0x1ce770	data
+?m_wfxMixDest@CDirectSoundBufferSettings@DirectSound@@2UtWAVEFORMATEX@@B	0x1bb688	data
+_DirectSoundI3DL2ListenerPreset_Default	0x1cddc0	data
+_DirectSoundDefault3DListener	0x1cddf0	data
+_DirectSoundDefaultI3DL2Buffer	0x1cde30	data
+_DirectSoundDefault3DBuffer	0x1cde58	data
+_DirectSoundDefaultMixBins_3D	0x1cdea4	data
+_DirectSoundDefaultMixBins_6Channel	0x1cdeb4	data
+_DirectSoundDefaultMixBins_4Channel	0x1cdebc	data
+_DirectSoundDefaultMixBins_Stereo	0x1cdec4	data
+?NoMixBins@?1??SetMixBins@CDirectSoundVoiceSettings@DirectSound@@QAEXPBUDSMIXBINS@@@Z@4U4@B	0x1bb6ac	data	dsapi.cpp
+?apDefaultMixBins@?1??SetMixBins@CDirectSoundVoiceSettings@DirectSound@@QAEXPBUDSMIXBINS@@@Z@4QBQBU4@B	0x1bb69c	data	dsapi.cpp
+?wfxSilence@?1??Initialize@CDirectSound@DirectSound@@QAGJXZ@4UtWAVEFORMATEX@@B	0x1bb6b4	data	dsapi.cpp
+# functions of the other files
+?MemAlloc@CMemoryManager@DirectSound@@SGPAXW4DSOUND_POOL_TAG@@KH@Z	0x1b3d3d	function
+?MemFree@CMemoryManager@DirectSound@@SGXPAX@Z	0x1b3da5	function
+?CreatePcmFormat@WaveFormat@DirectSound@@YGXGKGPAUtWAVEFORMATEX@@@Z	0x1b3dd9	function
+?CreateInternalFormat@WaveFormat@DirectSound@@YGKPAUDSWAVEFORMAT@@PBUtWAVEFORMATEX@@@Z	0x1b3ebc	function
+?CrossProduct@Math@DirectSound@@YGXPBUD3DVECTOR@@0PAU3@@Z	0x1b3fc5	function
+?SetFullHRTF5Channel@CHrtfSource@DirectSound@@SGXXZ	0x1b4736	function
+?DownloadEffectsImage@CMcpxGPDspManager@DirectSound@@QAEJPBXKPAPAUDSEFFECTIMAGEDESC@@@Z	0x1b4aa6	function
+??0CMcpxAPU@DirectSound@@QAE@PAVCDirectSoundSettings@1@@Z	0x1b4c4c	function
+?ServiceDeferredCommandsLow@CMcpxAPU@DirectSound@@QAEXXZ	0x1b5114	function
+?SynchPlayback@CMcpxAPU@DirectSound@@QAEJXZ	0x1b525a	function
+?Commit3dSettings@CMcpxAPU@DirectSound@@QAEXXZ	0x1b5399	function
+?Initialize@CMcpxAPU@DirectSound@@QAEJXZ	0x1b57ab	function
+?Initialize@CMcpxStream@DirectSound@@QAEJXZ	0x1b598b	function
+?GetStatus@CMcpxStream@DirectSound@@QAEJPAK@Z	0x1b5aa4	function
+??0CMcpxStream@DirectSound@@QAE@PAVCMcpxAPU@1@PAVCDirectSoundStreamSettings@1@@Z	0x1b5e38	function
+?Stop@CMcpxStream@DirectSound@@QAEJ_JK@Z	0x1b5ee3	function
+?Discontinuity@CMcpxStream@DirectSound@@QAEJXZ	0x1b6021	function
+?Flush@CMcpxStream@DirectSound@@QAEXH@Z	0x1b6111	function
+?SubmitPacket@CMcpxStream@DirectSound@@QAEJPBUXMEDIAPACKET@@@Z	0x1b64b9	function
+?Pause@CMcpxStream@DirectSound@@QAEJK@Z	0x1b6587	function
+?RatioToPitch@Math@DirectSound@@YGJM@Z	0x1b6704	function
+?SetMixBins@CMcpxVoiceClient@DirectSound@@QAEJXZ	0x1b7cfc	function
+?SetVolume@CMcpxVoiceClient@DirectSound@@QAEJXZ	0x1b7dbd	function
+?SetPitch@CMcpxVoiceClient@DirectSound@@QAEJXZ	0x1b7e55	function
+?Commit3dSettings@CMcpxVoiceClient@DirectSound@@QAEXXZ	0x1b810b	function
+?Pause@CMcpxBuffer@DirectSound@@QAEJK@Z	0x1b882b	function
+?GetStatus@CMcpxBuffer@DirectSound@@QAEJPAK@Z	0x1b889e	function
+??0CMcpxBuffer@DirectSound@@QAE@PAVCMcpxAPU@1@PAVCDirectSoundBufferSettings@1@@Z	0x1b8aea	function
+?Play@CMcpxBuffer@DirectSound@@QAEJK@Z	0x1b8cea	function
+?SetPlayRegion@CMcpxBuffer@DirectSound@@QAEJXZ	0x1b8d9a	function
+?SetLoopRegion@CMcpxBuffer@DirectSound@@QAEJXZ	0x1b8de5	function
+?Stop@CMcpxBuffer@DirectSound@@QAEJK@Z	0x1b8e03	function
+?Initialize@CMcpxBuffer@DirectSound@@QAEJXZ	0x1b8e93	function
+?SetBufferData@CMcpxBuffer@DirectSound@@QAEJXZ	0x1b8eb7	function
+?Play@CMcpxBuffer@DirectSound@@QAEJ_JK@Z	0x1b8f76	function
+?ReleaseBufferData@CMcpxBuffer@DirectSound@@QAEJH@Z	0x1b9007	function
+# the system library's
+_XGetSectionHandleA@4	0x175b7c	function
+_XLoadSectionByHandle@4	0x175be3	function
+_XFreeSectionByHandle@4	0x175c04	function
+_XGetSectionSize@4	0x175c22	function
+# hrtf.cpp
+?FloatToLong@Math@DirectSound@@YGJM@Z	0x1b3f15	function	hrtf.cpp
+?FloatToLong@Math@DirectSound@@YGJM@Z	0x1b3f15	merged	dsapi.cpp
+?FloatToLong@Math@DirectSound@@YGJM@Z	0x1b3f15	merged	i3dl2.cpp
+?GetCenterVolume@CFullHRTFSource@DirectSound@@SGXMMPAJ0@Z	0x1b44ff	function
+# the next names are ours
+?g_aflSideFactors@DirectSound@@3QBMB	0x1bb7a8	data
+?g_aflCenterFactors@DirectSound@@3QBMB	0x1bb860	data
+# i3dl2.cpp
+?MillibelsToLinear@@YGMJ@Z	0x1b90a2	function	i3dl2.cpp
+?SetSize@CI3dl2Listener@DirectSound@@AAEXM@Z	0x1b90f0	function
+?SetReflectionsGain@CI3dl2Listener@DirectSound@@AAEXM@Z	0x1b917e	function
+?SetReflectionsDelay@CI3dl2Listener@DirectSound@@AAEXM@Z	0x1b91b7	function
+?SetReverbGain@CI3dl2Listener@DirectSound@@AAEXM@Z	0x1b91d5	function
+?SetReverbDelay@CI3dl2Listener@DirectSound@@AAEXM@Z	0x1b920d	function
+?SetDiffusion@CI3dl2Listener@DirectSound@@AAEXM@Z	0x1b92a7	function
+?Initialize@CI3dl2Listener@DirectSound@@QAEXXZ	0x1b9324	function
+?Get1PoleLoPass@CI3dl2Listener@DirectSound@@AAEXJJMMPAM0@Z	0x1b9371	function
+?Get1PoleLoPass@CI3dl2Source@DirectSound@@CGHJJMM@Z	0x1b942e	function
+?SetInputFilter@CI3dl2Listener@DirectSound@@AAEXJM@Z	0x1b94ba	function
+?SetDecayFilter@CI3dl2Listener@DirectSound@@AAEXPAUDSFX_I3DL2REVERB_IIR@@KMMM@Z	0x1b951b	function
+?CalculateI3dl2@CI3dl2Source@DirectSound@@SGXMMMPBUI3DL2SOURCEPARAMS@@PAJ1PAK2@Z	0x1b95c6	function
+?SetDecayTimes@CI3dl2Listener@DirectSound@@AAEXMMM@Z	0x1b96f5	function
+?CalculateI3dl2@CI3dl2Listener@DirectSound@@QAEXPBUI3DL2LISTENERPARAMS@@PAUDSFX_I3DL2REVERB_PARAMS@@@Z	0x1b97df	function
+?m_flScale23@CI3dl2Listener@DirectSound@@0MB	0x1cdfc0	data
+?m_flScale16@CI3dl2Listener@DirectSound@@0MB	0x1cdfc4	data
+?m_aflReflectionData@CI3dl2Listener@DirectSound@@0QAY04$$CBMA	0x1cdfc8	data
+?m_aflShortReverbInputFactor@CI3dl2Listener@DirectSound@@0QAY01$$CBMA	0x1ce018	data
+?m_aflShortReverbFeedbackDelay@CI3dl2Listener@DirectSound@@0QBMB	0x1ce038	data
+?m_aflLongReverbInputDelay@CI3dl2Listener@DirectSound@@0QAY03$$CBMA	0x1ce048	data
+?m_dwSamplesPerSec@CI3dl2Listener@DirectSound@@0KB	0x1ce068	data
+# mcpvoice.cpp
+?ConvertVolumeValues@CMcpxVoiceClient@DirectSound@@IAEXPAUMCPX_VOICE_VOLUME@2@@Z	0x1b70c0	function
+# globals.cpp
+_DirectSoundRequiredMixBins_3D	0x1cdeac	data
+_DirectSoundDefaultMixBinVolumePairs_3D	0x1cdecc	data
+_DirectSoundRequiredMixBinVolumePairs_3D	0x1cdef4	data
+_DirectSoundDefaultMixBinVolumePairs_6Channel	0x1cdf14	data
+_DirectSoundDefaultMixBinVolumePairs_4Channel	0x1cdf44	data
+_DirectSoundDefaultMixBinVolumePairs_Stereo	0x1cdf64	data
+?g_fUnused_1ce0f4@@3HA	0x1ce0f4	data
+# the library's tables: hrtfcosines.cpp, hrtffilters.cpp, imaadpcm.cpp, gpdspimage.cpp, epdspimage.cpp
+?g_anImaIndexStep@DirectSound@@3QBFB	0x1bb6c8	data
+?g_anImaStep@DirectSound@@3QBFB	0x1bb6e8	data
+?g_aabFilters@DirectSound@@3QAY0CA@$$CBEA	0x1bb918	data
+?g_aawFilterIndex@DirectSound@@3QAY0BP@$$CBGA	0x1cced8	data
+_g_adwGpDspImage	0x1ce118	data
+_g_adwEpLoader	0xfb97e0	data
+_g_adwEpProgram	0xfb9b00	data
+_g_adwEpOverlay0	0xfba100	data
+_g_adwEpOverlay1	0xfbacc8	data
+_g_adwEpOverlay2	0xfbce50	data
+_g_adwEpOverlay3	0xfbe798	data
+_g_adwEpOverlay4	0xfc02e8	data
+_g_adwEpOverlay5	0xfc05d8	data
+# ksguids.cpp
+_KSDATAFORMAT_SUBTYPE_PCM	0x1cddb0	data
+_KSDATAFORMAT_SUBTYPE_XBOX_ADPCM	0x1cdda0	data
+# dscommon.cpp
+?PoolAlloc@CMemoryManager@DirectSound@@SGPAXW4DSOUND_POOL_TAG@@KH@Z	0x1b3c77	function
+?PoolFree@CMemoryManager@DirectSound@@SGXPAX@Z	0x1b3cbe	function
+?PhysicalAlloc@CMemoryManager@DirectSound@@SGPAXKKKH@Z	0x1b3cd6	function
+?PhysicalFree@CMemoryManager@DirectSound@@SGXPAX@Z	0x1b3d25	function
+?Alloc@CMcpxHeap@DirectSound@@QAEPAXK@Z	0x1b6acc	function
+?m_pHeap@CMcpxHeap@DirectSound@@2PAV12@A	0x1ce6e8	data
+?Free@CMcpxHeap@DirectSound@@QAEXPAX@Z	0x1b6ce9	function
+?CreateInternalPcmFormat@WaveFormat@DirectSound@@YGXPAUDSWAVEFORMAT@@PBUtWAVEFORMATEX@@@Z	0x1b3e23	function
+?CreateInternalXboxAdpcmFormat@WaveFormat@DirectSound@@YGXPAUDSWAVEFORMAT@@PBUtWAVEFORMATEX@@@Z	0x1b3e4c	function
+?CreateInternalExtensibleFormat@WaveFormat@DirectSound@@YGKPAUDSWAVEFORMAT@@PBUtWAVEFORMATEXTENSIBLE@@@Z	0x1b3e73	function
+_$E1	0x1b3eff	function	dscommon.cpp
+_$S2	0x20febc	data	dscommon.cpp
+_g_DirectSoundUsage	0x1ce0c4	data
+_$E3	0x1b3f0a	function	dscommon.cpp
+_$S4	0x20fec0	data	dscommon.cpp
+# hrtf.cpp
+_g_flSpeedOfSound	0x1bb914	data	hrtf.cpp
+?g_vHeadRight@DirectSound@@3UD3DVECTOR@@B	0x1bb79c	data
+?m_Functions@CHrtfSource@DirectSound@@0UFUNCTIONS@12@A	0x1ce79c	data
+?Magnitude@Math@DirectSound@@YGMPBUD3DVECTOR@@@Z	0x1b3f1e	function
+?DistanceToVolume@Math@DirectSound@@YGJM@Z	0x1b3f45	function
+?PowerToVolume@Math@DirectSound@@YGJM@Z	0x1b3f7c	function
+?GetNormPos@CFullHRTFSource@DirectSound@@SGXKPBUD3DVECTOR@@0PAU3@PAM@Z	0x1b4002	function
+?Normalize@Math@DirectSound@@YGMPAUD3DVECTOR@@@Z	0x1b667b	function
+?GetDirection@CFullHRTFSource@DirectSound@@SGXKPBUD3DVECTOR@@000MPAM1@Z	0x1b404b	function
+?GetConeAngle@CFullHRTFSource@DirectSound@@SGXPBUD3DVECTOR@@0PAM@Z	0x1b41ae	function
+?GetDopplerVelocity@CFullHRTFSource@DirectSound@@SGXKPBUD3DVECTOR@@00PAM@Z	0x1b4244	function
+?GetDistanceVolume@CFullHRTFSource@DirectSound@@SGXMMMPBMKMHPAJ@Z	0x1b428f	function
+?GetConeVolume@CFullHRTFSource@DirectSound@@SGXKKJMPAJ@Z	0x1b43a0	function
+?GetFrontRearVolume@CFullHRTFSource@DirectSound@@SGXMMMMHPAJ0@Z	0x1b4430	function
+?GetDopplerPitch@CFullHRTFSource@DirectSound@@SGXMMMPAJ@Z	0x1b45a1	function
+?GetFilterPair@CFullHRTFSource@DirectSound@@SGXMMHPAUHRTFFILTERPAIR@2@@Z	0x1b461a	function
+# heap.cpp
+?MoveToTail@@YGXPAULIST_ENTRY@@0@Z	0x1b4c22	function
+??0CMcpxBufferManager@DirectSound@@QAE@XZ	0x1b677f	function
+??_GCMcpxBufferManager@DirectSound@@UAEPAXI@Z	0x1b6bc8	function
+??_7CMcpxBufferManager@DirectSound@@6B@	0x20f250	data
+??1CMcpxBufferManager@DirectSound@@UAE@XZ	0x1b679f	function
+?InitializeContext@CMcpxBufferManager@DirectSound@@AAEPAUCMcpxBufferContext@2@PAU32@GGPAULIST_ENTRY@@@Z	0x1b6722	function
+?Allocate@CMcpxBufferManager@DirectSound@@AAEPAUCMcpxBufferContext@2@PAXG@Z	0x1b684c	function
+?Merge@CMcpxBufferManager@DirectSound@@AAEPAUCMcpxBufferContext@2@PAU32@0@Z	0x1b691d	function
+?MapPages@CMcpxBufferManager@DirectSound@@CGXKPAXK@Z	0x1b693e	function
+?UnmapPages@CMcpxBufferManager@DirectSound@@CGXPAXK@Z	0x1b69ab	function
+??0CMcpxHeap@DirectSound@@QAE@XZ	0x1b69c2	function
+??_GCMcpxHeap@DirectSound@@UAEPAXI@Z	0x1b6cce	function
+??_7CMcpxHeap@DirectSound@@6B@	0x20f254	data
+??1CMcpxHeap@DirectSound@@UAE@XZ	0x1b69e7	function
+?InitializeBlock@CMcpxHeap@DirectSound@@AAEPAUCMcpxHeapBlock@2@PAXKPAULIST_ENTRY@@@Z	0x1b6758	function
+?AddRegion@CMcpxHeap@DirectSound@@QAEHPAXKK@Z	0x1b6a48	function
+?Merge@CMcpxHeap@DirectSound@@AAEPAUCMcpxHeapBlock@2@PAU32@0@Z	0x1b6bad	function
+?Initialize@CMcpxBufferManager@DirectSound@@QAEJG@Z	0x1b67c1	function
+?Attach@CMcpxBufferManager@DirectSound@@QAEPAUCMcpxBufferContext@2@PAXK@Z	0x1b6be3	function
+?Free@CMcpxBufferManager@DirectSound@@AAEXPAUCMcpxBufferContext@2@@Z	0x1b6c72	function
+?Release@CMcpxBufferManager@DirectSound@@QAEXPAUCMcpxBufferContext@2@@Z	0x1b6d82	function
+_$E1	0x1b6dcd	function	heap.cpp
+_$S2	0x20fec4	data	heap.cpp
+_$E3	0x1b6dd8	function	heap.cpp
+_$S4	0x20fec8	data	heap.cpp
+# gpdsp.cpp
+??0CMcpxGPDspManager@DirectSound@@QAE@XZ	0x1b47a5	function
+??1CMcpxDspDma@DirectSound@@QAE@XZ	0x1b9b81	function
+?Initialize@CMcpxGPDspManager@DirectSound@@QAEXXZ	0x1b47c4	function
+?WriteScratch@CMcpxDspDma@DirectSound@@QAEXKPBXK@Z	0x1b9cb4	function
+?Initialize@CMcpxDspDma@DirectSound@@QAEXK@Z	0x1b9baf	function
+??0CMcpxDspDma@DirectSound@@QAE@K@Z	0x1b9b67	function
+?MapMemory@CMcpxGPDspManager@DirectSound@@QAEXPBUMCPX_ALLOC_CONTEXT@@K@Z	0x1b4a3a	function
+?MapMemory@CMcpxDspDma@DirectSound@@QAEXPBUMCPX_ALLOC_CONTEXT@@KPAK@Z	0x1b9c62	function
+?MapMixBins@CMcpxGPDspManager@DirectSound@@QAEXPBUMCPX_ALLOC_CONTEXT@@K@Z	0x1b4a4e	function
+?CreateImageDesc@CMcpxGPDspManager@DirectSound@@AAEJPBX@Z	0x1b4839	function
+?DirectSoundDecipher@@YGHPA_KPBEKPAEH@Z	0x1b9e5a	function
+?GetFixedKey@@YGXPAE@Z	0x1b9e2d	function
+?AllocateImage@CMcpxDspDma@DirectSound@@QAEJK@Z	0x1b9cdc	function
+?GetEffectMap@CMcpxGPDspManager@DirectSound@@AAEJKPAPAUDSEFFECTMAP@@@Z	0x1b49ae	function
+?SetEffectData@CMcpxGPDspManager@DirectSound@@QAEJKKPBXKK@Z	0x1b4b3f	function
+?GetEffectData@CMcpxGPDspManager@DirectSound@@QAEJKKPAXK@Z	0x1b4be8	function
+?CommitChanges@CMcpxGPDspManager@DirectSound@@QAEXKK@Z	0x1b49d5	function
+??1CMcpxGPDspManager@DirectSound@@QAE@XZ	0x1b4a65	function
+# mcpapu.cpp
+?m_Interrupt@CMcpxAPU@DirectSound@@2UKINTERRUPT@@A	0x1ce7c8	data
+?m_aMemory@CMcpxCore@DirectSound@@2PAUMCPX_ALLOC_CONTEXT@@A	0x1ce848	data
+??_GCMcpxAPU@DirectSound@@UAEPAXI@Z	0x1b55cb	function
+??_7CMcpxAPU@DirectSound@@6BCMcpxCore@1@@	0x20f214	data
+??_7CMcpxAPU@DirectSound@@6BCRefCount@1@@	0x20f218	data
+??0CMcpxCore@DirectSound@@QAE@PAVCDirectSoundSettings@1@@Z	0x1ba65c	function
+?Terminate@CMcpxAPU@DirectSound@@QAEXXZ	0x1b4ce4	function
+?Terminate@CMcpxCore@DirectSound@@QAEXXZ	0x1baa69	function
+?VoiceOff@CMcpxVoiceClient@DirectSound@@IAEXH@Z	0x1b7fd1	function
+?AllocateVoices@CMcpxAPU@DirectSound@@QAEJPAVCMcpxVoiceClient@2@@Z	0x1b4d47	function
+?FreeVoices@CMcpxAPU@DirectSound@@QAEXPAVCMcpxVoiceClient@2@@Z	0x1b4dd8	function
+?ServiceVoiceOff@CMcpxAPU@DirectSound@@AAEXK@Z	0x1b4fbb	function
+?RemoveActiveVoice@CMcpxVoiceClient@DirectSound@@QAEXH@Z	0x1b740a	function
+?ServiceSetupEngineInterrupt@CMcpxAPU@DirectSound@@AAEXXZ	0x1b4f4d	function
+?Run@CAc97Channel@DirectSound@@QAEXK@Z	0x1baf05	function
+?InitializeEP@CMcpxCore@DirectSound@@QAEJXZ	0x1ba13b	function
+?InitializeSetupEngine@CMcpxCore@DirectSound@@QAEXXZ	0x1ba5b6	function
+?Reset@CAc97Channel@DirectSound@@QAEXXZ	0x1bae45	function
+?SetSetupEngineState@CMcpxCore@DirectSound@@QAEXK@Z	0x1ba461	function
+?TakeInterruptsHandler@CMcpxAPU@DirectSound@@CGEPAX@Z	0x1b4f21	function
+?WaitForFrontEnd@CMcpxAPU@DirectSound@@AAEXXZ	0x1b4e45	function
+?EnableMemoryWrites@CMcpxCore@DirectSound@@QAEXH@Z	0x1ba3cf	function
+?ServiceVoices@CMcpxAPU@DirectSound@@AAEXXZ	0x1b4ea8	function
+?ScheduleLowCommand@CMcpxAPU@DirectSound@@AAEHPAUCMcpxDeferredCommand@2@@Z	0x1b500b	function
+?RemoveTimedCommand@CMcpxAPU@DirectSound@@AAEXPAUCMcpxDeferredCommand@2@@Z	0x1b5030	function
+?ServiceDeferredCommands@CMcpxAPU@DirectSound@@AAEXXZ	0x1b5092	function
+?SetHrtfHeadroom@CMcpxAPU@DirectSound@@QAEJK@Z	0x1b51a6	function
+?SetMixBinHeadroom@CMcpxAPU@DirectSound@@QAEJK@Z	0x1b51dd	function
+?AddSynchVoice@CMcpxAPU@DirectSound@@QAEJPAVCMcpxVoiceClient@2@@Z	0x1b5222	function
+?RemoveSynchVoice@CMcpxAPU@DirectSound@@QAEXPAVCMcpxVoiceClient@2@@Z	0x1b5249	function
+?ShutdownHandler@CMcpxAPU@DirectSound@@CGXPAUHAL_SHUTDOWN_REGISTRATION@@@Z	0x1b545c	function
+??_ECMcpxAPU@DirectSound@@W7AEPAXI@Z	0x178251	function
+??1CMcpxAPU@DirectSound@@UAE@XZ	0x1b5478	function
+??1CMcpxCore@DirectSound@@UAE@XZ	0x1ba67f	function
+?ServiceSoftwareMethod@CMcpxAPU@DirectSound@@AAEXKK@Z	0x1b5565	function
+?ServiceDpc@CMcpxAPU@DirectSound@@AAEXXZ	0x1b5523	function
+?RemoveDeferredCommand@CMcpxAPU@DirectSound@@QAEXPAUCMcpxDeferredCommand@2@@Z	0x1b557b	function
+?TimerHandler@CMcpxAPU@DirectSound@@CGXPAUKDPC@@PAX11@Z	0x1b5450	function
+?ServiceFrontEndTrap@CMcpxAPU@DirectSound@@AAEXXZ	0x1b55e6	function
+?SetFrontEndState@CMcpxCore@DirectSound@@QAEXK@Z	0x1ba406	function
+?DpcHandler@CMcpxAPU@DirectSound@@CGXPAUKDPC@@PAX11@Z	0x1b55bf	function
+?ScheduleTimedCommand@CMcpxAPU@DirectSound@@AAEHPAUCMcpxDeferredCommand@2@@Z	0x1b562d	function
+?ServiceInterrupt@CMcpxAPU@DirectSound@@AAEHXZ	0x1b5703	function
+?ScheduleDeferredCommand@CMcpxAPU@DirectSound@@QAEHPAUCMcpxDeferredCommand@2@@Z	0x1b5758	function
+?InterruptHandler@CMcpxAPU@DirectSound@@CGEPAUKINTERRUPT@@PAX@Z	0x1b579f	function
+?EnableInterrupts@CMcpxCore@DirectSound@@QAEXH@Z	0x1ba398	function
+?Initialize@CMcpxCore@DirectSound@@QAEJXZ	0x1baae6	function
+# globals.cpp
+??2@YAPAXI@Z	0x1b0bdf	merged	gpdsp.cpp
+# mcpstrm.cpp
+?AndStatus@@YIXPCGG@Z	0x1b6de3	function	mcpstrm.cpp
+?OrStatus@@YIXPCGG@Z	0x1b6de7	function	mcpstrm.cpp
+?GetStatus@CMcpxNotifier@DirectSound@@QAEHK@Z	0x1b591a	function
+?HasPackets@CMcpxStream@DirectSound@@AAEHXZ	0x1b5973	function
+?BytesToSamples@CMcpxVoiceClient@DirectSound@@IAEKK@Z	0x1b5938	function
+?SamplesToBytes@CMcpxVoiceClient@DirectSound@@IAEKK@Z	0x1b5951	function
+?StartPacket@@YGXPBUXMEDIAPACKET@@@Z	0x1b589d	function
+?EndPacket@@YGXPBUXMEDIAPACKET@@KP6GXPAX1K@Z1K@Z	0x1b58bb	function
+?MoveFirstToTail@@YGPAULIST_ENTRY@@PAU1@0@Z	0x1b58ff	function
+?ActivateVoice@CMcpxVoiceClient@DirectSound@@IAEJXZ	0x1b7b82	function
+?Initialize@CMcpxVoiceClient@DirectSound@@UAEJH@Z	0x1b6e29	function
+?Stop@CMcpxStream@DirectSound@@AAEJK@Z	0x1b5a32	function
+?ReleaseVoice@CMcpxVoiceClient@DirectSound@@IAEXXZ	0x1b764b	function
+?DeactivateStream@CMcpxStream@DirectSound@@AAEXXZ	0x1b5daf	function
+?DeactivateVoice@CMcpxVoiceClient@DirectSound@@IAEXXZ	0x1b6f87	function
+?FillList@CMcpxStream@DirectSound@@AAEKKPAUCMcpxStreamPacket@2@@Z	0x1b5b2b	function
+?GetPhysicalAddress@CMcpxCore@DirectSound@@SGKPAXKPAK1@Z	0x1ba4c3	function
+?SubmitList@CMcpxStream@DirectSound@@AAEXK@Z	0x1b5c8e	function
+?PauseVoice@CMcpxVoiceClient@DirectSound@@IAEJK@Z	0x1b7723	function
+?VoiceOn@CMcpxVoiceClient@DirectSound@@IAEXXZ	0x1b82cf	function
+?ServiceList@CMcpxStream@DirectSound@@AAEHK@Z	0x1b5f1c	function
+?ServiceStop@CMcpxStream@DirectSound@@AAEXXZ	0x1b5afe	function
+?CompletePacket@CMcpxStream@DirectSound@@AAEXPAUCMcpxStreamPacket@2@K@Z	0x1b5d63	function
+?CompletePackets@CMcpxStream@DirectSound@@AAEXPAULIST_ENTRY@@K@Z	0x1b5f83	function
+?ServiceDonePackets@CMcpxStream@DirectSound@@AAEXXZ	0x1b5ff9	function
+?ScheduleDeferredCommand@CMcpxStream@DirectSound@@UAEHK_JK@Z	0x1b5def	function
+?RemoveDeferredCommand@CMcpxStream@DirectSound@@UAEXK@Z	0x1b5e1e	function
+??_GCMcpxStream@DirectSound@@UAEPAXI@Z	0x1b6660	function
+??_7CMcpxStream@DirectSound@@6B@	0x20f228	data
+??0CMcpxVoiceClient@DirectSound@@QAE@PAVCMcpxAPU@1@PAVCDirectSoundVoiceSettings@1@@Z	0x1b7f6c	function
+?CompleteList@CMcpxStream@DirectSound@@AAEXKK@Z	0x1b604e	function
+?ServiceLists@CMcpxStream@DirectSound@@AAEKXZ	0x1b6201	function
+?WaitForVoiceOff@CMcpxVoiceClient@DirectSound@@IAEXXZ	0x1b7ee7	function
+?ServiceVoiceInterrupt@CMcpxStream@DirectSound@@UAEHXZ	0x1b62e5	function
+?ServiceVoiceOff@CMcpxStream@DirectSound@@AAEXXZ	0x1b61f1	function
+?ServiceDeferredCommand@CMcpxStream@DirectSound@@UAEXKK@Z	0x1b6615	function
+?CheckVoiceOff@CMcpxVoiceClient@DirectSound@@IAEXXZ	0x1b76cf	function
+??1CMcpxStream@DirectSound@@UAE@XZ	0x1b636d	function
+??1CMcpxVoiceClient@DirectSound@@UAE@XZ	0x1b8297	function
+?SetFormat@CMcpxStream@DirectSound@@UAEJXZ	0x1b63ca	function
+?SetFormat@CMcpxVoiceClient@DirectSound@@UAEJXZ	0x1b6e74	function
+# globals.cpp
+??$__AddRef@VCDirectSoundStreamSettings@DirectSound@@@DirectSound@@YGPAVCDirectSoundStreamSettings@0@PAV10@@Z	0x1b1bc6	merged
+# mcpvoice.cpp
+?GetFilterPair@CHrtfSource@DirectSound@@SGXMMHPAUHRTFFILTERPAIR@2@@Z	0x1b6deb	function
+?Reset@CMcpxNotifier@DirectSound@@QAEXXZ	0x1b6e0d	function
+?ConvertMixBinValues@CMcpxVoiceClient@DirectSound@@IAEXPAK0@Z	0x1b700f	function
+?ConvertPitchValue@CMcpxVoiceClient@DirectSound@@IAEXPAK@Z	0x1b7314	function
+?GetVoiceList@CMcpxVoiceClient@DirectSound@@IAEXPAEPAPAV12@@Z	0x1b7396	function
+?StopIdleVoice@CMcpxVoiceClient@DirectSound@@IAEXXZ	0x1b75e6	function
+?LoadHrtfFilter@CMcpxVoiceClient@DirectSound@@IAEXPBUHRTFSOURCEPARAMS@@PBUDS3DVOICEDATA@@@Z	0x1b7809	function
+?SetFilter@CMcpxVoiceClient@DirectSound@@IAEJPBUDSFILTERDESC@@@Z	0x1b7978	function
+?GetPosition@CMcpxVoiceClient@DirectSound@@IAEKXZ	0x1b7ac2	function
+?Initialize@CMcpxNotifier@DirectSound@@QAEXKK@Z	0x1b7b4d	function
+?Initialize@CMcpxNotifier@DirectSound@@QAEXG@Z	0x1b7b6b	function
+?Commit3dVoiceData@CMcpxVoiceClient@DirectSound@@IAEXXZ	0x1b7f03	function
+?DisconnectVoice@CMcpxVoiceClient@DirectSound@@IAEJXZ	0x1b8190	function
+??_GCMcpxVoiceClient@DirectSound@@UAEPAXI@Z	0x1b849b	function
+# mcpbuf.cpp
+?SetBufferBase@CMcpxBuffer@DirectSound@@AAEXK@Z	0x1b84b6	function
+?DetachBuffer@CMcpxBuffer@DirectSound@@AAEXXZ	0x1b8528	function
+?PlayFromStart@CMcpxBuffer@DirectSound@@AAEXK@Z	0x1b856b	function
+?PlayFromPosition@CMcpxBuffer@DirectSound@@AAEXKK@Z	0x1b86ac	function
+?GetCurrentPosition@CMcpxBuffer@DirectSound@@QAEJPAK0@Z	0x1b88e0	function
+?ServiceVoiceInterrupt@CMcpxBuffer@DirectSound@@UAEHXZ	0x1b89bf	function
+?SignalNotifies@CMcpxBuffer@DirectSound@@AAEXKH@Z	0x1b8a06	function
+?SignalStopNotifies@CMcpxBuffer@DirectSound@@AAEXXZ	0x1b8a67	function
+?RemoveDeferredCommand@CMcpxBuffer@DirectSound@@UAEXK@Z	0x1b8ad0	function
+?AttachBuffer@CMcpxBuffer@DirectSound@@AAEJXZ	0x1b8b46	function
+?AttachMixBin@CMcpxBuffer@DirectSound@@AAEXXZ	0x1b8bab	function
+?ServiceNotifies@CMcpxBuffer@DirectSound@@AAEXXZ	0x1b8bfd	function
+?ActivateBuffer@CMcpxBuffer@DirectSound@@AAEJXZ	0x1b8c9c	function
+?DeactivateBuffer@CMcpxBuffer@DirectSound@@AAEXXZ	0x1b8ed1	function
+?SetFormat@CMcpxBuffer@DirectSound@@UAEJXZ	0x1b8f1e	function
+?ServiceVoiceOff@CMcpxBuffer@DirectSound@@AAEXXZ	0x1b8faf	function
+??1CMcpxBuffer@DirectSound@@UAE@XZ	0x1b8fca	function
+?ServiceDeferredCommand@CMcpxBuffer@DirectSound@@UAEXKK@Z	0x1b9038	function
+??_GCMcpxBuffer@DirectSound@@UAEPAXI@Z	0x1b9087	function
+?ScheduleDeferredCommand@CMcpxBuffer@DirectSound@@UAEHK_JK@Z	0x1b8aa1	function
+# cipher.cpp
+?StepShiftRegister@@YGX_KPAXK@Z	0x1b9db4	function
+# epdsp.cpp
+?GetScratchSize@CMcpxEPDspManager@DirectSound@@SGKXZ	0x1bb399	function
+?GetOverlay@CMcpxEPDspManager@DirectSound@@SGXKPAPBXPAK@Z	0x1bb39f	function
+??0CMcpxEPDspManager@DirectSound@@QAE@XZ	0x1bb43d	function
+?GetState@CMcpxEPDspManager@DirectSound@@QAEPAUEP_ENCODER_STATE@2@XZ	0x1bb44a	function
+?MapScratch@CMcpxEPDspManager@DirectSound@@AAEXK@Z	0x1bb44e	function
+?SetInput@CMcpxEPDspManager@DirectSound@@QAEXKK@Z	0x1bb4c5	function
+?SetOutput@CMcpxEPDspManager@DirectSound@@QAEXKK@Z	0x1bb4ed	function
+??1CMcpxEPDspManager@DirectSound@@QAE@XZ	0x1bb532	function
+?Initialize@CMcpxEPDspManager@DirectSound@@QAEXPAVCMcpxGPDspManager@2@@Z	0x1bb54f	function
+# ac97.cpp
+??0CAc97Device@DirectSound@@QAE@XZ	0x1bab52	function
+?WaitForCodec@CAc97Device@DirectSound@@CGHXZ	0x1bab5a	function
+?ResetController@CAc97Device@DirectSound@@AAEHXZ	0x1bab87	function
+?TakeInterrupts@CAc97Device@DirectSound@@AAEXXZ	0x1babd7	function
+?WriteCodec@CAc97Device@DirectSound@@CGHKG@Z	0x1babeb	function
+?InitializeCodec@CAc97Device@DirectSound@@AAEJXZ	0x1bac08	function
+?Pause@CAc97Channel@DirectSound@@QAEXXZ	0x1bac20	function
+?SetPrds@CAc97Channel@DirectSound@@QAEXEEHH@Z	0x1bac4f	function
+?SetSpdifFormat@CAc97Channel@DirectSound@@QAEXK@Z	0x1bacdf	function
+?SetPosition@CAc97Channel@DirectSound@@QAEXK@Z	0x1bad10	function
+?TakeInterruptsHandler@CAc97Device@DirectSound@@CGEPAX@Z	0x1bad3e	function
+?CreateChannel@CAc97Device@DirectSound@@QAEJKPAPAVCAc97Channel@2@@Z	0x1bad4c	function
+?AttachBuffer@CAc97Channel@DirectSound@@QAEXKK@Z	0x1badb4	function
+?Stop@CAc97Channel@DirectSound@@QAEXH@Z	0x1baeb7	function
+?Initialize@CAc97Channel@DirectSound@@QAEJKP6GXPAX@Z0@Z	0x1baf5f	function
+??1CAc97Channel@DirectSound@@QAE@XZ	0x1bb001	function
+?ServiceInterrupt@CAc97Channel@DirectSound@@QAEXXZ	0x1bb04f	function
+?ServiceInterrupt@CAc97Device@DirectSound@@AAEKXZ	0x1bb0a6	function
+?ServiceDpc@CAc97Device@DirectSound@@AAEXXZ	0x1bb17a	function
+?InterruptHandler@CAc97Device@DirectSound@@CGEPAUKINTERRUPT@@PAX@Z	0x1bb1d3	function
+?DpcHandler@CAc97Device@DirectSound@@CGXPAUKDPC@@PAX11@Z	0x1bb1e4	function
+?ReleaseChannel@CAc97Device@DirectSound@@QAEXK@Z	0x1bb1f0	function
+?Terminate@CAc97Device@DirectSound@@QAEXXZ	0x1bb22f	function
+?ShutdownHandler@CAc97Device@DirectSound@@CGXPAUHAL_SHUTDOWN_REGISTRATION@@@Z	0x1bb29e	function
+??1CAc97Device@DirectSound@@QAE@XZ	0x1bb2ad	function
+?Initialize@CAc97Device@DirectSound@@QAEJK@Z	0x1bb2ba	function
+# mcpxcore.cpp
+?InitializeVoiceProcessor@CMcpxCore@DirectSound@@AAEJXZ	0x1b9f29	function
+?InitializeGP@CMcpxCore@DirectSound@@AAEJXZ	0x1b9ffc	function
+?InitializeAc97@CMcpxCore@DirectSound@@AAEJXZ	0x1ba2df	function
+?MapPage@CMcpxCore@DirectSound@@SGKPAPAEPAK1@Z	0x1ba53a	function
+?AllocateContext@CMcpxCore@DirectSound@@SGJPAUMCPX_ALLOC_CONTEXT@@KK@Z	0x1ba577	function
+?InitializeDsps@CMcpxCore@DirectSound@@AAEJXZ	0x1ba630	function
+?InitializeFrontEnd@CMcpxCore@DirectSound@@AAEJXZ	0x1ba724	function
+?AllocateMemory@CMcpxCore@DirectSound@@AAEJXZ	0x1ba7f1	function
+?SetIdleVoice@CMcpxCore@DirectSound@@QAEHH@Z	0x1ba971	function
+??_GCMcpxCore@DirectSound@@UAEPAXI@Z	0x1baa4e	function
+# the linker kept one of several equal functions
+??$__AddRef@VCDirectSoundBufferSettings@DirectSound@@@DirectSound@@YGPAVCDirectSoundBufferSettings@0@PAV10@@Z	0x1b1bc6	merged
+??$__AddRef@VCMcpxAPU@DirectSound@@@DirectSound@@YGPAVCMcpxAPU@0@PAV10@@Z	0x1b1bc6	merged
+??$__AddRef@VCDirectSoundSettings@DirectSound@@@DirectSound@@YGPAVCDirectSoundSettings@0@PAV10@@Z	0x1b1bc6	merged
+??$__AddRef@VCMcpxHeap@DirectSound@@@DirectSound@@YGPAVCMcpxHeap@0@PAV10@@Z	0x1b1bc6	merged
+?AndStatus@@YIXPCGG@Z	0x1b6de3	merged	mcpvoice.cpp
+?AndStatus@@YIXPCGG@Z	0x1b6de3	merged	mcpbuf.cpp
+?OrStatus@@YIXPCGG@Z	0x1b6de7	merged	mcpvoice.cpp
+?OrStatus@@YIXPCGG@Z	0x1b6de7	merged	mcpbuf.cpp
+??2@YAPAXI@Z	0x1b0bdf	merged	ac97.cpp
+??2@YAPAXI@Z	0x1b0bdf	merged	epdsp.cpp
+??2@YAPAXI@Z	0x1b0bdf	merged	mcpxcore.cpp
+# variables and tables of these files
+_g_abFlatHrtfFilter	0x1cdf9c	data	mcpvoice.cpp
+?m_adwEpFifoSizes@CMcpxCore@DirectSound@@2QBKB	0x1ce070	data
+?dwSamples@?1??InitializeSetupEngine@CMcpxCore@DirectSound@@QAEXXZ@4KB	0x1ce078	data	mcpxcore.cpp
+_g_adwChannelRegisters	0x1ce098	data	ac97.cpp
+_g_adwChannelInterrupts	0x1ce0a4	data	ac97.cpp
+?g_dwIdleVoicesStopped@@3KA	0x1ce6ec	data
+?m_pDevice@CAc97Device@DirectSound@@0PAV12@A	0x1ce6f8	data
+?m_Interrupt@CAc97Device@DirectSound@@0UKINTERRUPT@@A	0x1ce700	data
+_g_qwShiftRegister	0x1ce840	data	cipher.cpp
+?$S1@?1??InitializeSetupEngine@CMcpxCore@DirectSound@@QAEXXZ@4IA	0x1ce948	data	mcpxcore.cpp
+??_7CMcpxVoiceClient@DirectSound@@6B@	0x20f264	data
+??_7CMcpxBuffer@DirectSound@@6B@	0x20f28c	data
+??_7CMcpxCore@DirectSound@@6B@	0x20f2cc	data
+_g_aVoiceListRegisters	0x1cdf78	data	mcpvoice.cpp
+?g_dwFirst2dVoice@@3KB	0x1cdf74	data
+?m_dwGpFifoSize@CMcpxCore@DirectSound@@2KB	0x1ce06c	data
+?g_pbAc97Codec@@3QAEA	0x1ce07c	data
+?g_pbAc97Controller@@3QAEA	0x1ce080	data
+?g_wfxAc97@@3UtWAVEFORMATEX@@B	0x1ce084	data
+?g_dwAc97BufferSize@@3KB	0x1ce0a0	data
+_g_adwEpState	0xfc0900	data
+# dscommon.cpp
+?m_dwPoolUsage@CMemoryManager@DirectSound@@0AAKA	0x1ce798	data
+?m_dwPhysicalUsage@CMemoryManager@DirectSound@@0AAKA	0x1ce794	data
+# heap.cpp
+?m_dwHeapSize@CMcpxHeap@DirectSound@@0AAKA	0x1ce83c	data
+?m_dwHeapUsed@CMcpxHeap@DirectSound@@0AAKA	0x1ce838	data
+# mcpapu.cpp
+?dwNumber@?1??WaitForFrontEnd@CMcpxAPU@DirectSound@@AAEXXZ@4KA	0x1ce6e4	data	mcpapu.cpp
+_g_dwDirectSoundDebugLevel	0x1ce0b4	data
+_g_dwDirectSoundDebugBreakLevel	0x1ce0b8	data
+_g_dwUnread1ce0bc	0x1ce0bc	data
+_g_dwUnread1ce0c0	0x1ce0c0	data

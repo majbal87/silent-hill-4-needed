@@ -1,0 +1,8 @@
+# What stands where in the program. Read by libs/tools/judge.py, which says what the columns mean: name in the object file, address, kind, and for a static name its file
+_XMVDecoder_GetAudioDescriptor@12	0x1ced77	function
+# the next names are ours
+_UpdateTimeElapsed@12	0x1cedbe	function
+@ReadOneBit@4	0x1d2c0a	function
+_AddDCToBlock@16	0x1d5331	function
+_IsFlat@36	0x1d59f7	function
+_g_TicksPerMillisecond	0x1f6398	data

@@ -1,0 +1,8 @@
+/* The identifiers of COM's first interfaces. Microsoft's file is made by its interface compiler out of unknwn.idl; the same numbers stand as texts in unknwn.h. */
+#include <windows.h>
+#define INITGUID
+#include <guiddef.h>                                    /* once more: behind INITGUID, DEFINE_GUID is a definition */
+
+DEFINE_GUID(IID_IUnknown,      0x00000000, 0x0000, 0x0000, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x46);
+DEFINE_GUID(IID_AsyncIUnknown, 0x000e0000, 0x0000, 0x0000, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x46);
+DEFINE_GUID(IID_IClassFactory, 0x00000001, 0x0000, 0x0000, 0xC0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x46);

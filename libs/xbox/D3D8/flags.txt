@@ -1,0 +1,5 @@
+# The settings of cl.exe 7.1 for this library, one line. Found by trial
+# /Gz: a function that names no convention is __stdcall; it shows in the static functions of present.cpp. No /Ob1 (only what is marked "inline" is written in place):
+# with it ten functions of interrupt.cpp, pixeljar.cpp and mpcore.cpp are not equal. /O2 has /Ob2 in it: the compiler chooses. One function must be kept from it: D3DDevice_SetRenderStateNotInline (state.cpp)
+# mpcore.cpp, mphal.cpp, mpmode.cpp and mpscan.cpp are built for size: a #pragma in each of them. convert.cpp has settings of its own, for FloatToLong
+/O2 /Gz

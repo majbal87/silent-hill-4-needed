@@ -1,0 +1,20 @@
+# Where the division of the code in functions.tsv is wrong: address, bytes, kind, reason (libs/tools/judge.py)
+0x1cf93d	491	function	ConvertBlockToX8R8G8B8: one routine up to its ret at 0x1cfb25; the pieces below are places inside it that it reaches through an address in ebx or by a jump
+0x1cf990	0	function	inside ConvertBlockToX8R8G8B8
+0x1cf9a8	0	function	inside ConvertBlockToX8R8G8B8
+0x1cf9e2	0	function	inside ConvertBlockToX8R8G8B8
+0x1cf9f9	0	function	inside ConvertBlockToX8R8G8B8
+0x1cfa43	0	function	inside ConvertBlockToX8R8G8B8
+0x1cfd04	511	function	ConvertBlockToA8R8G8B8: the same, up to its ret at 0x1cff00
+0x1cfd57	0	function	inside ConvertBlockToA8R8G8B8
+0x1cfd6f	0	function	inside ConvertBlockToA8R8G8B8
+0x1cfda9	0	function	inside ConvertBlockToA8R8G8B8
+0x1cfdc0	0	function	inside ConvertBlockToA8R8G8B8
+0x1cfe0a	0	function	inside ConvertBlockToA8R8G8B8
+0x1d6e08	16	data	g_BackPairs: two pairs; g_MixBins stands directly behind, and the program leads to it only with an address 8 bytes lower
+0x1d6d00	12	data	g_FirstLevels: twelve codes; the next table is reached only with an address 46 lower (code 46 is its first)
+0x1d6d0c	16	data	g_Longer: codes 46 to 58 and three bytes of filling; the next table is reached only with an address 59 lower
+0x1d6d30	128	data	g_PlaceWeights: 64 places; the next table is reached only with an address 1 higher, by the way plus 1
+0x1d6db0	16	data	g_SlopeOfWay: ways -1 to 11 and three bytes of filling; g_AboveSteep is reached only from its third entry
+0x1d6868	739	function	DecodeOtherKeyPicture: up to its ret 8; behind it stand the constants of the MMX routines
+0x1d6cd0	48	data	g_WaysAbove: twelve codes; the next table is reached only with an address 5 lower

@@ -1,0 +1,4 @@
+# What stands where in the program. Read by libs/tools/judge.py, which says what the columns mean: name in the object file, address, kind, and for a static name its file
+?GetMaxDeviceTypeCount@IUsbInit@@QAEKPAUXPP_DEVICE_TYPE@@@Z	0x1f67f9	function
+_XInputSetState@8	0x1f744f	function
+@XID_fSendDeviceReport@8	0x1f7df9	function

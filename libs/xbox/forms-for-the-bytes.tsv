@@ -1,0 +1,215 @@
+# Every place in the Xbox library sources where the text serves the bytes, and all assembly. What the kinds mean: forms-for-the-bytes.md. `grep -v '^#' libs/xbox/forms-for-the-bytes.tsv | cut -f1 | sort | uniq -c` counts the kinds
+# kind	sort	file	function, helper or variables	what stands there	what was tried, or for assembly how much
+trick	two ways that do the same	D3D8/capture.cpp	CaptureAfterSwap	both ways of a question give the same number; the program shows that something was asked, not what. The question is made up by us	written once: differs
+trick	two ways that do the same	DSOUND/heap.cpp	CMcpxBufferManager::Allocate	two branches with the same line, and a question whether the list is empty in front of a loop that finds that out itself	one question, `continue`, without the first question, and five more: all differ
+trick	two ways that do the same	DSOUND/i3dl2.cpp	CI3dl2Source::Get1PoleLoPass	three questions that all give 0. The listener's function of the same name has the three with three answers, so the text was most likely copied from there	one question; without the second: both differ
+trick	two ways that do the same	XPP/isr.cpp	OHCD_FollowSoundClock	"> 3" and "< -3" as two questions with the same lines behind them	one question, written five ways: all differ. `else if` gives the same bytes
+trick	work without a sense	D3D8/lazystate.cpp	SetMaterialPower	the six numbers of the back go through a volatile pointer, those of the front do not, and the command in front of the back's is taken out of volatile by a cast	without volatile, whole numbers, another order, other loops, 17 texts: all differ
+trick	work without a sense	XPP/usbdev.cpp	IUsbDevice::SetExternalPortWithHub	a question turned round, kept in a BOOL and asked at once	a plain if, both ways round: differ
+trick	work without a sense	DSOUND/cipher.cpp	StepShiftRegister	a 64-bit number copied as two halves, the upper first	one assignment, memcpy, a structure, `? :`: all differ
+trick	work without a sense	XAPILIB/heap.c	RtlpRemoveFreeBlock (macro), in RtlReAllocateHeap	the answer of RtlCompareMemoryUlong is kept in a variable that nobody reads; a message of the developers' version may have used it	the call alone: RtlReAllocateHeap differs
+trick	a promise	XMV/decoder.c	XMVDecoder_EnableAudioStream	`__assume(pDecoder != 0);` in front of the first line. It makes no code and turns two registers in an address	without it; a question whose answer is thrown away: both differ
+trick	volatile	XMV/blocks.c	DecodeMovedPicture	one store of a local as if it were volatile, so that it gets its place in memory as in the program	a plain store: differs. No other plain text was found in three rounds
+trick	kept out of place	D3D8/state.cpp	D3DDevice_SetRenderStateNotInline, for D3DDevice_SetRenderState_ZBias	`__declspec(noinline)`. The function's own name says the same	without it: ZBias differs. Either of the two in a file of its own gives the bytes, but breaks the order of the functions
+trick	one variable for two things	D3D8/lazystate.cpp	LazySetFog	Start and End hold the distances of the fog, then a factor and a sum	names of their own: differs
+trick	large macros	D3D8/lazystate.cpp	FIXED_TEXTURE_MODE, ADJUST_TEXTURE_MODE, in LazySetShaderStageProgram	two macros of 13 and 16 lines that write into a parameter	as functions, five ways: all differ
+trick	names	D3D8/dxgcreate.cpp	CDevice::Init	22 local objects whose names were searched for, because the compiler lays them out by the name	plain names: differ
+trick	names	D3D8/capture.cpp	the twelve static variables of the film	names picked for their order	four plainer names: the variables lie otherwise (no function changes its bytes, but its links)
+trick	only for the order	XGRAPHC/swizzle.h	SwizzleJob	an empty constructor, written out	without it the bytes are the same, and XGSwizzleRect and XGUnswizzleRect change places
+trick	work without a sense	XAPILIB/filehops.c	SetFilePointer, SetFilePointerEx	an empty statement behind `default:`, in front of `case FILE_CURRENT`. The program asks for FILE_CURRENT although every other number goes the same way, so something stood there	without it; the two labels the other way round; only `default`; `if` in place of `switch`: all differ. An empty block, a jump, or `dwMoveMethod = FILE_CURRENT;` there: the same bytes
+trick	volatile	D3DX8/tex/cd3dxcodec.cpp	F2I (here and in cd3dxblt.cpp)	a volatile local for the result of fistp, so that the compiler takes the number out of memory at once; the word itself is our guess	without volatile: 16 functions differ (15 in cd3dxcodec.cpp, 1 in cd3dxblt.cpp). On the PC, where the same word stands, 16 other texts were tried too: none gives all bytes
+ordinary	a value in steps, or in a variable of its own	D3D8/combiner.cpp	UpdateCombiners	`Part`, which gathers what goes into Input, at 17 places	one line; gathered in Input itself: both differ
+ordinary	a value in steps, or in a variable of its own	D3D8/lazystate.cpp	SetMaterialColors	r, g and b in two lines each, twice	one line each: both differ
+ordinary	a value in steps, or in a variable of its own	D3D8/lazystate.cpp	LazySetPointParams	a factor in three steps with a command in between	one line: differs
+ordinary	a value in steps, or in a variable of its own	D3D8/lazystate.cpp	LazySetTextureTransform	the end of the piece in a variable	without it: differs
+ordinary	a value in steps, or in a variable of its own	D3D8/pusher.cpp	D3DDevice_BeginStateBig	two numbers in five lines	max() in the call: differs
+ordinary	a value in steps, or in a variable of its own	D3D8/pusher.cpp	DistanceToMark	Distance is first an address, then the difference	one line: differs
+ordinary	a value in steps, or in a variable of its own	D3D8/pusher.cpp	GetReadPointer	a pointer for one reading	without it: differs
+ordinary	a value in steps, or in a variable of its own	D3D8/interrupt.cpp	ServiceGrInterrupt	a mask in a line of its own	one line: differs
+ordinary	a value in steps, or in a variable of its own	D3DX8/tex/cd3dximage.cpp	CD3DXImage::LoadTGA	a product in two lines	one line, both ways round: differ
+ordinary	a value in steps, or in a variable of its own	DSOUND/mcpvoice.cpp	CMcpxVoiceClient::RemoveActiveVoice	a mask in a line of its own; the same in SetFilter	one line: differs
+ordinary	a value in steps, or in a variable of its own	DSOUND/i3dl2.cpp	CI3dl2Listener::CalculateI3dl2	a product in two lines	one line: differs
+ordinary	a value in steps, or in a variable of its own	DSOUND/mcpxcore.cpp	CMcpxCore::InitializeGP	a variable for each of four copies from register to register	without it: differs
+ordinary	a value in steps, or in a variable of its own	DSOUND/hrtf.cpp	CFullHRTFSource::GetDistanceVolume	what is left of the distance in a variable of its own, set behind the two points	taken off in place: differs
+ordinary	a value in steps, or in a variable of its own	XPP/isoch.cpp	OHCD_fIsochStartTransfer	an index in two lines, and a variable of its own for the first frame	one line; one variable: both differ
+ordinary	a value in steps, or in a variable of its own	XPP/usbdev.cpp	IUsbDevice::SetExternalPort	a block with two variables for the arguments of two calls	without them: differs
+ordinary	a value in steps, or in a variable of its own	XPP/schedule.cpp	OHCD_ScheduleInitialize	a pointer to the schedule for its two fields. It could be called a trick; OHCD_ScheduleAddEndpointPeriodic in the same file has the very same variable	without it: differs
+ordinary	a value in steps, or in a variable of its own	LIBCMT/tenpow.c	__ld12mul	three of four places have a pointer, the fourth not	with a pointer: differs
+ordinary	a small function or a macro	XMV/otherkey.c	PUT, PUT_CLIPPED, PUT_VALUE	one step written in three ways; the bytes chose which stands where	PUT for all PUT_VALUE: differs
+ordinary	a small function or a macro	D3DX8/tex/cd3dxcodec.cpp	Clamp, CLAMP	the same as a function for whole numbers and as a macro for floats	a function for floats too: differs
+ordinary	a small function or a macro	DSOUND/dsapi.h	AppendToList beside InsertTailList	two small functions for the same thing with two stores the other way round; the program has both orders	one for both, both ways: differ
+ordinary	which question, which loop	XPP/devenumstage.cpp	USBD_DeviceEnumStage5	the call for a failure at three places	once at the end: differs
+ordinary	which question, which loop	XAPILIB/heap.c	RtlAllocateHeap	a `default` that no value reaches	without it: differs
+ordinary	which question, which loop	XAPILIB/heap.c	RtlpDeCommitFreeBlock	the call for a failure twice	once, two ways: differ
+ordinary	which question, which loop	XPP/roothub.cpp	OHCD_RootHubProcessHotPlug	the loop over the sockets counts from 0 though they are numbered from 1	from 1: differs
+ordinary	order of lines	XAPILIB/heap.c	RtlpInitializeHeapSegment	Flags and SegmentIndex are set first	last: differs
+ordinary	order of lines	XAPILIB/xapiinit.c	XapiInitProcess	two questions for two bits, and one last question at the end	one question; without the last: both differ
+ordinary	order of lines	XPP/isoch.cpp	OHCD_fIsochOpenEndpoint	the order of the statements	the address of the next descriptor later; Speed later; Speed left out: all differ
+ordinary	order of lines	XPP/transfer.cpp	OHCD_fProgramTransfer	the order in which the fields are set, and a block round two variables. It could be called a trick	block away; two fields exchanged: both differ
+ordinary	one variable for two things	D3D8/math.cpp	InvertMatrix	x, y and z hold columns, then the upper half of the result; which variables share a place on the stack shows it	the result in variables of its own: differs
+ordinary	against the public source	D3DX8/jpeg/jdhuff.cpp	process_restart	GLOBAL where the public file has LOCAL	LOCAL: differs
+ordinary	settings of a file	D3D8/mpcore.cpp	mpcore.cpp, mphal.cpp, mpmode.cpp, mpscan.cpp	four files for size in a library for speed, by a #pragma. /O1 /Gz for the file gives the same bytes for the first three
+ordinary	settings of a file	D3D8/convert.cpp	FloatToLong	/arch:SSE for this file, so that `return (LONG)x;` becomes cvttss2si	without it: differs
+shown	read and not used	XPP/roothub.cpp	OHCD_RootHubProcessInterrupt	a register is read and the value dropped	without it: differs
+shown	read and not used	DSOUND/mcpvoice.cpp	CMcpxVoiceClient::VoiceOn	a member read for nothing	without it: differs
+shown	read and not used	D3D8/mpscan.cpp	FlushWriteCache	a reading that makes the chip finish its writes
+shown	read and not used	D3D8/mphal.cpp	HalFifoOpenChannel	Caches is read from the chip and never used	without it: differs
+shown	question for nothing	XAPILIB/error.c	GetLastError, SetLastError	an if with nothing in it, in both	without them: differs
+shown	question for nothing	XAPILIB/xsign.c	XapiKeyedSignatureBegin	a limit of 64 bytes for 16 numbers, a slip of the original
+shown	store for nothing	XPP/isr.cpp	OHCD_fProcessFailedTD	a status that the next line writes over	without it: differs
+shown	store for nothing	LIBCMT/intrncvt.c	_ShrMan	a local that is volatile, because the program stores it and reads it back	without volatile: differs
+shown	sum in two steps	XMV/smooth.c	SmoothEdges	16 taken away, then 4 added. It could be called a trick; the program has both instructions	one sum, five ways: all differ
+shown	loop for nothing	D3DX8/tex/d3dx8tex.cpp	D3DXCheckTextureRequirements	the levels of a depth of 1 are counted and not used	without the loop: differs
+shown	loop for nothing	XMV/motion_mmx.c	MoveSquare, MoveSquareRounded	a loop for 16 points that never runs
+shown	cast	XPP/transfer.cpp	OHCD_fProgramBulkTransfer, OHCD_fProgramControlTransfer	a BOOL cut to a byte before it is asked	without the cast: differ
+shown	without a value	DSOUND/mcpxcore.cpp	CMcpxCore::InitializeGP	two bits are set in a variable that never got a value
+shown	rows of nop	XGRAPHC/swizzle.cpp	NOPS_28, NOPS_6	28 times nop in nine loops, in one of them 6 more. Why is not known
+forced	__forceinline that is needed	D3D8/capture.cpp	SendPicture	with plain __inline the compiler would call it, or write a copy that the program has not	callers that differ then: CapturePicture
+forced	__forceinline that is needed	D3D8/d3dbase.cpp	GPUCopyVideoRectangle	with plain __inline the compiler would call it, or write a copy that the program has not	callers that differ then: D3DDevice_CopyRects
+forced	__forceinline that is needed	D3D8/mpcore.cpp	FinishFifo	with plain __inline the compiler would call it, or write a copy that the program has not	callers that differ then: StopFifo, ShutdownEngines
+forced	__forceinline that is needed	D3D8/pixelcont.h	GetWidth	with plain __inline the compiler would call it, or write a copy that the program has not	callers that differ then: CaptureAfterSwap
+forced	__forceinline that is needed	D3D8/pixelcont.h	GetHeight	with plain __inline the compiler would call it, or write a copy that the program has not	callers that differ then: CaptureAfterSwap
+forced	__forceinline that is needed	D3D8/present.cpp	SwapFlipValue	with plain __inline the compiler would call it, or write a copy that the program has not	callers that differ then: SwapCopy, D3DDevice_Swap
+forced	__forceinline that is needed	D3DX8/tex/cd3dximage.h	operator delete	with plain __inline the compiler would call it, or write a copy that the program has not	callers that differ then: several destructors
+forced	__forceinline that is needed	D3DX8/tex/cd3dximage.h	operator delete[]	with plain __inline the compiler would call it, or write a copy that the program has not	callers that differ then: CD3DXBlt::BltCopy and others
+forced	__forceinline that is needed	D3DX8/tex/xd3d.h	CreateTexture	with plain __inline the compiler would call it, or write a copy that the program has not	callers that differ then: D3DXCreateTextureFromFileInMemoryEx
+forced	__forceinline that is needed	D3DX8/tex/xd3d.h	GetSurfaceLevel	with plain __inline the compiler would call it, or write a copy that the program has not	callers that differ then: D3DXFilterTexture and others
+forced	__forceinline that is needed	LIBCMT/tidtable.c	_ptdslot	with plain __inline the compiler would call it, or write a copy that the program has not	callers that differ then: _getptd, _freeptd
+forced	__forceinline that is needed	XAPILIB/error.c	XapiIsXapiThread	with plain __inline the compiler would call it, or write a copy that the program has not	callers that differ then: GetLastError, SetLastError
+forced	__forceinline that is needed	XAPILIB/dm.h	DmTell	with plain __inline the compiler would call it, or write a copy that the program has not	callers that differ then: heap.c
+forced	__forceinline that is needed	DSOUND/i3dl2.cpp	LinearToMillibels	with plain __inline the compiler would call it, or write a copy that the program has not	callers that differ then: CI3dl2Source::CalculateI3dl2
+memory	by size only	XPP/ohcddata.c	OHCD_GlobalPool	two structures as arrays of numbers in a C file, because C++ has no such variables; their types are in ohcd.h
+memory	nobody reads it	XAPILIB/unread.c	the second copy of g_UnreadNumbers	values that nothing in the program reads, put where the program has them
+memory	nobody reads it	XAPILIB/charkinds.h	g_UnreadNumbers	values that nothing in the program reads, put where the program has them
+memory	nobody reads it	XAPILIB/pathmisc.c	g_Unread32e80c	values that nothing in the program reads, put where the program has them
+memory	nobody reads it	LIBCMT/lastdata.c	_unread331070	values that nothing in the program reads, put where the program has them
+memory	nobody reads it	LIBCMT/convertutf.c	the tables of ConvertUTF	values that nothing in the program reads, put where the program has them
+memory	nobody reads it	D3D8/vshader.cpp	g_Unread18df90	values that nothing in the program reads, put where the program has them
+memory	nobody reads it	D3D8/globals.cpp	g_UnreadOnes, g_UnreadColorScales, g_UnreadNibbles	values that nothing in the program reads, put where the program has them
+memory	nobody reads it	DSOUND/globals.cpp	g_fUnused_1ce0f4 and four numbers	values that nothing in the program reads, put where the program has them
+memory	nobody reads it	D3DX8/jpeg/jdhuff.cpp	twoexpnminusone, oneminustwoexpn	values that nothing in the program reads, put where the program has them
+assembly	the signs speak for it	D3D8/convert.cpp	Exp	x87 in an order that this compiler does not give (fyl2x, f2xm1, fscale)	nothing but assembly, 82 bytes
+assembly	the signs speak for it	D3D8/convert.cpp	Log	x87 in an order that this compiler does not give (fyl2x, f2xm1, fscale)	nothing but assembly, 11 bytes
+assembly	the signs speak for it	D3D8/draw.cpp	CopyToPusher	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 144 bytes
+assembly	the signs speak for it	D3D8/draw.cpp	D3DDevice_DrawVerticesUP	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 357 bytes
+assembly	the signs speak for it	D3D8/draw.cpp	D3DDevice_DrawIndexedVerticesUP	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 311 bytes
+assembly	the signs speak for it	D3D8/draw.cpp	D3DDevice_DrawIndexedVertices	MMX, prefetchnta, movntq, set on lines of 16 bytes; its two small copies (rep movsd) differ as memcpy	assembly inside C, 599 bytes
+assembly	our inference	D3D8/dxgcreate.cpp	GetKernelDebugger	reads through fs; __readfsdword and __readfsbyte give other bytes at the callers	nothing but assembly, only inside its callers
+assembly	the signs speak for it	D3D8/dxgcreate.cpp	Init	wbinvd, for which this compiler has no word	assembly inside C, 1221 bytes
+assembly	our inference	D3D8/interrupt.cpp	ReportError	int 3; __debugbreak gives other bytes at the callers	assembly inside C, 72 bytes
+assembly	the signs speak for it	D3D8/math.cpp	TransformVector	SSE on memory without a frame for its 16-byte lines; x87 with fxch	nothing but assembly, 87 bytes
+assembly	the signs speak for it	D3D8/math.cpp	MatrixProduct4x4	SSE on memory without a frame for its 16-byte lines; x87 with fxch	nothing but assembly, 250 bytes
+assembly	the signs speak for it	D3D8/math.cpp	InverseSqrt	SSE on memory without a frame for its 16-byte lines; x87 with fxch	assembly inside C, 89 bytes
+assembly	the signs speak for it	D3D8/mpclock.cpp	ReadClock	rdtsc, for which this compiler has no word	nothing but assembly, 3 bytes
+assembly	our inference	D3D8/pixeljar.cpp	Log2	bsf; _BitScanForward gives other bytes	nothing but assembly, 12 bytes
+assembly	our inference	D3D8/pusher.cpp	FlushWrites	sfence, emms; _mm_sfence and _m_empty give other bytes	assembly inside C, only inside its callers
+assembly	our inference	D3D8/pusher.cpp	BlockOnTime	sfence, emms; _mm_sfence and _m_empty give other bytes	assembly inside C, 362 bytes
+assembly	the signs speak for it	D3D8/state.cpp	D3DDevice_SetRenderState_Simple	a loop back to the top and two registers kept over a call	nothing but assembly, 39 bytes
+assembly	the signs speak for it	D3D8/vshader.cpp	D3DDevice_SetVertexShaderConstant1	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 95 bytes
+assembly	the signs speak for it	D3D8/vshader.cpp	D3DDevice_SetVertexShaderConstant4	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 162 bytes
+assembly	the signs speak for it	D3D8/vshader.cpp	D3DDevice_SetVertexShaderConstantNotInlineFast	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 210 bytes
+assembly	the signs speak for it	D3DX8/jpeg/jdcolor.cpp	MYCbCr2RGB	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 316 bytes
+assembly	the signs speak for it	D3DX8/jpeg/jdcolor.cpp	ycc_rgb_convert	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 542 bytes
+assembly	the signs speak for it	D3DX8/jpeg/jutils.cpp	IsMMX	cpuid, for which this compiler has no word	nothing but assembly, 50 bytes
+assembly	the signs speak for it	D3DX8/jpeg/mifst.cpp	midct8x8aan	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 3539 bytes
+assembly	the signs speak for it	D3DX8/jpeg/miint.cpp	midct8x8llm	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 1720 bytes
+assembly	the signs speak for it	D3DX8/jpeg/pifst.cpp	pidct8x8aan	halves of registers, instructions in pairs for the Pentium, readings only to fill the cache	nothing but assembly, 869 bytes
+assembly	the signs speak for it	D3DX8/jpeg/piint.cpp	pidct8x8llm	halves of registers, instructions in pairs for the Pentium, readings only to fill the cache	nothing but assembly, 1149 bytes
+assembly	the signs speak for it	D3DX8/tex/cd3dxblt.cpp	F2IBegin	fldcw and fistp, which this compiler never writes so	assembly inside C, only inside its callers
+assembly	the signs speak for it	D3DX8/tex/cd3dxblt.cpp	F2I	fldcw and fistp, which this compiler never writes so	nothing but assembly, only inside its callers
+assembly	the signs speak for it	D3DX8/tex/cd3dxblt.cpp	F2IEnd	fldcw and fistp, which this compiler never writes so	assembly inside C, only inside its callers
+assembly	the signs speak for it	D3DX8/tex/cd3dxcodec.cpp	F2IBegin	fldcw and fistp, which this compiler never writes so	assembly inside C, 32 bytes
+assembly	the signs speak for it	D3DX8/tex/cd3dxcodec.cpp	F2I	fldcw and fistp, which this compiler never writes so	nothing but assembly, only inside its callers
+assembly	the signs speak for it	D3DX8/tex/cd3dxcodec.cpp	F2IEnd	fldcw and fistp, which this compiler never writes so	assembly inside C, only inside its callers
+assembly	our inference	DSOUND/dsapi.h	KeGetCurrentIrql	reads through fs; __readfsdword and __readfsbyte give other bytes at the callers	nothing but assembly, only inside its callers
+assembly	our inference	DSOUND/dsapi.h	KeIsExecutingDpc	reads through fs; __readfsdword and __readfsbyte give other bytes at the callers	nothing but assembly, only inside its callers
+assembly	not known	DSOUND/dsapi.h	FloatToLong	`return (long)x;` with /arch:SSE gives the same bytes (so it stands in D3D8/convert.cpp); in these files the setting changes other functions	nothing but assembly, 9 bytes
+assembly	our inference	DSOUND/dsapi.h	lsb	bsf; _BitScanForward gives other bytes	nothing but assembly, 4 bytes
+assembly	the signs speak for it	DSOUND/dsmath.cpp	RatioToPitch	x87 in an order that this compiler does not give (fyl2x, f2xm1, fscale)	assembly inside C, 30 bytes
+assembly	the signs speak for it	DSOUND/i3dl2.cpp	MillibelsToLinear	x87 in an order that this compiler does not give (fyl2x, f2xm1, fscale)	assembly inside C, 78 bytes
+assembly	the signs speak for it	DSOUND/mcpapu.cpp	InterlockedExchange	cmpxchg without lock, in a loop	nothing but assembly, only inside its callers
+assembly	our inference	DSOUND/mcpxcore.h	AndStatus	one `and` or `or` straight into memory; from C, two ways, the callers differ	nothing but assembly, 4 bytes
+assembly	our inference	DSOUND/mcpxcore.h	OrStatus	one `and` or `or` straight into memory; from C, two ways, the callers differ	nothing but assembly, 4 bytes
+assembly	the signs speak for it	LIBCMT/controlfp.c	_control87	the control and status word of the x87, frndint: C has no words for them	assembly inside C, 50 bytes
+assembly	the signs speak for it	LIBCMT/fpctrl.c	_statfp	the control and status word of the x87, frndint: C has no words for them	nothing but assembly, 11 bytes
+assembly	the signs speak for it	LIBCMT/fpctrl.c	_clrfp	the control and status word of the x87, frndint: C has no words for them	nothing but assembly, 12 bytes
+assembly	the signs speak for it	LIBCMT/fpctrl.c	_ctrlfp	the control and status word of the x87, frndint: C has no words for them	assembly inside C, 36 bytes
+assembly	the signs speak for it	LIBCMT/fpctrl.c	_set_statfp	the control and status word of the x87, frndint: C has no words for them	assembly inside C, 86 bytes
+assembly	the signs speak for it	LIBCMT/fpinit.c	_fpmath	the control and status word of the x87, frndint: C has no words for them	assembly inside C, 20 bytes
+assembly	the signs speak for it	LIBCMT/frnd.c	_frnd	the control and status word of the x87, frndint: C has no words for them	nothing but assembly, 17 bytes
+assembly	our inference	LIBCMT/tidtable.c	KeGetCurrentIrql	reads through fs; __readfsdword and __readfsbyte give other bytes at the callers	nothing but assembly, only inside its callers
+assembly	our inference	LIBCMT/tidtable.c	KeGetCurrentThread	reads through fs; __readfsdword and __readfsbyte give other bytes at the callers	nothing but assembly, only inside its callers
+assembly	our inference	XAPILIB/dm.h	KeGetCurrentPrcb	reads through fs; __readfsdword and __readfsbyte give other bytes at the callers	nothing but assembly, only inside its callers
+assembly	our inference	XAPILIB/error.c	KeGetCurrentIrql	reads through fs; __readfsdword and __readfsbyte give other bytes at the callers	nothing but assembly, only inside its callers
+assembly	our inference	XAPILIB/error.c	KeGetCurrentThread	reads through fs; __readfsdword and __readfsbyte give other bytes at the callers	nothing but assembly, only inside its callers
+assembly	the signs speak for it	XAPILIB/perfctr.c	QueryPerformanceCounter	rdtsc, for which this compiler has no word	nothing but assembly, 17 bytes
+assembly	our inference	XAPILIB/thread.c	KeGetCurrentIrql	reads through fs; __readfsdword and __readfsbyte give other bytes at the callers	nothing but assembly, only inside its callers
+assembly	our inference	XAPILIB/thread.c	KeGetCurrentThread	reads through fs; __readfsdword and __readfsbyte give other bytes at the callers	nothing but assembly, only inside its callers
+assembly	our inference	XAPILIB/xapi0.c	KeGetCurrentThread	reads through fs; __readfsdword and __readfsbyte give other bytes at the callers	nothing but assembly, only inside its callers
+assembly	our inference	XGRAPHC/header.cpp	Log2	bsf; _BitScanForward gives other bytes	nothing but assembly, 10 bytes
+assembly	the signs speak for it	XGRAPHC/swizzle.cpp	SwizzleWhole1	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 256 bytes
+assembly	the signs speak for it	XGRAPHC/swizzle.cpp	SwizzleWhole2	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 254 bytes
+assembly	the signs speak for it	XGRAPHC/swizzle.cpp	SwizzleWhole4	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 249 bytes
+assembly	the signs speak for it	XGRAPHC/swizzle.cpp	UnswizzleWhole1	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 227 bytes
+assembly	the signs speak for it	XGRAPHC/swizzle.cpp	UnswizzleWhole2	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 274 bytes
+assembly	the signs speak for it	XGRAPHC/swizzle.cpp	UnswizzleWhole4	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 246 bytes
+assembly	the signs speak for it	XGRAPHC/swizzle.cpp	XGSwizzleRect	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 1873 bytes
+assembly	the signs speak for it	XGRAPHC/swizzle.cpp	XGUnswizzleRect	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 1815 bytes
+assembly	the signs speak for it	XMV/bits.c	ReadCode	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 133 bytes
+assembly	the signs speak for it	XMV/blocks.c	CopyBlock	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 105 bytes
+assembly	the signs speak for it	XMV/blocks.c	CopyOverEdge	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 316 bytes
+assembly	the signs speak for it	XMV/convert.c	ConvertToYUY2	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 349 bytes
+assembly	the signs speak for it	XMV/convert.inl	CONVERT_BLOCK	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, only inside its callers
+assembly	the signs speak for it	XMV/convert.inl	CONVERT_PICTURE	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, only inside its callers
+assembly	the signs speak for it	XMV/memory.c	Zero32	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 21 bytes
+assembly	the signs speak for it	XMV/memory.c	Zero64	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 37 bytes
+assembly	the signs speak for it	XMV/memory.c	Zero128	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 69 bytes
+assembly	the signs speak for it	XMV/memory.c	Zero256	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 74 bytes
+assembly	the signs speak for it	XMV/motion_mmx.c	MoveSquare	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 641 bytes
+assembly	the signs speak for it	XMV/motion_mmx.c	MoveSquareRounded	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 888 bytes
+assembly	the signs speak for it	XMV/motion_mmx.c	MoveSquareAdd	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 511 bytes
+assembly	the signs speak for it	XMV/motion_mmx.c	MoveSquareRoundedAdd	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 485 bytes
+assembly	the signs speak for it	XMV/motion_mmx.c	MoveSquareFine	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 1645 bytes
+assembly	the signs speak for it	XMV/motion_mmx.c	MoveSquareFineAdd	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 2109 bytes
+assembly	the signs speak for it	XMV/otherkey_mmx.inl	PredictEdges	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 526 bytes
+assembly	the signs speak for it	XMV/otherkey_mmx.inl	MixEdges	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 172 bytes
+assembly	the signs speak for it	XMV/otherkey_mmx.inl	MeasureEdges	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 277 bytes
+assembly	the signs speak for it	XMV/otherkey_mmx.inl	MixEdgesAdd	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 197 bytes
+assembly	the signs speak for it	XMV/otherkey_mmx.inl	MeanAdd	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 130 bytes
+assembly	the signs speak for it	XMV/picture.c	AddDCToBlock	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 62 bytes
+assembly	the signs speak for it	XMV/smooth_mmx.inl	SmoothAcross	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 462 bytes
+assembly	the signs speak for it	XMV/smooth_mmx.inl	SmoothAlong	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 361 bytes
+assembly	the signs speak for it	XMV/transform_mmx.c	TransformKeySquare	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 1133 bytes
+assembly	the signs speak for it	XMV/transform_mmx.c	Transform8x8	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	assembly inside C, 1666 bytes
+assembly	the signs speak for it	XMV/yuy2_mmx.inl	ConvertBlockToYUY2	MMX or SSE; this compiler writes them only through its functions for them, which was not tried	nothing but assembly, 247 bytes
+assembly	our inference	XAPILIB/bitmapa.asm	1 function	one bsf, on a line of 16 bytes; the compiler's _BitScanForward gives other bytes (tried on lsb)	4 bytes
+assembly	the signs speak for it	XAPILIB/gdtcode.asm	1 function	sgdt, cli and a far jump; C has no words for the first and the last	37 bytes
+assembly	no source at all	XAPILIB/imports.asm	6 functions	jumps that the linker takes from the kernel's list; the original had no text for them	36 bytes
+assembly	the signs speak for it	LIBCMT/87cdisp.asm	9 functions	numbers handed over on the x87 or in registers, frames of other functions, fs:[0]	458 bytes
+assembly	the signs speak for it	LIBCMT/87cerr.asm	2 functions	numbers handed over on the x87 or in registers, frames of other functions, fs:[0]	83 bytes
+assembly	the signs speak for it	LIBCMT/87cfast.asm	9 functions	numbers handed over on the x87 or in registers, frames of other functions, fs:[0]	396 bytes
+assembly	the signs speak for it	LIBCMT/87cintr.asm	7 functions	numbers handed over on the x87 or in registers, frames of other functions, fs:[0]	640 bytes
+assembly	the signs speak for it	LIBCMT/87csinh.asm	2 functions	numbers handed over on the x87 or in registers, frames of other functions, fs:[0]	48 bytes
+assembly	the signs speak for it	LIBCMT/87fsinh.asm	5 functions	numbers handed over on the x87 or in registers, frames of other functions, fs:[0]	252 bytes
+assembly	the signs speak for it	LIBCMT/87tran.asm	5 functions	numbers handed over on the x87 or in registers, frames of other functions, fs:[0]	503 bytes
+assembly	proved by a public source	LIBCMT/_stricmp.asm	1 function	the runtime's published source has it as assembly	78 bytes
+assembly	proved by a public source	LIBCMT/_strnicm.asm	1 function	the runtime's published source has it as assembly	97 bytes
+assembly	the signs speak for it	LIBCMT/acos.asm	3 functions	numbers handed over on the x87 or in registers, frames of other functions, fs:[0]	203 bytes
+assembly	proved by a public source	LIBCMT/chkstk.asm	1 function	the runtime's published source has it as assembly	65 bytes
+assembly	the signs speak for it	LIBCMT/exsup.asm	6 functions	numbers handed over on the x87 or in registers, frames of other functions, fs:[0]	238 bytes
+assembly	the signs speak for it	LIBCMT/exsup3.asm	2 functions	numbers handed over on the x87 or in registers, frames of other functions, fs:[0]	237 bytes
+assembly	the signs speak for it	LIBCMT/ftol2.asm	1 function	numbers handed over on the x87 or in registers, frames of other functions, fs:[0]	117 bytes
+assembly	proved by a public source	LIBCMT/lldiv.asm	1 function	the runtime's published source has it as assembly	170 bytes
+assembly	proved by a public source	LIBCMT/llmul.asm	1 function	the runtime's published source has it as assembly	52 bytes
+assembly	proved by a public source	LIBCMT/llshl.asm	1 function	the runtime's published source has it as assembly	31 bytes
+assembly	the signs speak for it	LIBCMT/longjmp.asm	1 function	numbers handed over on the x87 or in registers, frames of other functions, fs:[0]	121 bytes
+assembly	proved by a public source	LIBCMT/memmove.asm	1 function	the runtime's published source has it as assembly	829 bytes
+assembly	the signs speak for it	LIBCMT/pow.asm	4 functions	numbers handed over on the x87 or in registers, frames of other functions, fs:[0]	533 bytes
+assembly	no source at all	LIBCMT/rtlunwind.asm	1 function	jumps that the linker takes from the kernel's list; the original had no text for them	6 bytes
+assembly	the signs speak for it	LIBCMT/sehprolg.asm	2 functions	numbers handed over on the x87 or in registers, frames of other functions, fs:[0]	76 bytes
+assembly	the signs speak for it	LIBCMT/setjmp3.asm	1 function	numbers handed over on the x87 or in registers, frames of other functions, fs:[0]	123 bytes
+assembly	proved by a public source	LIBCMT/strncpy.asm	1 function	the runtime's published source has it as assembly	292 bytes
+assembly	proved by a public source	LIBCMT/ulldiv.asm	1 function	the runtime's published source has it as assembly	104 bytes
+assembly	proved by a public source	LIBCMT/ulldvrm.asm	1 function	the runtime's published source has it as assembly	149 bytes
+assembly	proved by a public source	LIBCMT/ullrem.asm	1 function	the runtime's published source has it as assembly	117 bytes
+assembly	proved by a public source	LIBCMT/ullshr.asm	1 function	the runtime's published source has it as assembly	31 bytes

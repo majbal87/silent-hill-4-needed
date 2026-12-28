@@ -1,0 +1,4 @@
+# The settings of cl.exe 7.0 (13.00.9466). The library itself was made with 13.00.9176, which is not on this disk. These files hold identifiers and no code: the settings change nothing in them
+# /Zl: no names of default libraries in the object, as in the library (its orders to the linker, .drectve). WIN32_LEAN_AND_MEAN: windows.h then leaves out the headers of COM, which would tell the linker to
+# take uuid.lib too; the library's members do not say that
+/O1 /Zl /DWIN32_LEAN_AND_MEAN

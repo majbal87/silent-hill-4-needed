@@ -1,0 +1,2 @@
+# Bytes of code that stand in the sources as numbers and must: address, bytes, reason. Without a line here such a function does not count (libs/tools/judge.py)
+0x17823d	7	jmp far 8:0x178244, the jump that loads the code segment again. ml.exe has no way to write a far jump to a fixed selector (eight forms tried, all refused: A2096, A2004), and __asm of cl.exe has none either (C2415). The address in it is a link and is checked

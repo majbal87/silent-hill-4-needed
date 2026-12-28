@@ -1,0 +1,17 @@
+# What stands where in the program. Read by libs/tools/judge.py, which says what the columns mean: name in the object file, address, kind, and for a static name its file
+?PowerToVolume@DirectSound@@YGJM@Z	0x1b0cab	function
+_DirectSoundEnterCriticalSection@0	0x1b0df5	function
+?SetMixBinVolumes@CDirectSoundVoiceSettings@DirectSound@@QAEXPBUDSMIXBINS@2@@Z	0x1b1076	function
+?SetMixBinVolumes@CDirectSoundVoice@DirectSound@@QAGJPBUDSMIXBINS@2@@Z	0x1b1172	function
+?CommitDeferredSettings@CDirectSoundVoice@DirectSound@@QAGJXZ	0x1b118f	function
+?PlayEx@CDirectSoundBuffer@DirectSound@@QAGJ_JK@Z	0x1b138a	function
+?SetVelocity@CDirectSoundVoice@DirectSound@@QAGJMMMK@Z	0x1b23f3	function
+?FloatToLong@DirectSound@@YGJM@Z	0x1b3f15	function	hrtf.cpp
+?GetCenterVolume@CFullHRTFSource@DirectSound@@SGXMMPAJ0@Z	0x1b44ff	function
+?SetVolume@CMcpxVoiceClient@DirectSound@@QAEJXZ	0x1b7dbd	function
+?Play@CMcpxBuffer@DirectSound@@QAEJ_JK@Z	0x1b8f76	function
+_g_DirectSoundCriticalSection	0x1ce0fc	data
+# the next names are ours
+?g_aflSine@DirectSound@@3QBMB	0x1bb7a8	data
+?g_aflCosine@DirectSound@@3QBMB	0x1bb860	data
+_g_fDirectSoundInitializeError	0x1ce0f0	data

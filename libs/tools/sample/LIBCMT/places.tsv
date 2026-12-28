@@ -1,0 +1,21 @@
+# What stands where in the program. Read by libs/tools/judge.py, which says what the columns mean: name in the object file, address, kind, and for a static name its file
+__onexit_lk	0x1787d1	function	onexit.c
+___onexitinit	0x178851	function
+__onexit	0x178879	function
+_atexit	0x1788b1	function
+_rand	0x178d86	function
+_wcslen	0x178558	function
+_wcscmp	0x17858a	function
+__allshl	0x178db0	function
+__SEH_prolog	0x179234	function
+__SEH_epilog	0x17926f	function
+__alldiv	0x1797c0	function
+__lockexit	0x179a89	function
+__unlockexit	0x179a92	function
+_realloc	0x17b897	function
+__msize	0x17b984	function
+__getptd	0x17bde2	function
+__control87	0x17d381	function
+__controlfp	0x17d3b3	function
+___onexitend	0xfb97d0	data
+___onexitbegin	0xfb97d4	data

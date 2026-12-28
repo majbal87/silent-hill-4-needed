@@ -1,0 +1,92 @@
+# Which files rest on the reference: the decompilation of Jet Set Radio Future, an older version (4134) of the same libraries. By its own pages it
+# took names and layouts from the records in the debug library of Microsoft's Xbox kit 4361.
+# Made from the notes kept while these files were written (which file, which function, how); the text itself was not compared with the reference again. The numbers of functions are the notes' own.
+# In all 387 functions: XAPILIB 66 (16,136 bytes), XPP 167 (20,699), DSOUND 118 (10,870), D3D8 34 (33 in the lines below, and one that has no line: see D3D8), XGRAPHC 2 (34). 384 of them began as the reference's text, as it was or changed; three of XPP (XID_Init and the two GetTypeInformation,
+# 621 bytes) were written anew with it beside them (`form`). XAPILIB and XPP were counted twice, the others once. For 15 of them (14 of XPP, and CopyRects of D3D8) the text did not match at first and was finished from the reference later.
+# DSOUND: the 118 lie in dsapi.cpp, i3dl2.cpp, mcpvoice.cpp and hrtf.cpp together, 71 as they were and 47 changed; which ones is not recorded.
+# D3D8: one of the 34 is not in the lines below. It is one of KickPushBuffer 0x1802c0, GetPitch 0x180400 and GetDisplayMode 0x1804f0, all in d3dbase.cpp.
+# LIBCMT: no text. Some names came from the reference's list of functions; at most four names have no other source (LIBCMT/places.tsv names them). D3DX8: nothing, the reference has no such library.
+# Not counted: functions written later. They are written from the program, but they stand on the headers below, whose names and layouts are the reference's.
+# what of it: text (functions began as the reference's text, as it was or changed), form (written anew with the reference's function beside it), names (of types, members, numbers), layouts (which member lies where; the judge has proved those that a matching function uses)
+# functions, bytes: how many functions of the file rest on it, and how long they are. functions in the file: all that the judge found equal there on Dec 26, 2026
+library	file	what of it	functions	bytes	functions in the file	note
+D3D8	D3D8/clear.cpp	text	1	1000	1	
+D3D8	D3D8/d3d8types.h	names	0	0	0	
+D3D8	D3D8/d3dbase.cpp	text	10	2273	28	one of the three named above is missing here
+D3D8	D3D8/device.h	names of the members	0	0	0	
+D3D8	D3D8/miniport.h	names of members and registers	0	0	0	
+D3D8	D3D8/mpcore.cpp	text	6	576	20	
+D3D8	D3D8/mphal.cpp	text	2	2644	17	
+D3D8	D3D8/mpmode.cpp	text	3	216	4	
+D3D8	D3D8/pixelcont.h	names	0	0	0	
+D3D8	D3D8/pixeljar.cpp	perhaps names	0	0	12	whether one of its names was seen there first was not written down
+D3D8	D3D8/present.cpp	text	11	2820	12	
+D3D8	D3D8/pusher.h	names	0	0	0	
+DSOUND	DSOUND/dsapi.cpp	text			156	the count is known only for the library
+DSOUND	DSOUND/dsapi.h	class names, method names, fields	0	0	0	
+DSOUND	DSOUND/dsound.h	names of structures and fields	0	0	0	
+DSOUND	DSOUND/globals.cpp	names and order of the constants	0	0	0	
+DSOUND	DSOUND/hrtf.cpp	text			13	at most FloatToLong and GetCenterVolume
+DSOUND	DSOUND/i3dl2.cpp	text			15	the count is known only for the library
+DSOUND	DSOUND/mcpvoice.cpp	text			32	text of ConvertVolumeValues (596 bytes); the rest was written from the program
+DSOUND	DSOUND/mcpx.h	names and bit numbers of the registers	0	0	0	
+DSOUND	DSOUND/segments.h	four names	0	0	0	
+LIBCMT	LIBCMT/constpow.c	names	0	0	0	the names stand in the PC's runtime library too
+LIBCMT	LIBCMT/fpmath.h	names	0	0	0	the names stand in Ghidra's patterns or in the PC's runtime library too
+XAPILIB	XAPILIB/bitmapa.asm	text	1	4	1	
+XAPILIB	XAPILIB/debug.c	text	1	50	1	
+XAPILIB	XAPILIB/dm.h	types	0	0	0	perhaps; where its names come from was not written down
+XAPILIB	XAPILIB/error.c	text	4	210	5	
+XAPILIB	XAPILIB/fatfmt.c	one name	0	0	1	written from the program; the name XapiFormatFATVolumeEx is ours after the reference's XapiFormatFATVolume
+XAPILIB	XAPILIB/filehops.c	text	8	1193	8	
+XAPILIB	XAPILIB/filemisc.c	text	1	142	1	
+XAPILIB	XAPILIB/fileopcr.c	text	1	395	1	
+XAPILIB	XAPILIB/handle.c	text	1	30	1	
+XAPILIB	XAPILIB/heap.c	text	16	9559	16	
+XAPILIB	XAPILIB/launch.c	text	2	296	3	
+XAPILIB	XAPILIB/launch.h	types	0	0	0	
+XAPILIB	XAPILIB/localfree.c	text	1	30	1	
+XAPILIB	XAPILIB/pathmisc.c	text	5	1406	5	
+XAPILIB	XAPILIB/perfctr.c	text	2	37	2	
+XAPILIB	XAPILIB/support.c	text	1	46	1	
+XAPILIB	XAPILIB/synch.c	text	4	182	4	
+XAPILIB	XAPILIB/volume.c	one name	0	0	1	written later; the name follows the reference's XapiValidateDiskPartition
+XAPILIB	XAPILIB/xapi0.c	text	2	230	2	
+XAPILIB	XAPILIB/xapip.h	types, names, layouts	0	0	0	
+XAPILIB	XAPILIB/xconfig.h	numbers and names	0	0	0	
+XAPILIB	XAPILIB/xgetaudioflags.c	text	1	66	1	
+XAPILIB	XAPILIB/xgetlanguage.c	text	1	45	1	
+XAPILIB	XAPILIB/xmeta.h	names	0	0	0	head: the names are the reference's but those marked ours
+XAPILIB	XAPILIB/xsaveapi.c	text	11	2136	11	
+XAPILIB	XAPILIB/xvalue.c	text	3	79	3	
+XGRAPHC	XGRAPHC/header.cpp	text	2	34	3	
+XMV	XMV/convert.c	two names of formats	0	0	7	the names D3DFMT_LIN_X8R8G8B8 and D3DFMT_YUY2
+XPP	XPP/devconnect.cpp	text	16	916	18	
+XPP	XPP/devenumstage.cpp	text	16	2622	16	
+XPP	XPP/devsys.cpp	text	2	109	2	
+XPP	XPP/hub.cpp	text	25	3353	26	
+XPP	XPP/isoch.cpp	text	8	1628	8	
+XPP	XPP/isr.cpp	text	11	1751	12	
+XPP	XPP/ohcd.cpp	text	17	1975	17	
+XPP	XPP/ohcd.h	types, names, layouts	0	0	0	
+XPP	XPP/pool.cpp	text	2	482	2	
+XPP	XPP/roothub.cpp	text	6	659	6	
+XPP	XPP/schedule.cpp	text	7	1232	7	
+XPP	XPP/transfer.cpp	text	13	1510	13	
+XPP	XPP/tree.cpp	text	1	163	1	
+XPP	XPP/typeinfo.cpp	form	2	98	2	written anew; the head names the reference's file
+XPP	XPP/usb.h	types, names, layouts, macros	0	0	0	until Dec 26, 2026 it also had comments that were not ours and macros that nothing uses; both are out
+XPP	XPP/usbd.cpp	text	6	441	7	
+XPP	XPP/usbdev.cpp	text	19	1252	19	
+XPP	XPP/usbinit.cpp	text	4	910	4	
+XPP	XPP/xid.cpp	form	1	523	26	only XID_Init, written anew after the reference's Usb/xid.cpp; the other 25 are written from the program
+XPP	XPP/xid.h	types, names, layouts	0	0	0	
+XPP	XPP/xidinp.cpp	text	5	736	5	
+XPP	XPP/xidtypes.cpp	text	1	36	2	
+XPP	XPP/xinit.cpp	text	1	121	1	
+XPP	XPP/xpp.cpp	text	4	182	4	
+the judge's sample	tools/sample/D3D8/device.h	text or names				an early file, kept as it was so that the judge has something to be tried on
+the judge's sample	tools/sample/D3D8/state.cpp	text or names				an early file, kept as it was so that the judge has something to be tried on
+the judge's sample	tools/sample/DSOUND/dsapi.cpp	text or names				an early file, kept as it was so that the judge has something to be tried on
+the judge's sample	tools/sample/LIBCMT/onexit.c	text or names				an early file, kept as it was so that the judge has something to be tried on
+the judge's sample	tools/sample/XAPILIB/error.c	text or names				an early file, kept as it was so that the judge has something to be tried on

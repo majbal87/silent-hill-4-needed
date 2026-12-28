@@ -1,0 +1,37 @@
+# Members of the PC's d3dx8.lib whose source is the one that this project wrote for the Xbox program, compiled from where it lies in libs/xbox/D3DX8. An empty segments.h of the PC's own (in this folder)
+# takes the place of the Xbox's. Whoever changes one of these files runs both judges: libs/tools/judge.py D3DX8 and libs/tools/judge_pc.py D3DX8
+# settings, a word, the settings | member, its name, the source seen from libs/xbox/D3DX8, the word for its settings, equal or not equal (the judge checks it: is the whole member right?)
+settings	cpp	/O1 /Oi /GX /d2QIftol /Zl
+member	jcomapi.obj	jpeg/jcomapi.cpp	cpp	equal
+member	jdapimin.obj	jpeg/jdapimin.cpp	cpp	equal
+member	jdapistd.obj	jpeg/jdapistd.cpp	cpp	equal
+member	jdcoefct.obj	jpeg/jdcoefct.cpp	cpp	equal
+member	jddctmgr.obj	jpeg/jddctmgr.cpp	cpp	equal
+member	jdinput.obj	jpeg/jdinput.cpp	cpp	equal
+member	jdmainct.obj	jpeg/jdmainct.cpp	cpp	equal
+member	jdmarker.obj	jpeg/jdmarker.cpp	cpp	equal
+member	jdmaster.obj	jpeg/jdmaster.cpp	cpp	equal
+member	jdmerge.obj	jpeg/jdmerge.cpp	cpp	equal
+member	jdphuff.obj	jpeg/jdphuff.cpp	cpp	equal
+member	jdpostct.obj	jpeg/jdpostct.cpp	cpp	equal
+member	jdsample.obj	jpeg/jdsample.cpp	cpp	equal
+member	jerror.obj	jpeg/jerror.cpp	cpp	equal
+member	jidctflt.obj	jpeg/jidctflt.cpp	cpp	equal
+member	jidctfst.obj	jpeg/jidctfst.cpp	cpp	equal
+member	jidctint.obj	jpeg/jidctint.cpp	cpp	equal
+member	jidctred.obj	jpeg/jidctred.cpp	cpp	equal
+member	jmemmgr.obj	jpeg/jmemmgr.cpp	cpp	equal
+member	jquant1.obj	jpeg/jquant1.cpp	cpp	equal
+member	jquant2.obj	jpeg/jquant2.cpp	cpp	equal
+member	mifst.obj	jpeg/mifst.cpp	cpp	equal
+member	miint.obj	jpeg/miint.cpp	cpp	equal
+member	png.obj	png/png.cpp	cpp	equal
+member	pngerror.obj	png/pngerror.cpp	cpp	equal
+member	pngget.obj	png/pngget.cpp	cpp	equal
+member	pngrio.obj	png/pngrio.cpp	cpp	equal
+member	pngrutil.obj	png/pngrutil.cpp	cpp	equal
+member	pngset.obj	png/pngset.cpp	cpp	equal
+member	adler32.obj	zlib/adler32.cpp	cpp	equal
+member	crc32.obj	zlib/crc32.cpp	cpp	equal
+member	inflate.obj	zlib/inflate.cpp	cpp	equal
+member	infutil.obj	zlib/infutil.cpp	cpp	equal

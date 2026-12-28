@@ -1,0 +1,4 @@
+# The settings of cl.exe 7.0 (13.00.9466) for the tables of dinput8.lib. The library itself was made with 13.00.9176, which is not on this disk; for tables the two give the same.
+# These files hold no code, so the settings for speed or size change nothing; ours are only the usual ones
+# /Zl: no names of default libraries in the object, as in the library (its orders to the linker, .drectve)
+/O1 /Zl

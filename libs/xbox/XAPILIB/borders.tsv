@@ -1,0 +1,96 @@
+# address	bytes	kind	reason
+0x1781c1	3	function	functions.tsv does not have it: only an address in an instruction (0x1781d3) leads there
+0x1781c4	86	function	functions.tsv does not have it: only the table at 0x32ed20 leads there
+0x20e9e4	7	data	directly behind it stands _g_cszSaveMetaFileName, which nothing in the program leads to
+0x20e9d0	16	data	directly behind it stands _g_cchDVDDevicePrefix, which nothing in the program leads to
+0x32e7f8	8	data	directly behind it stands _XDrive, which nothing in the program leads to
+0x20e9ec	16	data	directly behind it stands _g_cchSaveMetaFileName, which nothing in the program leads to
+0x20e9fc	4	data	directly behind it stands _g_cszTitleMetaFileName, which nothing in the program leads to
+0x20ea00	16	data	directly behind it stands _g_cchTitleMetaFileName, which nothing in the program leads to
+0x20ea10	4	data	directly behind it stands _g_cszTitleImageFileName, which nothing in the program leads to
+0x20ea14	16	data	directly behind it stands _g_cchTitleImageFileName, which nothing in the program leads to
+0x20ea24	4	data	directly behind it stands _g_cszSaveImageFileName, which nothing in the program leads to
+0x20ea28	16	data	directly behind it stands _g_cchSaveImageFileName, which nothing in the program leads to
+0x20ea38	4	data	directly behind it stands _g_cszContentMetaFileName, which nothing in the program leads to
+0x20ea3c	20	data	directly behind it stands _g_cchContentMetaFileName, which nothing in the program leads to
+0x20ea50	4	data	directly behind it stands _g_cszNameTag, which nothing in the program leads to
+0x20ea54	12	data	directly behind it stands _g_cszTitleNameTag, which nothing in the program leads to
+0x20ea60	20	data	directly behind it stands _g_cszStar, which nothing in the program leads to
+0x20ea74	4	data	directly behind it stands _g_cchStar, which nothing in the program leads to
+0x20ea78	4	data	directly behind it stands _g_cszContentStar, which nothing in the program leads to
+0x20ea7c	8	data	directly behind it stands _g_cchContentStar, which nothing in the program leads to
+0x20ea84	4	data	directly behind it stands _g_cszContentDirectory, which nothing in the program leads to
+0x20ea88	4	data	directly behind it stands _g_cchContentDirectory, which nothing in the program leads to
+0x20ea8c	4	data	directly behind it stands _g_cszDefaultTag, which nothing in the program leads to
+0x20ea90	20	data	directly behind it stands _g_cszCRLF, which nothing in the program leads to
+0x20eaa4	8	data	directly behind it stands _g_cszNoCopyTrue, which nothing in the program leads to
+0x20eaac	24	data	directly behind it stands _g_chEqual, which nothing in the program leads to
+0x20eac4	4	data	directly behind it stands _g_chUnicodeSignature, which nothing in the program leads to
+0x20eacc	8	data	directly behind it stands _NDrive, which nothing in the program leads to
+0x20eb4c	16	data	directly behind it stands _g_cchSaveMetaFileName, which nothing in the program leads to
+0x20eb5c	4	data	directly behind it stands _g_cszTitleMetaFileName, which nothing in the program leads to
+0x20eb60	16	data	directly behind it stands _g_cchTitleMetaFileName, which nothing in the program leads to
+0x20eb70	4	data	directly behind it stands _g_cszTitleImageFileName, which nothing in the program leads to
+0x20eb74	16	data	directly behind it stands _g_cchTitleImageFileName, which nothing in the program leads to
+0x20eb84	4	data	directly behind it stands _g_cszSaveImageFileName, which nothing in the program leads to
+0x20eb88	16	data	directly behind it stands _g_cchSaveImageFileName, which nothing in the program leads to
+0x20eb98	4	data	directly behind it stands _g_cszContentMetaFileName, which nothing in the program leads to
+0x20eb9c	20	data	directly behind it stands _g_cchContentMetaFileName, which nothing in the program leads to
+0x20ebb4	12	data	directly behind it stands _g_cszTitleNameTag, which nothing in the program leads to
+0x20ebd4	4	data	directly behind it stands _g_cchStar, which nothing in the program leads to
+0x20ebd8	4	data	directly behind it stands _g_cszContentStar, which nothing in the program leads to
+0x20ebdc	8	data	directly behind it stands _g_cchContentStar, which nothing in the program leads to
+0x20ebe4	4	data	directly behind it stands _g_cszContentDirectory, which nothing in the program leads to
+0x20ebe8	4	data	directly behind it stands _g_cchContentDirectory, which nothing in the program leads to
+0x20ebec	4	data	directly behind it stands _g_cszDefaultTag, which nothing in the program leads to
+0x20ec0c	24	data	directly behind it stands _g_chEqual, which nothing in the program leads to
+0x20ec24	4	data	directly behind it stands _g_chUnicodeSignature, which nothing in the program leads to
+0x32e830	48	data	a text of 46 bytes with its zero and two zeros that fill the line; at 0x32e860 YDrive begins, which nothing leads to
+0x32e808	4	data	one number; behind it stands another variable (-1) that nothing leads to
+0x32ed30	16	data	an event of the kernel has 16 bytes (its own field says 4 numbers); at 0x32ed40 other variables begin
+0x20ee68	12	data	the table for exceptions of XapiThreadStartup (0x17578b): one __try, 12 bytes; behind it a text of another file begins (0x20ee74)
+0x32e8cc	8	data	the head of a list, two pointers to itself; behind it lies a name for a drive that nothing uses (0x32e8d4)
+0x20ed4c	16	data	directly behind it stands _g_cchSaveMetaFileName, which nothing in the program leads to
+0x20ed60	16	data	directly behind it stands _g_cchTitleMetaFileName, which nothing in the program leads to
+0x20ed74	16	data	directly behind it stands _g_cchTitleImageFileName, which nothing in the program leads to
+0x20ed88	16	data	directly behind it stands _g_cchSaveImageFileName, which nothing in the program leads to
+0x20ed98	4	data	directly behind it stands _g_cszContentMetaFileName, which nothing in the program leads to
+0x20ed9c	20	data	directly behind it stands _g_cchContentMetaFileName, which nothing in the program leads to
+0x20edb0	4	data	directly behind it stands _g_cszNameTag, which nothing in the program leads to
+0x20edc0	20	data	directly behind it stands _g_cszStar, which nothing in the program leads to
+0x20edd4	4	data	directly behind it stands _g_cchStar, which nothing in the program leads to
+0x20edd8	4	data	directly behind it stands _g_cszContentStar, which nothing in the program leads to
+0x20eddc	8	data	directly behind it stands _g_cchContentStar, which nothing in the program leads to
+0x20ede4	4	data	directly behind it stands _g_cszContentDirectory, which nothing in the program leads to
+0x20ede8	4	data	directly behind it stands _g_cchContentDirectory, which nothing in the program leads to
+0x20edec	4	data	directly behind it stands _g_cszDefaultTag, which nothing in the program leads to
+0x20ee04	8	data	directly behind it stands _g_cszNoCopyTrue, which nothing in the program leads to
+0x20ee0c	24	data	directly behind it stands _g_chEqual, which nothing in the program leads to
+0x20ee24	4	data	directly behind it stands _g_chUnicodeSignature, which nothing in the program leads to
+0x20ed3c	15	data	the text \Device\CdRom0; directly behind it stands _g_cszSaveMetaFileName of xapiinit.c, which nothing in the program leads to
+0x20ee74	16	data	directly behind it stands _g_cchSaveMetaFileName, which nothing in the program leads to
+0x20ee88	16	data	directly behind it stands _g_cchTitleMetaFileName, which nothing in the program leads to
+0x20ee9c	16	data	directly behind it stands _g_cchTitleImageFileName, which nothing in the program leads to
+0x20eeb0	16	data	directly behind it stands _g_cchSaveImageFileName, which nothing in the program leads to
+0x20eec0	4	data	directly behind it stands _g_cszContentMetaFileName, which nothing in the program leads to
+0x20eec4	20	data	directly behind it stands _g_cchContentMetaFileName, which nothing in the program leads to
+0x20eed8	4	data	directly behind it stands _g_cszNameTag, which nothing in the program leads to
+0x20eee8	20	data	directly behind it stands _g_cszStar, which nothing in the program leads to
+0x20eefc	4	data	directly behind it stands _g_cchStar, which nothing in the program leads to
+0x20ef00	4	data	directly behind it stands _g_cszContentStar, which nothing in the program leads to
+0x20ef04	8	data	directly behind it stands _g_cchContentStar, which nothing in the program leads to
+0x20ef0c	4	data	directly behind it stands _g_cszContentDirectory, which nothing in the program leads to
+0x20ef10	4	data	directly behind it stands _g_cchContentDirectory, which nothing in the program leads to
+0x20ef14	4	data	directly behind it stands _g_cszDefaultTag, which nothing in the program leads to
+0x20ef2c	8	data	directly behind it stands _g_cszNoCopyTrue, which nothing in the program leads to
+0x20ef34	24	data	directly behind it stands _g_chEqual, which nothing in the program leads to
+0x20ef4c	4	data	directly behind it stands _g_chUnicodeSignature, which nothing in the program leads to
+0x20ee84	4	data	directly behind it stands _g_cszTitleMetaFileName, which nothing in the program leads to
+0x20ee98	4	data	directly behind it stands _g_cszTitleImageFileName, which nothing in the program leads to
+0x20eeac	4	data	directly behind it stands _g_cszSaveImageFileName, which nothing in the program leads to
+0x20eedc	12	data	directly behind it stands _g_cszTitleNameTag, which nothing in the program leads to
+0x20ef18	20	data	directly behind it stands _g_cszCRLF, which nothing in the program leads to
+0x20ef50	4	data	directly behind it stands _g_szContentPathFormat, which nothing in the program leads to
+0x20fefc	4	data	the end of a table of functions; at 0x20ff00 the game's own variables begin (numbers, no functions)
+0x32e8d4	8	data	a length, a room and the address of the text \??\W:; four zeros fill the line, then g_CharacterKinds begins, which nothing leads to
+0x32e8e0	1024	data	one entry for each of 256 characters; the twelve numbers behind it stand in the program a second time without it (0x32ed40)

@@ -1,0 +1,384 @@
+# What stands where in the program. Read by libs/tools/judge.py, which says what the columns mean: name in the object file, address, kind, and for a static name its file
+# Where the names come from: the published source of the runtime (Visual C++ 7.0) where it has the function. Where it does not: patterns in Ghidra, and the names in the PC's own runtime library, libcmt.lib of Visual C++ 7.0,
+# which has 38 that neither of the two gives (among them __except1, __handle_exc, ___strgtold12, __87except, __cftog; the bytes are the same there for 20 of the 38). Some were taken from the list of functions of
+# the older version (the reference, libs/README.md); which ones is not recorded.
+# NO SOURCE AT HAND HAS THESE FOUR, nothing proves them: __rtonepop2, __rtindfpop2, __rttospop1, __mtxthreadnotification@4
+# Made up here, because nothing gives a name: _kernel_ptd, _tls_ptd, _notification, _freeptdblock, __pPurecall, _roundfloor, _inttype, _toolarge, _toosmall, _powstart, _parity, _acosstart, _parity87, _startargs, _87exit, _usepowhlp, _twoxm1, _expsub, _exphyp_plus, _exphyp_inv, _ffsinh, _fftanh, _ffpow, __xri_a, __xri_z;
+# and the names of tables and numbers inside the 87*.asm files, pow.asm and acos.asm. __newctype is what later versions of the runtime call that table. _pgmptr and _wpgmptr are a guess (crt0dat.c).
+# ---- the functions of this library
+__fpclear	0x17827e	function
+__cfltcvt_init	0x17827f	function
+__fpmath	0x1782b7	function
+__fpclass	0x178391	function
+__vsnprintf	0x17842d	function
+_wcslen	0x178558	function
+_wcscmp	0x17858a	function
+_pow	0x1785bc	function
+__CIpow	0x1785c0	function
+__powstart	0x1785e4	function
+__parity	0x1787a9	function
+__onexit_lk	0x1787d1	function	onexit.c
+___onexitinit	0x178851	function
+__onexit	0x178879	function
+_atexit	0x1788b1	function
+__heap_alloc	0x17891b	function
+__nh_malloc	0x178942	function
+_shortsort	0x1789f0	function	qsort.c
+__aligned_offset_malloc	0x178ce3	function
+_rand	0x178d86	function
+__allshl	0x178db0	function
+__CIacos	0x178dd0	function
+_acos	0x178de4	function
+__acosstart	0x178ded	function
+__SEH_prolog	0x179234	function
+__SEH_epilog	0x17926f	function
+__seh_longjmp_unwind@4	0x17935a	function
+__global_unwind2	0x179378	function
+__unwind_handler	0x179398	function
+__local_unwind2	0x1793ba	function
+__abnormal_termination	0x179422	function
+__NLG_Notify1	0x179445	function
+__NLG_Notify	0x17944e	function
+_strncpy	0x179640	function
+__alldiv	0x1797c0	function
+_floor	0x17986a	function
+_isdigit	0x179a37	function
+_isspace	0x179a60	function
+__lockexit	0x179a89	function
+__unlockexit	0x179a92	function
+_doexit	0x179a9b	function	crt0dat.c
+_exit	0x179b5f	function
+__exit	0x179b6b	function
+_sinh	0x179b78	function
+__CIsinh	0x179b90	function
+__purecall	0x179ba8	function
+__forcdecpt	0x179bbc	function
+__cropzeros	0x179c14	function
+__positive	0x179c5f	function
+__fassign	0x179c79	function
+__shift	0x179cb7	function	cvt.c
+__cftoe2	0x179cda	function	cvt.c
+__cftoe	0x179d83	function
+__cftof2	0x179de1	function	cvt.c
+__cftof	0x179e88	function
+__cftog	0x179eda	function
+__cfltcvt	0x179f67	function
+__setdefaultprecision	0x179fb8	function
+__set_exp	0x179fca	function
+__sptype	0x179ff4	function
+__decomp	0x17a04f	function
+__raise_exc	0x17a103	function
+__handle_exc	0x17a3a7	function
+__set_errno	0x17a594	function
+__errcode	0x17a5bc	function
+__umatherr	0x17a5e9	function
+__handle_qnan1	0x17a687	function
+__except1	0x17a6da	function
+__statfp	0x17a77a	function
+__clrfp	0x17a785	function
+__ctrlfp	0x17a791	function
+__set_statfp	0x17a7b5	function
+__flsbuf	0x17a80b	function
+_write_char	0x17a924	function	output.c
+_write_multi_char	0x17a957	function	output.c
+_write_string	0x17a97b	function	output.c
+__output	0x17a9b2	function
+__ffpow	0x17b13c	function
+__rtinfpopse	0x17b26d	function
+__twoxm1	0x17b28a	function
+__parity87	0x17b2cd	function
+__usepowhlp	0x17b301	function
+__trandisp1	0x17b334	function
+__trandisp2	0x17b39b	function
+__rttospop	0x17b42c	function
+__rtzeropop	0x17b43a	function
+__rtonepop2	0x17b43f	function
+__rtonepop	0x17b441	function
+__rtindfpop2	0x17b4da	function
+__rtindfpop	0x17b4dc	function
+__rttosnpop	0x17b4ed	function
+__rtchsifneg	0x17b4f7	function
+__startTwoArgErrorHandling	0x17b500	function
+__startOneArgErrorHandling	0x17b517	function
+__twoToTOS	0x17b554	function
+__load_CW	0x17b569	function
+__convertTOStoQNaN	0x17b580	function
+__fload_withFB	0x17b599	function
+__checkTOS_withFB	0x17b5dc	function
+__fast_exit	0x17b5f2	function
+__math_exit	0x17b5ff	function
+__check_overflow_exit	0x17b629	function
+__check_range_exit	0x17b63d	function
+__inttype	0x17b6e0	function	powhlp.c
+__powhlp	0x17b745	function
+_realloc	0x17b897	function
+__msize	0x17b984	function
+__mtinitlocks	0x17b9dd	function
+__mtdeletelocks	0x17ba26	function
+__unlock	0x17ba4f	function
+__mtinitlocknum	0x17ba61	function
+__lock	0x17bb01	function
+__callnewh	0x17bb2f	function
+___initstdio	0x17bb4a	function
+___endstdio	0x17bbf3	function
+__lock_file	0x17bc07	function
+__lock_file2	0x17bc36	function
+__unlock_file	0x17bc59	function
+__unlock_file2	0x17bc88	function
+__stbuf	0x17bcab	function
+__ftbuf	0x17bd33	function
+__errno	0x17bd5d	function
+___doserrno	0x17bd66	function
+__dosmaperr	0x17bd6f	function
+__getptd	0x17bde2	function
+__freeptdblock@4	0x17be64	function
+__freeptd	0x17bf2d	function
+__mtinit	0x17bf7f	function
+_write_char	0x17bff2	function	woutput.c
+_write_multi_char	0x17c017	function	woutput.c
+_write_string	0x17c03c	function	woutput.c
+__woutput	0x17c079	function
+_tolower	0x17c83d	function
+___ascii_strnicmp	0x17c870	function
+___ascii_stricmp	0x17c8e0	function
+__frnd	0x17c92e	function
+__rt_probe_read4@4	0x17c93f	function
+__isctype	0x17c981	function
+__ffsinh	0x17c9a4	function
+__fftanh	0x17c9bd	function
+__expsub	0x17ca4c	function
+__exphyp_plus	0x17ca7d	function
+__exphyp_inv	0x17ca8f	function
+__cintrindisp2	0x17caa0	function
+__cintrindisp1	0x17cade	function
+__ctrandisp2	0x17cb1b	function
+__startargs	0x17cb63	function
+__87exit	0x17cb6a	function
+__ctrandisp1	0x17ccb1	function
+__fload	0x17cce4	function
+__amsg_exit	0x17cd20	function
+__ZeroTail	0x17cd3c	function
+__IncMan	0x17cd6e	function
+__RoundMan	0x17cdbb	function
+__CopyMan	0x17ce2d	function
+__IsZeroMan	0x17ce48	function
+__ShrMan	0x17ce61	function
+__ld12cvt	0x17cedc	function
+__ld12tod	0x17d034	function
+__ld12tof	0x17d04a	function
+__atodbl	0x17d060	function
+__atoflt	0x17d08d	function
+__fptostr	0x17d0ba	function
+___dtold	0x17d139	function
+__fltout2	0x17d1f3	function
+__fptrap	0x17d258	function
+__abstract_cw	0x17d261	function	controlfp.c
+__hw_cw	0x17d2f3	function	controlfp.c
+__control87	0x17d381	function
+__controlfp	0x17d3b3	function
+__matherr	0x17d3c9	function
+__lseek_lk	0x17d3cc	function
+__lseek	0x17d43e	function
+__ioinit	0x17d4e9	function
+__write_lk	0x17d54e	function
+__write	0x17d6d9	function
+__getbuf	0x17d784	function
+__isatty	0x17d7c8	function
+_wctomb	0x17d7f2	function
+__aulldvrm	0x17d820	function
+__87except	0x17d8b5	function
+___crtInitCritSecNoSpinCount@8	0x17d992	function	initcrit.c
+___crtInitCritSecAndSpinCount	0x17d9a2	function
+_calloc	0x17da03	function
+__fcloseall	0x17da50	function
+__flush	0x17dad4	function
+__fflush_lk	0x17db31	function
+_flsall	0x17db5f	function	fflush.c
+__flushall	0x17dc34	function
+_setSBCS	0x17dc3d	function	mbctype.c
+__setmbcp_lk	0x17dc68	function	mbctype.c
+__setmbcp	0x17dd77	function
+___initmbctable	0x17de98	function
+__mtxthreadnotification@4	0x17dec0	function
+__putwc_lk	0x17deea	function
+_mbtowc	0x17dfaf	function
+__NMSG_WRITE	0x17dfe6	function
+__FF_MSGBANNER	0x17e012	function
+___addl	0x17e034	function
+___add_12	0x17e055	function
+___shl_12	0x17e0b3	function
+___shr_12	0x17e0e1	function
+___mtold12	0x17e10e	function
+___strgtold12	0x17e1dc	function
+_$I10_OUTPUT	0x17e653	function
+__free_osfhnd	0x17e8ca	function
+__get_osfhandle	0x17e913	function
+__lock_fhandle	0x17e954	function
+__unlock_fhandle	0x17e9f4	function
+__lseeki64_lk	0x17ea16	function
+__fclose_lk	0x17ea97	function
+_fclose	0x17eae3	function
+__commit	0x17eb34	function
+__flswbuf	0x17ebee	function
+___ld12mul	0x17ed16	function
+___multtenpow12	0x17ef38	function
+__close_lk	0x17efae	function
+__close	0x17f02f	function
+__freebuf	0x17f0ca	function
+_RtlUnwind@16	0x17f0f6	function
+# ---- points inside functions
+LeadUpVec	0x178f04	label	memmove.asm
+UnwindUpVec	0x178f80	label	memmove.asm
+TrailUpVec	0x178fec	label	memmove.asm
+LeadDownVec	0x179090	label	memmove.asm
+UnwindDownVec	0x17911c	label	memmove.asm
+TrailDownVec	0x179188	label	memmove.asm
+back	0x179390	label	exsup.asm
+__rttospop1	0x17b430	label
+__tosnan1	0x17b446	label
+# ---- functions of the other libraries and of the kernel's list
+_RaiseException@16	0x1756b0	function
+_XRegisterThreadNotifyRoutine@8	0x175706	function
+_GetCurrentThreadId@0	0x175891	function
+_HeapFree@12	0x175b24	function
+_GetProcessHeap@0	0x175b3b	function
+# ---- constants (.rdata)
+___lookuptable	0x20f3e0	data
+one	0x20f454	data	87cfast.asm
+dbl_max	0x20f468	data	87cfast.asm
+dbl_min	0x20f470	data	87cfast.asm
+scale_down	0x20f478	data	87cfast.asm
+scale_up	0x20f480	data	87cfast.asm
+inf	0x20f488	data	87cfast.asm
+zero	0x20f490	data	87cfast.asm
+dbl_max	0x20f9ec	data	87cintr.asm
+dbl_min	0x20f9f4	data	87cintr.asm
+scale_down	0x20f9fc	data	87cintr.asm
+scale_up	0x20fa04	data	87cintr.asm
+inf	0x20fa0c	data	87cintr.asm
+zero	0x20fa14	data	87cintr.asm
+___xri_a	0x20fea0	data
+___xri_z	0x20feac	data
+___xc_a	0x20feb0	data
+___xc_z	0x20fecc	data
+___xi_a	0x20fed0	data
+___xi_z	0x20fee0	data
+_pinit	0x20fea4	data	tidtable.c
+_pinit	0x20fea8	data	ioinit.c
+_pinit	0x20fed4	data	onexit.c
+_pinit	0x20fed8	data	_file.c
+_pinit	0x20fedc	data	mbctype.c
+_pterm	0x20fee8	data	_file.c
+___xp_a	0x20fee4	data
+___xp_z	0x20feec	data
+___xt_a	0x20fef0	data
+___xt_z	0x20fef4	data
+# ---- variables with a value (.data)
+__fltused	0x33020c	data
+__ldused	0x330210	data
+__FPinit	0x330214	data
+__FPmtinit	0x330218	data
+__FPmtterm	0x33021c	data
+half	0x330220	data	pow.asm
+pow_name	0x330228	data	pow.asm
+acos_name	0x330230	data	acos.asm
+__NLG_Destination	0x330240	data
+__roundfloor	0x330250	data
+__cfltcvt_tab	0x330254	data
+__d_inf	0x330270	data
+__d_ind	0x330278	data
+__d_max	0x330280	data
+__d_min	0x330288	data
+__d_mzero	0x330290	data
+__names	0x330298	data	fpexcept.c
+__toolarge	0x330380	data	fpctrl.c
+__toosmall	0x33038c	data	fpctrl.c
+__infinity	0x330398	data
+minusinf	0x3303a2	data	87tran.asm
+explimit	0x3303b6	data	87tran.asm
+half	0x3303ca	data	87tran.asm
+_exptable	0x3303d2	data
+__indefinite	0x3303f4	data
+one87	0x330408	data	87cdisp.asm
+kinds	0x330410	data	87cdisp.asm
+__locktable	0x330420	data	mlock.c
+__amblksiz	0x330540	data
+__iob	0x330548	data
+_errtable	0x3307c8	data	dosmap.c
+___lc_clike	0x330930	data
+__pctype	0x330940	data
+___mb_cur_max	0x330948	data
+___decimal_point	0x33094c	data
+tanhlimit	0x330954	data	87fsinh.asm
+__sinhtable	0x33095e	data
+__coshtable	0x33097e	data
+__tanhtable	0x33099e	data
+__aexit_rtn	0x3309c0	data
+_DoubleFormat	0x3309c4	data	intrncvt.c
+_FloatFormat	0x3309dc	data	intrncvt.c
+__matherr_flag	0x3309f4	data
+___badioinfo	0x3309f8	data
+__XcptActTab	0x330a20	data
+___rgctypeflag	0x330aa8	data	mbctype.c
+___rgcode_page_info	0x330ab0	data	mbctype.c
+_rterrs	0x330be0	data	crt0msg.c
+__pow10pos	0x330c78	data
+__pow10neg	0x330dd8	data
+# ---- variables without a value
+___fastflag	0xf98e68	data
+__pgmptr	0xf98e6c	data
+__wpgmptr	0xf98e70	data
+__exitflag	0xf98e74	data
+__C_Termination_Done	0xf98e78	data
+__C_Exit_Done	0xf98e7c	data
+___pPurecall	0xf98e80	data
+_lclcritsects	0xf98e88	data	mlock.c
+?_pnhHeap@@3P6AHI@ZA	0xf99010	data
+__newmode	0xf99014	data
+__cflush	0xf99018	data
+__stdbuf	0xf9901c	data
+__notification	0xf99024	data	tidtable.c
+___lc_handle	0xf99040	data
+___lc_codepage	0xf99058	data
+___lc_collate_cp	0xf9905c	data
+?__crtInitCritSecAndSpinCount@?1??0@@9@9	0xf99060	data	initcrit.c
+_fSystemSet	0xf99064	data	mbctype.c
+__adbgmsg	0xf99068	data
+___mblcid	0xfb9448	data
+___ptmbcinfo	0xfb944c	data
+___ismbcodepage	0xfb9450	data
+__mbctype	0xfb9460	data
+___mbcodepage	0xfb9564	data
+___mbulinfo	0xfb9580	data
+__mbcasemap	0xfb95a0	data
+__nhandle	0xfb96a0	data
+___pioinfo	0xfb96c0	data
+__kernel_ptd	0xfb97c0	data
+___piob	0xfb97c4	data
+__nstream	0xfb97c8	data
+___active_heap	0xfb97cc	data
+___onexitend	0xfb97d0	data
+___onexitbegin	0xfb97d4	data
+___mbctype_initialized	0xfb97d8	data
+# ---- numbers
+__tls_ptd	0xc	number	tidtable.c
+__First_FPE_Indx	0x330a98	data
+__Num_FPE	0x330a9c	data
+__XcptActTabSize	0x330aa0	data
+__XcptActTabCount	0x330aa4	data
+___decimal_point_length	0x330950	data
+__pwctype	0x330944	data
+___newctype	0x20f4e8	data
+__wctype	0x20f7e8	data
+# convertutf.c: tables behind the runtime's last one; which library brought them is not known (see the file)
+_offsetsFromUTF8	0x330f38	data
+_bytesFromUTF8	0x330f50	data
+_kReplacementCharacter	0x331050	data
+_kMaximumUCS2	0x331054	data
+_kMaximumUTF16	0x331058	data
+_halfShift	0x33105c	data
+_halfBase	0x331060	data
+_halfMask	0x331064	data
+_kSurrogateHighStart	0x331068	data
+_kSurrogateLowStart	0x33106c	data
+__unread331070	0x331070	data

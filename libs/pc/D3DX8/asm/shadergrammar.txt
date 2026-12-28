@@ -1,0 +1,84 @@
+# The grammar of Direct3D 8's shader assembler: what may stand in the text of a vertex or pixel shader (vs.1.1, ps.1.1 and so on). In yacc's form: a name, a colon, what it is made of; | the next way; a sign in
+# quotes stands for itself; %token names what the reader of the text (CD3DXAssembler::Token in the library) hands over as one piece.
+# libs/tools/yacc_tables.py makes the parser's tables from it (shadertables.inc), and they are Microsoft's, number for number. So the structure here is the original's: each rule with its length and its place, and the
+# order of the tokens. The names are ours; what each stands for was read in the library's functions Token, DecodeOpcode and Production, which the linker left out of the program.
+
+%token VS PS                                            # "vs", "ps"
+%token DEF                                              # "def"
+%token OPCODE_0 OPCODE_1 OPCODE_2 OPCODE_3 OPCODE_4     # an instruction that takes so many operands: nop, texcoord, mov, add, mad
+%token NAME                                             # r0, oPos, xyzw: a register, or the letters behind its point
+%token INTEGER
+%token FLOAT
+%token END                                              # the end of the text
+%%
+shader          : version END
+                | version body END
+                ;
+version         : VS '.' integer '.' integer            # vs.1.1
+                | PS '.' integer '.' integer
+                ;
+body            : instructions
+                | constants instructions
+                ;
+constants       : constant
+                | constant constants
+                ;
+constant        : def register ',' number ',' number ',' number ',' number          # def c0, 0.5, -1, 2, 1
+                ;
+instructions    : instruction
+                | instruction instructions
+                ;
+instruction     : no_operand
+                | one_operand target
+                | two_operands target ',' source
+                | three_operands target ',' source ',' source
+                | four_operands target ',' source ',' source ',' source
+                ;
+target          : register                              # r0
+                | register '.' name                     # r0.xyz: only these parts are written
+                ;
+source          : read_register                         # r0
+                | '-' read_register                     # -r0
+                | integer '-' read_register             # 1-r0, the complement (pixel shaders)
+                ;
+read_register   : register
+                | register '.' name                     # r0.xxyz: the parts in another order
+                ;
+register        : name
+                | name '[' index ']'                    # c[a0.x + 4] (vertex shaders)
+                ;
+index           : read_register
+                | integer
+                | read_register '+' index
+                | integer '+' index
+                ;
+def             : DEF
+                ;
+no_operand      : OPCODE_0
+                | '+' OPCODE_0                          # a + in front: runs together with the instruction before (pixel shaders)
+                ;
+one_operand     : OPCODE_1
+                | '+' OPCODE_1
+                ;
+two_operands    : OPCODE_2
+                | '+' OPCODE_2
+                ;
+three_operands  : OPCODE_3
+                | '+' OPCODE_3
+                ;
+four_operands   : OPCODE_4
+                | '+' OPCODE_4
+                ;
+number          : integer
+                | '+' integer
+                | '-' integer
+                | float
+                | '+' float
+                | '-' float
+                ;
+name            : NAME
+                ;
+integer         : INTEGER
+                ;
+float           : FLOAT
+                ;

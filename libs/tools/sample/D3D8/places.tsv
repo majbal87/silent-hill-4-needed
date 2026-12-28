@@ -1,0 +1,13 @@
+# What stands where in the program. Read by libs/tools/judge.py, which says what the columns mean: name in the object file, address, kind, and for a static name its file
+_D3DDevice_GetDisplayFieldStatus@4	0x1811e0	function
+_D3DDevice_SetRenderState_LineWidth@4	0x182070	function
+?ShadowVertexShaderState@D3D@@YGXPAUVertexShader@@K@Z	0x183ab0	function
+_D3DDevice_LoadVertexShader@8	0x184270	function
+_D3DDevice_MakeSpace@0	0x186380	function
+_D3DDevice_BeginStateBig@4	0x186390	function
+?FloatToLong@D3D@@YGJM@Z	0x1864c0	function
+?CalcTilePitch@D3D@@YGKKK@Z	0x188a10	function
+?g_TextureFormat@D3D@@3QBEB	0x18d9d0	data
+?g_TilePitches@D3D@@3QBKB	0x18da40	data
+_D3D__RenderState	0x18ff30	data
+_D3D__pDevice	0x1901c8	data

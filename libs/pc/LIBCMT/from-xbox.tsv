@@ -1,0 +1,17 @@
+# Members of libcmt.lib without source in the kit, whose source is the one that this project wrote for the Xbox program (its runtime is a later version, 7.1, but these files are the same), compiled from
+# where it lies in libs/xbox/LIBCMT. Whoever changes one of these files runs both judges: libs/tools/judge.py LIBCMT and libs/tools/judge_pc.py LIBCMT
+# settings, a word, the settings | member, its name, the source seen from libs/xbox/LIBCMT, the word for its settings, equal or not equal (the judge checks it: is the whole member right?)
+# c-more: intrncvt.obj and strgtold.obj have functions more than the Xbox program (_ld12told, _atoldbl, _FillZeroMan, __STRINGTOLD), which the linker left out of the PC program too. They stand in the same files
+# behind #ifdef LIBCMT_PC
+settings	c	/Zelp8 /W3 /GFy /DWIN32 /GB /Gi- /GS /Zc:wchar_t /Zc:forScope /DWIN32_LEAN_AND_MEAN /DNOSERVICE /D_MBCS /D_MB_MAP_DIRECT /D_CRTBLD /DWINHEAP /D_RTC /D_MT /O1
+settings	c-more	/Zelp8 /W3 /GFy /DWIN32 /GB /Gi- /GS /Zc:wchar_t /Zc:forScope /DWIN32_LEAN_AND_MEAN /DNOSERVICE /D_MBCS /D_MB_MAP_DIRECT /D_CRTBLD /DWINHEAP /D_RTC /D_MT /O1 /DLIBCMT_PC
+settings	asm	/Cp
+member	cfout.obj	cfout.c	c	equal
+member	cvt.obj	cvt.c	c	equal
+member	frnd.obj	frnd.c	c	equal
+member	ftol2.obj	ftol2.asm	asm	equal
+member	intrncvt.obj	intrncvt.c	c-more	equal
+member	mantold.obj	mantold.c	c	equal
+member	sehprolg.obj	sehprolg.asm	asm	equal
+member	strgtold.obj	strgtold.c	c-more	equal
+member	x10fout.obj	x10fout.c	c	equal

@@ -1,0 +1,646 @@
+# What stands where in the program. Read by libs/tools/judge.py, which says what the columns mean: name in the object file, address, kind, and for a static name its file
+_D3DXMatrixTranspose@8	0x1933de	function
+??8D3DXCOLOR@@QBEHABU0@@Z	0x1980c4	function
+_XMemAlloc@8	0x174707	function
+_XMemFree@8	0x1747a7	function
+?adler32@D3DX@@YAKKPBEI@Z	0x1a8c39	function
+?crc32@D3DX@@YAKKPBEI@Z	0x1a29d4	function
+?inflate_blocks_reset@D3DX@@YAXPAUinflate_blocks_state@1@PAUz_stream_s@1@PAK@Z	0x1a8372	function
+?inflate_blocks_new@D3DX@@YAPAUinflate_blocks_state@1@PAUz_stream_s@1@P6AKKPBEI@ZI@Z	0x1a83dd	function
+?inflate_blocks@D3DX@@YAHPAUinflate_blocks_state@1@PAUz_stream_s@1@H@Z	0x1a846a	function
+?inflate_blocks_free@D3DX@@YAHPAUinflate_blocks_state@1@PAUz_stream_s@1@@Z	0x1a8c05	function
+?inflate_codes_new@D3DX@@YAPAUinflate_codes_state@1@IIPAUinflate_huft_s@1@0PAUz_stream_s@1@@Z	0x1a96f1	function
+?inflate_codes@D3DX@@YAHPAUinflate_blocks_state@1@PAUz_stream_s@1@H@Z	0x1a9725	function
+?inflate_codes_free@D3DX@@YAXPAUinflate_codes_state@1@PAUz_stream_s@1@@Z	0x1a9c89	function
+?inflate_fast@D3DX@@YAHIIPAUinflate_huft_s@1@0PAUinflate_blocks_state@1@PAUz_stream_s@1@@Z	0x1abf4a	function
+?inflateReset@D3DX@@YAHPAUz_stream_s@1@@Z	0x1a10e7	function
+?inflateEnd@D3DX@@YAHPAUz_stream_s@1@@Z	0x1a1126	function
+?inflateInit2_@D3DX@@YAHPAUz_stream_s@1@HPBDH@Z	0x1a1164	function
+?inflateInit_@D3DX@@YAHPAUz_stream_s@1@PBDH@Z	0x1a1249	function
+?inflate@D3DX@@YAHPAUz_stream_s@1@H@Z	0x1a1260	function
+?huft_build@D3DX@@YAHPAIIIPBI1PAPAUinflate_huft_s@1@0PAU21@00@Z	0x1a9c9a	function	zlib/inftrees.cpp
+?inflate_trees_bits@D3DX@@YAHPAI0PAPAUinflate_huft_s@1@PAU21@PAUz_stream_s@1@@Z	0x1aa017	function
+?inflate_trees_dynamic@D3DX@@YAHIIPAI00PAPAUinflate_huft_s@1@1PAU21@PAUz_stream_s@1@@Z	0x1aa096	function
+?inflate_trees_fixed@D3DX@@YAHPAI0PAPAUinflate_huft_s@1@1PAUz_stream_s@1@@Z	0x1aa199	function
+?inflate_flush@D3DX@@YAHPAUinflate_blocks_state@1@PAUz_stream_s@1@H@Z	0x1aa1c8	function
+?zcalloc@D3DX@@YAPAXPAXII@Z	0x1a8d52	function
+?zcfree@D3DX@@YAXPAX0@Z	0x1a8d67	function
+?png_sig_cmp@D3DX@@YAHPAEII@Z	0x19ec3f	function
+?png_reset_crc@D3DX@@YAXPAUpng_struct_def@1@@Z	0x19ecdf	function
+?png_calculate_crc@D3DX@@YAXPAUpng_struct_def@1@PAEI@Z	0x19ecf7	function
+?png_info_destroy@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@@Z	0x19ed36	function
+?png_create_info_struct@D3DX@@YAPAUpng_info_struct@1@PAUpng_struct_def@1@@Z	0x19ed44	function
+?png_format_buffer@D3DX@@YAXPAUpng_struct_def@1@PADPBD@Z	0x19aa31	function	png/pngerror.cpp
+?png_set_error_fn@D3DX@@YAXPAUpng_struct_def@1@PAXP6AX0PBD@Z3@Z	0x19aab8	function
+?png_error@D3DX@@YAXPAUpng_struct_def@1@PBD@Z	0x19aad2	function
+?png_warning@D3DX@@YAXPAUpng_struct_def@1@PBD@Z	0x19aaf0	function
+?png_chunk_error@D3DX@@YAXPAUpng_struct_def@1@PBD@Z	0x19ab05	function
+?png_chunk_warning@D3DX@@YAXPAUpng_struct_def@1@PBD@Z	0x19ab28	function
+?png_get_valid@D3DX@@YAKPAUpng_struct_def@1@PAUpng_info_struct@1@K@Z	0x19d16a	function
+?png_get_rowbytes@D3DX@@YAKPAUpng_struct_def@1@PAUpng_info_struct@1@@Z	0x19d184	function
+?png_get_channels@D3DX@@YAEPAUpng_struct_def@1@PAUpng_info_struct@1@@Z	0x19d19a	function
+?png_get_gAMA@D3DX@@YAKPAUpng_struct_def@1@PAUpng_info_struct@1@PAN@Z	0x19d1b0	function
+?png_get_sRGB@D3DX@@YAKPAUpng_struct_def@1@PAUpng_info_struct@1@PAH@Z	0x19d1d9	function
+?png_get_IHDR@D3DX@@YAKPAUpng_struct_def@1@PAUpng_info_struct@1@PAK2PAH3333@Z	0x19d204	function
+?png_get_PLTE@D3DX@@YAKPAUpng_struct_def@1@PAUpng_info_struct@1@PAPAUpng_color_struct@1@PAH@Z	0x19d2d5	function
+?png_get_tRNS@D3DX@@YAKPAUpng_struct_def@1@PAUpng_info_struct@1@PAPAEPAHPAPAUpng_color_16_struct@1@@Z	0x19d308	function
+?png_memcpy_check@D3DX@@YAPAXPAUpng_struct_def@1@PAX1K@Z	0x1a167a	function
+?png_memset_check@D3DX@@YAPAXPAUpng_struct_def@1@PAXHK@Z	0x1a169d	function
+?png_read_info@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@@Z	0x19ca3f	function
+?png_read_update_info@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@@Z	0x19cbb2	function
+?png_read_image@D3DX@@YAXPAUpng_struct_def@1@PAPAE@Z	0x19cf79	function
+?png_read_destroy@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@1@Z	0x19cfc6	function
+?png_read_data@D3DX@@YAXPAUpng_struct_def@1@PAEI@Z	0x19ebd8	function
+?png_set_read_fn@D3DX@@YAXPAUpng_struct_def@1@PAXP6AX0PAEI@Z@Z	0x19ec00	function
+?png_set_strip_16@D3DX@@YAXPAUpng_struct_def@1@@Z	0x19d4b6	function
+?png_set_gamma@D3DX@@YAXPAUpng_struct_def@1@NN@Z	0x19d4bf	function
+?png_read_transform_info@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@@Z	0x19d4fe	function
+?png_do_unpack@D3DX@@YAXPAUpng_row_info_struct@1@PAE@Z	0x19d5e9	function
+?png_do_unshift@D3DX@@YAXPAUpng_row_info_struct@1@PAEPAUpng_color_8_struct@1@@Z	0x19d6f9	function
+?png_do_chop@D3DX@@YAXPAUpng_row_info_struct@1@PAE@Z	0x19d873	function
+?png_do_read_filler@D3DX@@YAXPAUpng_row_info_struct@1@PAEKK@Z	0x19d8b7	function
+?png_do_gamma@D3DX@@YAXPAUpng_row_info_struct@1@PAE1PAPAGH@Z	0x19dae9	function
+?png_do_expand_palette@D3DX@@YAXPAUpng_row_info_struct@1@PAEPAUpng_color_struct@1@1H@Z	0x19de37	function
+?png_do_expand@D3DX@@YAXPAUpng_row_info_struct@1@PAEPAUpng_color_16_struct@1@@Z	0x19e03f	function
+?png_do_dither@D3DX@@YAXPAUpng_row_info_struct@1@PAE11@Z	0x19e395	function
+?png_build_gamma_table@D3DX@@YAXPAUpng_struct_def@1@@Z	0x19e4a3	function
+?png_init_read_transformations@D3DX@@YAXPAUpng_struct_def@1@@Z	0x19e7ae	function
+?png_get_uint_32@D3DX@@YAKPAE@Z	0x1a16ce	function
+?png_crc_read@D3DX@@YAXPAUpng_struct_def@1@PAEI@Z	0x1a16f1	function
+?png_crc_error@D3DX@@YAHPAUpng_struct_def@1@@Z	0x1a170b	function
+?png_check_chunk_name@D3DX@@YAXPAUpng_struct_def@1@PAE@Z	0x1a1769	function
+?png_combine_row@D3DX@@YAXPAUpng_struct_def@1@PAEH@Z	0x1a17cb	function
+?png_do_read_interlace@D3DX@@YAXPAUpng_row_info_struct@1@PAEHK@Z	0x1a19e1	function
+?png_read_filter_row@D3DX@@YAXPAUpng_struct_def@1@PAUpng_row_info_struct@1@PAE2H@Z	0x1a1caa	function
+?png_crc_finish@D3DX@@YAHPAUpng_struct_def@1@K@Z	0x1a1fbf	function
+?png_handle_IHDR@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@K@Z	0x1a204b	function
+?png_handle_PLTE@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@K@Z	0x1a2241	function
+?png_handle_IEND@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@K@Z	0x1a236b	function
+?png_handle_gAMA@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@K@Z	0x1a23b5	function
+?png_handle_sRGB@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@K@Z	0x1a24c0	function
+?png_handle_tRNS@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@K@Z	0x1a25af	function
+?png_handle_unknown@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@K@Z	0x1a2766	function
+?png_read_finish_row@D3DX@@YAXPAUpng_struct_def@1@@Z	0x1a27b0	function
+?png_set_gAMA@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@N@Z	0x19ea5d	function
+?png_set_IHDR@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@KKHHHHH@Z	0x19ea78	function
+?png_set_PLTE@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@PAUpng_color_struct@1@H@Z	0x19eb19	function
+?png_set_sRGB@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@H@Z	0x19eb3d	function
+?png_set_sRGB_gAMA_and_cHRM@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@H@Z	0x19eb58	function
+?png_set_tRNS@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@PAEHPAUpng_color_16_struct@1@@Z	0x19eb91	function
+?png_set_bgr@D3DX@@YAXPAUpng_struct_def@1@@Z	0x19d36f	function
+?png_set_packing@D3DX@@YAXPAUpng_struct_def@1@@Z	0x19d378	function
+?png_set_interlace_handling@D3DX@@YAHPAUpng_struct_def@1@@Z	0x19d391	function
+?png_set_filler@D3DX@@YAXPAUpng_struct_def@1@KH@Z	0x19d3aa	function
+?png_do_bgr@D3DX@@YAXPAUpng_row_info_struct@1@PAE@Z	0x19d3f7	function
+?png_zfree@D3DX@@YAXPAX0@Z	0x19ecda	function
+?png_zalloc@D3DX@@YAPAXPAXII@Z	0x19ec87	function
+?png_create_struct@D3DX@@YAPAXH@Z	0x1a15c7	function
+?png_destroy_struct@D3DX@@YAXPAX@Z	0x1a160d	function
+?png_malloc@D3DX@@YAPAXPAUpng_struct_def@1@K@Z	0x1a1623	function
+?png_free@D3DX@@YAXPAUpng_struct_def@1@PAX@Z	0x1a165d	function
+?png_create_read_struct@D3DX@@YAPAUpng_struct_def@1@PBDPAXP6AXPAU21@0@Z3@Z	0x19c93c	function
+?png_read_row@D3DX@@YAXPAUpng_struct_def@1@PAE1@Z	0x19cbd2	function
+?png_destroy_read_struct@D3DX@@YAXPAPAUpng_struct_def@1@PAPAUpng_info_struct@1@1@Z	0x19d0e9	function
+?png_do_read_transformations@D3DX@@YAXPAUpng_struct_def@1@@Z	0x19e8c1	function
+?png_read_start_row@D3DX@@YAXPAUpng_struct_def@1@@Z	0x1a1e23	function
+?png_set_gray_1_2_4_to_8@D3DX@@YAXPAUpng_struct_def@1@@Z	0x19d4f5	function
+?png_set_tRNS_to_alpha@D3DX@@YAXPAUpng_struct_def@1@@Z	0x19d4f5	merged
+_longjmp	0x179940	function
+_png_digit	0x1ac224	data	png/pngerror.cpp
+_crc_table	0x1ae080	data	zlib/crc32.cpp
+_border	0x1ae7b8	data	zlib/infblock.cpp
+_cplens	0x1ae920	data	zlib/inftrees.cpp
+_cplext	0x1ae9a0	data	zlib/inftrees.cpp
+_cpdist	0x1aea20	data	zlib/inftrees.cpp
+_cpdext	0x1aea98	data	zlib/inftrees.cpp
+_png_gamma_shift	0x32f018	data	png/pngrtran.cpp
+_fixed_bl	0x32f0c0	data	zlib/inftrees.cpp
+_fixed_bd	0x32f0c4	data	zlib/inftrees.cpp
+_fixed_tl	0x32f0c8	data	zlib/inftrees.cpp
+_fixed_td	0x3300c8	data	zlib/inftrees.cpp
+?inflate_mask@D3DX@@3PAIA	0x3301c8	data
+_png_pass_mask	0x1ad5bc	data	png/pngread.cpp
+_png_pass_dsp_mask	0x1ad5d8	data	png/pngread.cpp
+_png_IHDR	0x1ad5f4	data	png/pngread.cpp
+_png_IDAT	0x1ad5fc	data	png/pngread.cpp
+_png_IEND	0x1ad604	data	png/pngread.cpp
+_png_PLTE	0x1ad60c	data	png/pngread.cpp
+_png_gAMA	0x1ad614	data	png/pngread.cpp
+_png_sRGB	0x1ad61c	data	png/pngread.cpp
+_png_tRNS	0x1ad624	data	png/pngread.cpp
+_png_pass_start	0x1adb98	data	png/pngrutil.cpp
+_png_pass_inc	0x1adbb4	data	png/pngrutil.cpp
+_png_pass_ystart	0x1adbd0	data	png/pngrutil.cpp
+_png_pass_yinc	0x1adbec	data	png/pngrutil.cpp
+_png_IDAT	0x1adc08	data	png/pngrutil.cpp
+__setjmp3	0x1799bc	function
+_png_sig	0x1ad8bc	data	png/png.cpp
+?jpeg_abort@D3DX@@YAXPAUjpeg_common_struct@1@@Z	0x1a0a78	function
+?jpeg_destroy@D3DX@@YAXPAUjpeg_common_struct@1@@Z	0x1a0a9a	function
+?jpeg_alloc_quant_table@D3DX@@YAPAUJQUANT_TBL@1@PAUjpeg_common_struct@1@@Z	0x1a0ab5	function
+?jpeg_alloc_huff_table@D3DX@@YAPAUJHUFF_TBL@1@PAUjpeg_common_struct@1@@Z	0x1a0ad1	function
+?default_decompress_parms@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x19ac12	function	jpeg/jdapimin.cpp
+?jpeg_consume_input@D3DX@@YAHPAUjpeg_decompress_struct@1@@Z	0x19ad85	function
+?jpeg_finish_decompress@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x19ae1f	function
+?jpeg_read_header@D3DX@@YAHPAUjpeg_decompress_struct@1@E@Z	0x19aec6	function
+?output_pass_setup@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x19af29	function	jpeg/jdapistd.cpp
+?jpeg_read_scanlines@D3DX@@YAIPAUjpeg_decompress_struct@1@PAPAEI@Z	0x19afd2	function
+?jpeg_start_decompress@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x19b056	function
+?start_iMCU_row@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a310b	function	jpeg/jdcoefct.cpp
+?start_input_pass@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a314a	function	jpeg/jdcoefct.cpp
+?decompress_onepass@D3DX@@YAHPAUjpeg_decompress_struct@1@PAPAPAE@Z	0x1a315a	function	jpeg/jdcoefct.cpp
+?dummy_consume_data@D3DX@@YAHPAUjpeg_decompress_struct@1@@Z	0x1a3334	function	jpeg/jdcoefct.cpp
+?consume_data@D3DX@@YAHPAUjpeg_decompress_struct@1@@Z	0x1a3337	function	jpeg/jdcoefct.cpp
+?decompress_data@D3DX@@YAHPAUjpeg_decompress_struct@1@PAPAPAE@Z	0x1a34d6	function	jpeg/jdcoefct.cpp
+?smoothing_ok@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x1a363c	function	jpeg/jdcoefct.cpp
+?decompress_smooth_data@D3DX@@YAHPAUjpeg_decompress_struct@1@PAPAPAE@Z	0x1a371f	function	jpeg/jdcoefct.cpp
+?start_output_pass@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a3c39	function	jpeg/jdcoefct.cpp
+?jinit_d_coef_controller@D3DX@@YAXPAUjpeg_decompress_struct@1@E@Z	0x1a3c74	function
+?build_ycc_rgb_table@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a5d23	function	jpeg/jdcolor.cpp
+?null_convert@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAPAEIPAPAEH@Z	0x1a5dd3	function	jpeg/jdcolor.cpp
+?grayscale_convert@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAPAEIPAPAEH@Z	0x1a5e3e	function	jpeg/jdcolor.cpp
+?ycck_cmyk_convert@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAPAEIPAPAEH@Z	0x1a5e61	function	jpeg/jdcolor.cpp
+?jinit_color_deconverter@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a62ed	function
+?jinit_inverse_dct@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a540a	function
+?jpeg_make_d_derived_tbl@D3DX@@YAXPAUjpeg_decompress_struct@1@PAUJHUFF_TBL@1@PAPAUd_derived_tbl@1@@Z	0x1a3d6c	function
+?initial_setup@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x19fb36	function	jpeg/jdinput.cpp
+?per_scan_setup@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x19fcf1	function	jpeg/jdinput.cpp
+?latch_quant_tables@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x19fe67	function	jpeg/jdinput.cpp
+?start_input_pass@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x19fef9	function	jpeg/jdinput.cpp
+?consume_markers@D3DX@@YAHPAUjpeg_decompress_struct@1@@Z	0x19ff33	function	jpeg/jdinput.cpp
+?reset_input_controller@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x19ffc6	function	jpeg/jdinput.cpp
+?finish_input_pass@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x19fffd	function	jpeg/jdinput.cpp
+?jinit_input_controller@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a000e	function
+?alloc_funny_pointers@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a2afa	function	jpeg/jdmainct.cpp
+?make_funny_pointers@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a2ba2	function	jpeg/jdmainct.cpp
+?set_wraparound_pointers@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a2cd3	function	jpeg/jdmainct.cpp
+?set_bottom_pointers@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a2da7	function	jpeg/jdmainct.cpp
+?process_data_simple_main@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAEPAII@Z	0x1a2e3d	function	jpeg/jdmainct.cpp
+?process_data_context_main@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAEPAII@Z	0x1a2ea5	function	jpeg/jdmainct.cpp
+?process_data_crank_post@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAEPAII@Z	0x1a2fad	function	jpeg/jdmainct.cpp
+?start_pass_main@D3DX@@YAXPAUjpeg_decompress_struct@1@W4J_BUF_MODE@1@@Z	0x1a2fd0	function	jpeg/jdmainct.cpp
+?jinit_d_main_controller@D3DX@@YAXPAUjpeg_decompress_struct@1@E@Z	0x1a3038	function
+?get_soi@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x19b115	function	jpeg/jdmarker.cpp
+?get_sof@D3DX@@YAEPAUjpeg_decompress_struct@1@EE@Z	0x19b1a3	function	jpeg/jdmarker.cpp
+?get_sos@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x19b49e	function	jpeg/jdmarker.cpp
+?get_app0@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x19b750	function	jpeg/jdmarker.cpp
+?get_app14@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x19b98c	function	jpeg/jdmarker.cpp
+?get_dac@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x19bb06	function	jpeg/jdmarker.cpp
+?get_dht@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x19bc5d	function	jpeg/jdmarker.cpp
+?get_dqt@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x19bef1	function	jpeg/jdmarker.cpp
+?get_dri@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x19c11a	function	jpeg/jdmarker.cpp
+?skip_variable@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x19c1f1	function	jpeg/jdmarker.cpp
+?next_marker@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x19c28d	function	jpeg/jdmarker.cpp
+?first_marker@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x19c364	function	jpeg/jdmarker.cpp
+?read_markers@D3DX@@YAHPAUjpeg_decompress_struct@1@@Z	0x19c3fb	function	jpeg/jdmarker.cpp
+?read_restart_marker@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x19c5e8	function	jpeg/jdmarker.cpp
+?jpeg_resync_to_restart@D3DX@@YAEPAUjpeg_decompress_struct@1@H@Z	0x19c666	function
+?reset_marker_reader@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x19c755	function	jpeg/jdmarker.cpp
+?jinit_marker_reader@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x19c77f	function
+?use_merged_upsample@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x1a0aed	function	jpeg/jdmaster.cpp
+?jpeg_calc_output_dimensions@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a0b5e	function
+?prepare_range_limit_table@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a0d4d	function	jpeg/jdmaster.cpp
+?master_selection@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a0dbc	function	jpeg/jdmaster.cpp
+?prepare_for_output_pass@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a0f69	function	jpeg/jdmaster.cpp
+?finish_output_pass@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a1096	function	jpeg/jdmaster.cpp
+?jinit_master_decompress@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a10b7	function
+?build_ycc_rgb_table@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a640e	function	jpeg/jdmerge.cpp
+?start_pass_merged_upsample@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a64be	function	jpeg/jdmerge.cpp
+?merged_2v_upsample@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAPAEPAIIPAPAE2I@Z	0x1a64d3	function	jpeg/jdmerge.cpp
+?merged_1v_upsample@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAPAEPAIIPAPAE2I@Z	0x1a6579	function	jpeg/jdmerge.cpp
+?h2v1_merged_upsample@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAPAEIPAPAE@Z	0x1a65aa	function	jpeg/jdmerge.cpp
+?h2v2_merged_upsample@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAPAEIPAPAE@Z	0x1a6700	function	jpeg/jdmerge.cpp
+?jinit_merged_upsampler@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a68e6	function
+?post_process_1pass@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAPAEPAIIPAPAE2I@Z	0x1a547e	function	jpeg/jdpostct.cpp
+?post_process_prepass@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAPAEPAIIPAPAE2I@Z	0x1a54e3	function	jpeg/jdpostct.cpp
+?post_process_2pass@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAPAEPAIIPAPAE2I@Z	0x1a5573	function	jpeg/jdpostct.cpp
+?start_pass_dpost@D3DX@@YAXPAUjpeg_decompress_struct@1@W4J_BUF_MODE@1@@Z	0x1a55ff	function	jpeg/jdpostct.cpp
+?jinit_d_post_controller@D3DX@@YAXPAUjpeg_decompress_struct@1@E@Z	0x1a56a5	function
+?start_pass_upsample@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a5728	function	jpeg/jdsample.cpp
+?sep_upsample@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAPAEPAIIPAPAE2I@Z	0x1a5742	function	jpeg/jdsample.cpp
+?fullsize_upsample@D3DX@@YAXPAUjpeg_decompress_struct@1@PAUjpeg_component_info@1@PAPAEPAPAPAE@Z	0x1a5808	function	jpeg/jdsample.cpp
+?noop_upsample@D3DX@@YAXPAUjpeg_decompress_struct@1@PAUjpeg_component_info@1@PAPAEPAPAPAE@Z	0x1a5813	function	jpeg/jdsample.cpp
+?int_upsample@D3DX@@YAXPAUjpeg_decompress_struct@1@PAUjpeg_component_info@1@PAPAEPAPAPAE@Z	0x1a581b	function	jpeg/jdsample.cpp
+?h2v1_upsample@D3DX@@YAXPAUjpeg_decompress_struct@1@PAUjpeg_component_info@1@PAPAEPAPAPAE@Z	0x1a58f8	function	jpeg/jdsample.cpp
+?h2v2_upsample@D3DX@@YAXPAUjpeg_decompress_struct@1@PAUjpeg_component_info@1@PAPAEPAPAPAE@Z	0x1a594f	function	jpeg/jdsample.cpp
+?h2v1_fancy_upsample@D3DX@@YAXPAUjpeg_decompress_struct@1@PAUjpeg_component_info@1@PAPAEPAPAPAE@Z	0x1a59b9	function	jpeg/jdsample.cpp
+?h2v2_fancy_upsample@D3DX@@YAXPAUjpeg_decompress_struct@1@PAUjpeg_component_info@1@PAPAEPAPAPAE@Z	0x1a5a5d	function	jpeg/jdsample.cpp
+?jinit_upsampler@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a5b64	function
+?format_message@D3DX@@YAXPAUjpeg_common_struct@1@PAD@Z	0x19c848	function	jpeg/jerror.cpp
+?reset_error_mgr@D3DX@@YAXPAUjpeg_common_struct@1@@Z	0x19c8df	function	jpeg/jerror.cpp
+?jpeg_std_error@D3DX@@YAPAUjpeg_error_mgr@1@PAU21@@Z	0x19c8f0	function
+?jpeg_idct_float@D3DX@@YAXPAUjpeg_decompress_struct@1@PAUjpeg_component_info@1@PAFPAPAEI@Z	0x1a931e	function
+?out_of_memory@D3DX@@YAXPAUjpeg_common_struct@1@H@Z	0x1a004f	function	jpeg/jmemmgr.cpp
+?alloc_small@D3DX@@YAPAXPAUjpeg_common_struct@1@HI@Z	0x1a0064	function	jpeg/jmemmgr.cpp
+?alloc_large@D3DX@@YAPAXPAUjpeg_common_struct@1@HI@Z	0x1a0160	function	jpeg/jmemmgr.cpp
+?alloc_sarray@D3DX@@YAPAPAEPAUjpeg_common_struct@1@HII@Z	0x1a01ee	function	jpeg/jmemmgr.cpp
+?alloc_barray@D3DX@@YAPAPAY0EA@FPAUjpeg_common_struct@1@HII@Z	0x1a0280	function	jpeg/jmemmgr.cpp
+?request_virt_sarray@D3DX@@YAPAUjvirt_sarray_control@1@PAUjpeg_common_struct@1@HEIII@Z	0x1a031e	function	jpeg/jmemmgr.cpp
+?request_virt_barray@D3DX@@YAPAUjvirt_barray_control@1@PAUjpeg_common_struct@1@HEIII@Z	0x1a037f	function	jpeg/jmemmgr.cpp
+?realize_virt_arrays@D3DX@@YAXPAUjpeg_common_struct@1@@Z	0x1a03e0	function	jpeg/jmemmgr.cpp
+?do_sarray_io@D3DX@@YAXPAUjpeg_common_struct@1@PAUjvirt_sarray_control@1@E@Z	0x1a055f	function	jpeg/jmemmgr.cpp
+?do_barray_io@D3DX@@YAXPAUjpeg_common_struct@1@PAUjvirt_barray_control@1@E@Z	0x1a05e7	function	jpeg/jmemmgr.cpp
+?access_virt_sarray@D3DX@@YAPAPAEPAUjpeg_common_struct@1@PAUjvirt_sarray_control@1@IIE@Z	0x1a0672	function	jpeg/jmemmgr.cpp
+?access_virt_barray@D3DX@@YAPAPAY0EA@FPAUjpeg_common_struct@1@PAUjvirt_barray_control@1@IIE@Z	0x1a0790	function	jpeg/jmemmgr.cpp
+?free_pool@D3DX@@YAXPAUjpeg_common_struct@1@H@Z	0x1a08b3	function	jpeg/jmemmgr.cpp
+?self_destruct@D3DX@@YAXPAUjpeg_common_struct@1@@Z	0x1a0994	function	jpeg/jmemmgr.cpp
+?jpeg_mem_available@D3DX@@YAJPAUjpeg_common_struct@1@JJJ@Z	0x1a2ae1	function
+?jpeg_open_backing_store@D3DX@@YAXPAUjpeg_common_struct@1@PAUbacking_store_struct@1@J@Z	0x1a2ae6	function
+?jpeg_mem_init@D3DX@@YAJPAUjpeg_common_struct@1@@Z	0x1a3334	merged
+?select_ncolors@D3DX@@YAHPAUjpeg_decompress_struct@1@QAH@Z	0x1a796e	function	jpeg/jquant1.cpp
+?create_colormap@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a7a39	function	jpeg/jquant1.cpp
+?create_colorindex@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a7b66	function	jpeg/jquant1.cpp
+?create_odither_tables@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a7c91	function	jpeg/jquant1.cpp
+?color_quantize@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAE1H@Z	0x1a7d56	function	jpeg/jquant1.cpp
+?color_quantize3@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAE1H@Z	0x1a7dde	function	jpeg/jquant1.cpp
+?quantize_ord_dither@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAE1H@Z	0x1a7e6b	function	jpeg/jquant1.cpp
+?quantize3_ord_dither@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAE1H@Z	0x1a7f56	function	jpeg/jquant1.cpp
+?quantize_fs_dither@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAE1H@Z	0x1a8055	function	jpeg/jquant1.cpp
+?alloc_fs_workspace@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a81d7	function	jpeg/jquant1.cpp
+?start_pass_1_quant@D3DX@@YAXPAUjpeg_decompress_struct@1@E@Z	0x1a820d	function	jpeg/jquant1.cpp
+?new_color_map_1_quant@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a82d7	function	jpeg/jquant1.cpp
+?jinit_1pass_quantizer@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a82eb	function
+?prescan_quantize@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAE1H@Z	0x1a695b	function	jpeg/jquant2.cpp
+?update_box@D3DX@@YAXPAUjpeg_decompress_struct@1@PAUbox@1@@Z	0x1a69c7	function	jpeg/jquant2.cpp
+?median_cut@D3DX@@YAHPAUjpeg_decompress_struct@1@PAUbox@1@HH@Z	0x1a6cff	function	jpeg/jquant2.cpp
+?compute_color@D3DX@@YAXPAUjpeg_decompress_struct@1@PAUbox@1@H@Z	0x1a6e52	function	jpeg/jquant2.cpp
+?select_colors@D3DX@@YAXPAUjpeg_decompress_struct@1@H@Z	0x1a6f8a	function	jpeg/jquant2.cpp
+?find_nearby_colors@D3DX@@YAHPAUjpeg_decompress_struct@1@HHHQAE@Z	0x1a7017	function	jpeg/jquant2.cpp
+?find_best_colors@D3DX@@YAXPAUjpeg_decompress_struct@1@HHHHQAE1@Z	0x1a7197	function	jpeg/jquant2.cpp
+?fill_inverse_cmap@D3DX@@YAXPAUjpeg_decompress_struct@1@HHH@Z	0x1a72b1	function	jpeg/jquant2.cpp
+?pass2_no_dither@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAE1H@Z	0x1a7381	function	jpeg/jquant2.cpp
+?pass2_fs_dither@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAE1H@Z	0x1a742a	function	jpeg/jquant2.cpp
+?init_error_limit@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a7698	function	jpeg/jquant2.cpp
+?finish_pass1@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a7728	function	jpeg/jquant2.cpp
+?start_pass_2_quant@D3DX@@YAXPAUjpeg_decompress_struct@1@E@Z	0x1a774a	function	jpeg/jquant2.cpp
+?new_color_map_2_quant@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a784c	function	jpeg/jquant2.cpp
+?jinit_2pass_quantizer@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a785b	function
+?jdiv_round_up@D3DX@@YAJJJ@Z	0x19fa58	function
+?jround_up@D3DX@@YAJJJ@Z	0x19fa68	function
+?jcopy_sample_rows@D3DX@@YAXPAPAEH0HHI@Z	0x19fa80	function
+?jcopy_block_row@D3DX@@YAXPAY0EA@F0I@Z	0x19fac7	function
+?jzero_far@D3DX@@YAXPAXI@Z	0x19fae9	function
+_jpeg_std_message_table	0x1ac238	data	jpeg/jerror.cpp
+?jpeg_natural_order@D3DX@@3QBHB	0x1ad9c8	data
+_first_pool_slop	0x1adb08	data	jpeg/jmemmgr.cpp
+_extra_pool_slop	0x1adb10	data	jpeg/jmemmgr.cpp
+_base_dither_matrix	0x1ae6a8	data	jpeg/jquant1.cpp
+?jpeg_CreateDecompress@D3DX@@YAXPAUjpeg_decompress_struct@1@HI@Z	0x19ab4d	function
+?IsMMX@D3DX@@YAHXZ	0x19fb04	function
+?ycc_rgb_convert@D3DX@@YAXPAUjpeg_decompress_struct@1@PAPAPAEIPAPAEH@Z	0x1a60cf	function	jpeg/jdcolor.cpp
+?MYCbCr2RGB@D3DX@@YAXHPAE000@Z	0x1a5f93	function
+?start_pass@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a5253	function	jpeg/jddctmgr.cpp
+?jpeg_fill_bit_buffer@D3DX@@YAEPAUbitread_working_state@1@JHH@Z	0x1a3f16	function
+?jpeg_huff_decode@D3DX@@YAHPAUbitread_working_state@1@JHPAUd_derived_tbl@1@H@Z	0x1a4000	function
+?process_restart@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x1a40ea	function
+?decode_mcu@D3DX@@YAEPAUjpeg_decompress_struct@1@PAPAY0EA@F@Z	0x1a4148	function	jpeg/jdhuff.cpp
+?start_pass_huff_decoder@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a4515	function	jpeg/jdhuff.cpp
+?jinit_huff_decoder@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a4644	function
+?process_restart@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0x1a467e	function	jpeg/jdphuff.cpp
+?decode_mcu_DC_first@D3DX@@YAEPAUjpeg_decompress_struct@1@PAPAY0EA@F@Z	0x1a46d9	function	jpeg/jdphuff.cpp
+?decode_mcu_AC_first@D3DX@@YAEPAUjpeg_decompress_struct@1@PAPAY0EA@F@Z	0x1a48d6	function	jpeg/jdphuff.cpp
+?decode_mcu_DC_refine@D3DX@@YAEPAUjpeg_decompress_struct@1@PAPAY0EA@F@Z	0x1a4aff	function	jpeg/jdphuff.cpp
+?decode_mcu_AC_refine@D3DX@@YAEPAUjpeg_decompress_struct@1@PAPAY0EA@F@Z	0x1a4be1	function	jpeg/jdphuff.cpp
+?start_pass_phuff_decoder@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a4f4f	function	jpeg/jdphuff.cpp
+?jinit_phuff_decoder@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1a51f2	function
+?error_exit@D3DX@@YAXPAUjpeg_common_struct@1@@Z	0x19c7fc	function	jpeg/jerror.cpp
+?jpeg_idct_ifast@D3DX@@YAXPAUjpeg_decompress_struct@1@PAUjpeg_component_info@1@PAFPAPAEI@Z	0x1a92d2	function
+?jpeg_idct_islow@D3DX@@YAXPAUjpeg_decompress_struct@1@PAUjpeg_component_info@1@PAFPAPAEI@Z	0x1a9286	function
+?jpeg_idct_4x4@D3DX@@YAXPAUjpeg_decompress_struct@1@PAUjpeg_component_info@1@PAFPAPAEI@Z	0x1a8d76	function
+?jpeg_idct_2x2@D3DX@@YAXPAUjpeg_decompress_struct@1@PAUjpeg_component_info@1@PAFPAPAEI@Z	0x1a908b	function
+?jpeg_idct_1x1@D3DX@@YAXPAUjpeg_decompress_struct@1@PAUjpeg_component_info@1@PAFPAPAEI@Z	0x1a9249	function
+?jinit_memory_mgr@D3DX@@YAXPAUjpeg_common_struct@1@@Z	0x1a09c4	function
+?jpeg_get_large@D3DX@@YAPAXPAUjpeg_common_struct@1@I@Z	0x1a2ac3	function
+?jpeg_get_small@D3DX@@YAPAXPAUjpeg_common_struct@1@I@Z	0x1a2ac3	merged
+?jpeg_free_large@D3DX@@YAXPAUjpeg_common_struct@1@PAXI@Z	0x1a2ad2	function
+?jpeg_free_small@D3DX@@YAXPAUjpeg_common_struct@1@PAXI@Z	0x1a2ad2	merged
+_png_libpng_ver	0x1ad5b0	data	png/pngread.cpp
+?midct8x8llm@D3DX@@YAXPAF00PAPAEIPAE@Z	0x1aa75a	function
+?midct8x8aan@D3DX@@YAXPAF00PAPAEIPAE@Z	0x1ab177	function
+?jpeg_destroy_decompress@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x19ac0d	function
+?emit_message@D3DX@@YAXPAUjpeg_common_struct@1@H@Z	0x19c817	function	jpeg/jerror.cpp
+_extend_test	0x1ae480	data	jpeg/jdhuff.cpp
+_extend_offset	0x1ae4c0	data	jpeg/jdhuff.cpp
+_extend_test	0x1ae568	data	jpeg/jdphuff.cpp
+_extend_offset	0x1ae5a8	data	jpeg/jdphuff.cpp
+?aanscales@?BC@??start_pass@D3DX@@YAXPAUjpeg_decompress_struct@2@@Z@4QBFB	0x1ae5e8	data	jpeg/jddctmgr.cpp
+?aanscalefactor@?BF@??start_pass@D3DX@@YAXPAUjpeg_decompress_struct@2@@Z@4QBNB	0x1ae668	data	jpeg/jddctmgr.cpp
+?RGB_order@?1??select_ncolors@D3DX@@YAHPAUjpeg_decompress_struct@2@QAH@Z@4QBHB	0x1ae7a8	data	jpeg/jquant1.cpp
+?vfMMXMachine@D3DX@@3EA	0x32f064	data
+_const_sub128	0x32f068	data	jpeg/jdcolor.cpp
+_const_VUmul	0x32f070	data	jpeg/jdcolor.cpp
+_const_YVmul	0x32f078	data	jpeg/jdcolor.cpp
+_const_YUmul	0x32f080	data	jpeg/jdcolor.cpp
+_mask_highd	0x32f088	data	jpeg/jdcolor.cpp
+_const_0	0xf98e60	data	jpeg/jdcolor.cpp
+?pidct8x8llm@D3DX@@YAXPAF00PAPAEIPAE@Z	0x1aa2dd	function
+?pidct8x8aan@D3DX@@YAXPAF00PAPAEIPAE@Z	0x1aae12	function
+_const_0_2986	0x1aec00	data	jpeg/piint.cpp
+_const_0_3901	0x1aec04	data	jpeg/piint.cpp
+_const_0_54119	0x1aec08	data	jpeg/piint.cpp
+_const_0_7653	0x1aec0c	data	jpeg/piint.cpp
+_const_0_899	0x1aec10	data	jpeg/piint.cpp
+_const_1_175	0x1aec14	data	jpeg/piint.cpp
+_const_1_501	0x1aec18	data	jpeg/piint.cpp
+_const_1_8477	0x1aec1c	data	jpeg/piint.cpp
+_const_1_961	0x1aec20	data	jpeg/piint.cpp
+_const_2_053	0x1aec24	data	jpeg/piint.cpp
+_const_2_562	0x1aec28	data	jpeg/piint.cpp
+_const_3_072	0x1aec2c	data	jpeg/piint.cpp
+_const_round	0x1aec30	data	jpeg/piint.cpp
+_const_round_row	0x1aec34	data	jpeg/piint.cpp
+_const_mask	0x1aec38	data	jpeg/piint.cpp
+_x5a825a825a825a82	0x1aed08	data	jpeg/pifst.cpp
+_x539f539f539f539f	0x1aed0c	data	jpeg/pifst.cpp
+_x4546454645464546	0x1aed10	data	jpeg/pifst.cpp
+_x61f861f861f861f8	0x1aed14	data	jpeg/pifst.cpp
+_x5a825a825a825a82	0x1aed18	data	jpeg/mifst.cpp
+_x539f539f539f539f	0x1aed20	data	jpeg/mifst.cpp
+_x4546454645464546	0x1aed28	data	jpeg/mifst.cpp
+_x61f861f861f861f8	0x1aed30	data	jpeg/mifst.cpp
+_const_zero	0x1aed38	data	jpeg/mifst.cpp
+_const_0_2986	0x1aec40	data	jpeg/miint.cpp
+_const_0_3901	0x1aec48	data	jpeg/miint.cpp
+_const_0_54119	0x1aec50	data	jpeg/miint.cpp
+_const_0_7653	0x1aec58	data	jpeg/miint.cpp
+_const_0_899	0x1aec60	data	jpeg/miint.cpp
+_const_1_175	0x1aec68	data	jpeg/miint.cpp
+_const_1_501	0x1aec70	data	jpeg/miint.cpp
+_const_1_8477	0x1aec78	data	jpeg/miint.cpp
+_const_1_961	0x1aec80	data	jpeg/miint.cpp
+_const_2_053	0x1aec88	data	jpeg/miint.cpp
+_const_2_562	0x1aec90	data	jpeg/miint.cpp
+_const_3_072	0x1aec98	data	jpeg/miint.cpp
+_const_all_ones	0x1aeca0	data	jpeg/miint.cpp
+_const_0_1_0_1	0x1aeca8	data	jpeg/miint.cpp
+_const_1_0	0x1aecb0	data	jpeg/miint.cpp
+_const_round	0x1aecb8	data	jpeg/miint.cpp
+_const_round_two	0x1aecc0	data	jpeg/miint.cpp
+_const_mask	0x1aecc8	data	jpeg/miint.cpp
+_const_00_1_84_00_0_765	0x1aecd0	data	jpeg/miint.cpp
+_const_00_0_5411_00_00	0x1aecd8	data	jpeg/miint.cpp
+_const_3_072_00_1_501_00	0x1aece0	data	jpeg/miint.cpp
+_const_0_2986_00_2_053_00	0x1aece8	data	jpeg/miint.cpp
+_const_0_899_00_2_562_00	0x1aecf0	data	jpeg/miint.cpp
+_const_1_96_00_0_3901_00	0x1aecf8	data	jpeg/miint.cpp
+_const_1_175_00_00_00	0x1aed00	data	jpeg/miint.cpp
+?twoexpnminusone@D3DX@@3QBHB	0x1ae500	data
+?oneminustwoexpn@D3DX@@3QBHB	0x1ae534	data
+??0CD3DXImage@@QAE@XZ	0x19631f	function
+?d3dx_jpeg_error_exit@@YAXPAUjpeg_common_struct@D3DX@@@Z	0x196339	function	tex/cd3dximage.cpp
+?d3dx_jpeg_output_message@@YAXPAUjpeg_common_struct@D3DX@@@Z	0x196355	function	tex/cd3dximage.cpp
+?d3dx_jpeg_fill_input_buffer@@YAEPAUjpeg_decompress_struct@D3DX@@@Z	0x196372	function	tex/cd3dximage.cpp
+?d3dx_jpeg_skip_input_data@@YAXPAUjpeg_decompress_struct@D3DX@@J@Z	0x196387	function	tex/cd3dximage.cpp
+?d3dx_png_read_fn@@YAXPAUpng_struct_def@D3DX@@PAEI@Z	0x196398	function	tex/cd3dximage.cpp
+?d3dx_png_error_fn@@YAXPAUpng_struct_def@D3DX@@PBD@Z	0x1963db	function	tex/cd3dximage.cpp
+??1CD3DXImage@@QAE@XZ	0x1963e8	function
+??_GCD3DXImage@@QAEPAXI@Z	0x196448	function
+?LoadDIB@CD3DXImage@@AAEJPBXK@Z	0x19646c	function
+?LoadJPG@CD3DXImage@@AAEJPBXK@Z	0x196b55	function
+?LoadTGA@CD3DXImage@@AAEJPBXK@Z	0x196dae	function
+?LoadPPM@CD3DXImage@@AAEJPBXK@Z	0x1971fd	function
+?LoadPNG@CD3DXImage@@AAEJPBXK@Z	0x197489	function
+?LoadDDS@CD3DXImage@@AAEJPBXK@Z	0x1979b4	function
+?LoadBMP@CD3DXImage@@AAEJPBXK@Z	0x197cdf	function
+?Load@CD3DXImage@@QAEJPBXKPAUD3DXIMAGE_INFO@@@Z	0x197d0f	function
+?d3dx_jpeg_ignore_message@@YAXPAUjpeg_common_struct@D3DX@@@Z	0x1963e7	function	tex/cd3dximage.cpp
+?d3dx_jpeg_init_source@@YAXPAUjpeg_decompress_struct@D3DX@@@Z	0x1963e7	merged	tex/cd3dximage.cpp
+?d3dx_jpeg_term_source@@YAXPAUjpeg_decompress_struct@D3DX@@@Z	0x1963e7	merged	tex/cd3dximage.cpp
+?d3dx_png_warning_fn@@YAXPAUpng_struct_def@D3DX@@PBD@Z	0x1963e7	merged	tex/cd3dximage.cpp
+?start_pass_dcolor@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1963e7	merged	jpeg/jdcolor.cpp
+?finish_pass_1_quant@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1963e7	merged	jpeg/jquant1.cpp
+?finish_pass2@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0x1963e7	merged	jpeg/jquant2.cpp
+?jpeg_mem_term@D3DX@@YAXPAUjpeg_common_struct@1@@Z	0x1963e7	merged
+?png_default_warning@D3DX@@YAXPAUpng_struct_def@1@PBD@Z	0x1963e7	merged	png/pngerror.cpp
+?png_default_error@D3DX@@YAXPAUpng_struct_def@1@PBD@Z	0x1963db	merged	png/pngerror.cpp
+?output_message@D3DX@@YAXPAUjpeg_common_struct@1@@Z	0x196355	merged	jpeg/jerror.cpp
+??0CD3DXCodec@@IAE@PAUD3DX_BLT@@IK@Z	0x19812c	function
+??_7CD3DXCodec@@6B@	0x20f008	data
+??_GCD3DXCodec@@UAEPAXI@Z	0x19a54e	function
+?Decode@CD3DXCodec@@UAEXIIPAUD3DXCOLOR@@@Z	0x197e59	function
+?Encode@CD3DXCodec@@UAEXIIPAUD3DXCOLOR@@@Z	0x197e59	merged
+?ColorKey@CD3DXCodec@@IAEXPAUD3DXCOLOR@@@Z	0x19832a	function
+??0D3DXCOLOR@@QAE@K@Z	0x198043	function
+??GD3DXCOLOR@@QBE?AU0@ABU0@@Z	0x198098	function
+??0D3DXCOLOR@@QAE@XZ	0x193f7d	function
+?F2IBegin@@YAXXZ	0x19810c	function	tex/cd3dxcodec.cpp
+_g_ulFPU	0xf98e58	data	tex/cd3dxcodec.cpp
+_g_fDitherOff	0x32ef18	data	tex/cd3dxcodec.cpp
+_g_fDitherOn	0x32ef98	data	tex/cd3dxcodec.cpp
+??0CD3DXCodec_R8G8B8@@QAE@PAUD3DX_BLT@@@Z	0x19a452	function
+??_7CD3DXCodec_R8G8B8@@6B@	0x20f068	data
+?Decode@CD3DXCodec_R8G8B8@@UAEXIIPAUD3DXCOLOR@@@Z	0x198fe4	function
+?Encode@CD3DXCodec_R8G8B8@@UAEXIIPAUD3DXCOLOR@@@Z	0x19836f	function
+??_GCD3DXCodec_R8G8B8@@UAEPAXI@Z	0x19a54e	merged
+??0CD3DXCodec_A8R8G8B8@@QAE@PAUD3DX_BLT@@@Z	0x19a46e	function
+??_7CD3DXCodec_A8R8G8B8@@6B@	0x20f074	data
+?Decode@CD3DXCodec_A8R8G8B8@@UAEXIIPAUD3DXCOLOR@@@Z	0x199070	function
+?Encode@CD3DXCodec_A8R8G8B8@@UAEXIIPAUD3DXCOLOR@@@Z	0x198436	function
+??_GCD3DXCodec_A8R8G8B8@@UAEPAXI@Z	0x19a54e	merged
+??0CD3DXCodec_X8R8G8B8@@QAE@PAUD3DX_BLT@@@Z	0x19a48a	function
+??_7CD3DXCodec_X8R8G8B8@@6B@	0x20f080	data
+?Decode@CD3DXCodec_X8R8G8B8@@UAEXIIPAUD3DXCOLOR@@@Z	0x199116	function
+?Encode@CD3DXCodec_X8R8G8B8@@UAEXIIPAUD3DXCOLOR@@@Z	0x198535	function
+??_GCD3DXCodec_X8R8G8B8@@UAEPAXI@Z	0x19a54e	merged
+??0CD3DXCodec_R5G6B5@@QAE@PAUD3DX_BLT@@@Z	0x19a4a6	function
+??_7CD3DXCodec_R5G6B5@@6B@	0x20f08c	data
+?Decode@CD3DXCodec_R5G6B5@@UAEXIIPAUD3DXCOLOR@@@Z	0x1991b2	function
+?Encode@CD3DXCodec_R5G6B5@@UAEXIIPAUD3DXCOLOR@@@Z	0x198612	function
+??_GCD3DXCodec_R5G6B5@@UAEPAXI@Z	0x19a54e	merged
+??0CD3DXCodec_X1R5G5B5@@QAE@PAUD3DX_BLT@@@Z	0x19a4c2	function
+??_7CD3DXCodec_X1R5G5B5@@6B@	0x20f098	data
+?Decode@CD3DXCodec_X1R5G5B5@@UAEXIIPAUD3DXCOLOR@@@Z	0x199257	function
+?Encode@CD3DXCodec_X1R5G5B5@@UAEXIIPAUD3DXCOLOR@@@Z	0x1986ef	function
+??_GCD3DXCodec_X1R5G5B5@@UAEPAXI@Z	0x19a54e	merged
+??0CD3DXCodec_A1R5G5B5@@QAE@PAUD3DX_BLT@@@Z	0x19a4de	function
+??_7CD3DXCodec_A1R5G5B5@@6B@	0x20f0a4	data
+?Decode@CD3DXCodec_A1R5G5B5@@UAEXIIPAUD3DXCOLOR@@@Z	0x1992f9	function
+?Encode@CD3DXCodec_A1R5G5B5@@UAEXIIPAUD3DXCOLOR@@@Z	0x1987cc	function
+??_GCD3DXCodec_A1R5G5B5@@UAEPAXI@Z	0x19a54e	merged
+??0CD3DXCodec_A4R4G4B4@@QAE@PAUD3DX_BLT@@@Z	0x19a4fa	function
+??_7CD3DXCodec_A4R4G4B4@@6B@	0x20f0b0	data
+?Decode@CD3DXCodec_A4R4G4B4@@UAEXIIPAUD3DXCOLOR@@@Z	0x1993a9	function
+?Encode@CD3DXCodec_A4R4G4B4@@UAEXIIPAUD3DXCOLOR@@@Z	0x1988c5	function
+??_GCD3DXCodec_A4R4G4B4@@UAEPAXI@Z	0x19a54e	merged
+??0CD3DXCodec_A8@@QAE@PAUD3DX_BLT@@@Z	0x19a516	function
+??_7CD3DXCodec_A8@@6B@	0x20f0bc	data
+?Decode@CD3DXCodec_A8@@UAEXIIPAUD3DXCOLOR@@@Z	0x199458	function
+?Encode@CD3DXCodec_A8@@UAEXIIPAUD3DXCOLOR@@@Z	0x1989c4	function
+??_GCD3DXCodec_A8@@UAEPAXI@Z	0x19a54e	merged
+??0CD3DXCodec_P8@@QAE@PAUD3DX_BLT@@@Z	0x19a532	function
+??_7CD3DXCodec_P8@@6B@	0x20f0c8	data
+?Decode@CD3DXCodec_P8@@UAEXIIPAUD3DXCOLOR@@@Z	0x1994ca	function
+?Encode@CD3DXCodec_P8@@UAEXIIPAUD3DXCOLOR@@@Z	0x198a4a	function
+??_GCD3DXCodec_P8@@UAEPAXI@Z	0x19a54e	merged
+??0CD3DXCodec_L8@@QAE@PAUD3DX_BLT@@@Z	0x19a56f	function
+??_7CD3DXCodec_L8@@6B@	0x20f0d4	data
+?Decode@CD3DXCodec_L8@@UAEXIIPAUD3DXCOLOR@@@Z	0x19952e	function
+?Encode@CD3DXCodec_L8@@UAEXIIPAUD3DXCOLOR@@@Z	0x198b04	function
+??_GCD3DXCodec_L8@@UAEPAXI@Z	0x19a54e	merged
+# in the public sources, but the linker left it out of the program
+?jpeg_abort_decompress@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0	left-out
+?jpeg_set_marker_processor@D3DX@@YAXPAUjpeg_decompress_struct@1@HP6AE0@Z@Z	0	left-out
+?jpeg_input_complete@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0	left-out
+?jpeg_has_multiple_scans@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0	left-out
+?jpeg_read_raw_data@D3DX@@YAIPAUjpeg_decompress_struct@1@PAPAPAEI@Z	0	left-out
+?jpeg_start_output@D3DX@@YAEPAUjpeg_decompress_struct@1@H@Z	0	left-out
+?jpeg_finish_output@D3DX@@YAEPAUjpeg_decompress_struct@1@@Z	0	left-out
+?jpeg_new_colormap@D3DX@@YAXPAUjpeg_decompress_struct@1@@Z	0	left-out
+?output_value@D3DX@@YAHPAUjpeg_decompress_struct@1@HHH@Z	0	left-out	jpeg/jquant1.cpp
+?largest_input_value@D3DX@@YAHPAUjpeg_decompress_struct@1@HHH@Z	0	left-out	jpeg/jquant1.cpp
+?make_odither_array@D3DX@@YAPAY0BA@HPAUjpeg_decompress_struct@1@H@Z	0	left-out	jpeg/jquant1.cpp
+?find_biggest_color_pop@D3DX@@YAPAUbox@1@PAU21@H@Z	0	left-out	jpeg/jquant2.cpp
+?find_biggest_volume@D3DX@@YAPAUbox@1@PAU21@H@Z	0	left-out	jpeg/jquant2.cpp
+?png_get_header_version@D3DX@@YAPADPAUpng_struct_def@1@@Z	0	left-out
+?png_set_sig_bytes@D3DX@@YAXPAUpng_struct_def@1@H@Z	0	left-out
+?png_check_sig@D3DX@@YAHPAEH@Z	0	left-out
+?png_info_init@D3DX@@YAXPAUpng_info_struct@1@@Z	0	left-out
+?png_get_io_ptr@D3DX@@YAPAXPAUpng_struct_def@1@@Z	0	left-out
+?png_get_copyright@D3DX@@YAPADPAUpng_struct_def@1@@Z	0	left-out
+?png_check_version@D3DX@@YAXPAUpng_struct_def@1@@Z	0	left-out
+?png_destroy_info_struct@D3DX@@YAXPAUpng_struct_def@1@PAPAUpng_info_struct@1@@Z	0	left-out
+?png_get_error_ptr@D3DX@@YAPAXPAUpng_struct_def@1@@Z	0	left-out
+?png_get_signature@D3DX@@YAPAEPAUpng_struct_def@1@PAUpng_info_struct@1@@Z	0	left-out
+?png_read_init@D3DX@@YAXPAUpng_struct_def@1@@Z	0	left-out
+?png_start_read_image@D3DX@@YAXPAUpng_struct_def@1@@Z	0	left-out
+?png_read_rows@D3DX@@YAXPAUpng_struct_def@1@PAPAE1K@Z	0	left-out
+?png_read_end@D3DX@@YAXPAUpng_struct_def@1@PAUpng_info_struct@1@@Z	0	left-out
+?png_set_read_status_fn@D3DX@@YAXPAUpng_struct_def@1@P6AX0KH@Z@Z	0	left-out
+?png_set_crc_action@D3DX@@YAXPAUpng_struct_def@1@HH@Z	0	left-out
+?png_set_dither@D3DX@@YAXPAUpng_struct_def@1@PAUpng_color_struct@1@HHPAGH@Z	0	left-out
+?png_set_expand@D3DX@@YAXPAUpng_struct_def@1@@Z	0	left-out
+?png_set_palette_to_rgb@D3DX@@YAXPAUpng_struct_def@1@@Z	0	left-out
+?png_build_grayscale_palette@D3DX@@YAXHPAUpng_color_struct@1@@Z	0	left-out
+?png_get_uint_16@D3DX@@YAGPAE@Z	0	left-out
+?png_permit_empty_plte@D3DX@@YAXPAUpng_struct_def@1@H@Z	0	left-out
+?png_set_shift@D3DX@@YAXPAUpng_struct_def@1@PAUpng_color_8_struct@1@@Z	0	left-out
+?get_crc_table@D3DX@@YAPBKXZ	0	left-out
+?inflate_set_dictionary@D3DX@@YAXPAUinflate_blocks_state@1@PBEI@Z	0	left-out
+?inflate_blocks_sync_point@D3DX@@YAHPAUinflate_blocks_state@1@@Z	0	left-out
+?inflateSetDictionary@D3DX@@YAHPAUz_stream_s@1@PBEI@Z	0	left-out
+?inflateSync@D3DX@@YAHPAUz_stream_s@1@@Z	0	left-out
+?inflateSyncPoint@D3DX@@YAHPAUz_stream_s@1@@Z	0	left-out
+?zlibVersion@D3DX@@YAPBDXZ	0	left-out
+?zError@D3DX@@YAPBDH@Z	0	left-out
+?mark@?L@??inflateSync@D3DX@@YAHPAUz_stream_s@2@@Z@4QBEB	0	left-out	zlib/inflate.cpp
+?z_errmsg@D3DX@@3PAPBDA	0x32f098	data
+# tex/cd3dxcodec.cpp, the formats after L8, YUV, DXT and Create; tex/dxt1.cpp, tex/dxtn.cpp
+??_GCD3DXCodecYUV@@UAEPAXI@Z	0x19a9e9	function
+??_GCD3DXCodecDXT@@UAEPAXI@Z	0x19aa0d	function
+??_GCD3DXCodec_UYVY@@UAEPAXI@Z	0x19a9e9	merged
+??_GCD3DXCodec_YUY2@@UAEPAXI@Z	0x19a9e9	merged
+??_GCD3DXCodec_DXT1@@UAEPAXI@Z	0x19aa0d	merged
+??_GCD3DXCodec_DXT3@@UAEPAXI@Z	0x19aa0d	merged
+??_GCD3DXCodec_DXT5@@UAEPAXI@Z	0x19aa0d	merged
+??_GCD3DXCodec_A8L8@@UAEPAXI@Z	0x19a54e	merged
+??_GCD3DXCodec_V8U8@@UAEPAXI@Z	0x19a54e	merged
+??_GCD3DXCodec_L6V5U5@@UAEPAXI@Z	0x19a54e	merged
+??_GCD3DXCodec_Q8W8V8U8@@UAEPAXI@Z	0x19a54e	merged
+??_GCD3DXCodec_V16U16@@UAEPAXI@Z	0x19a54e	merged
+?Encode@CD3DXCodec_A8L8@@UAEXIIPAUD3DXCOLOR@@@Z	0x198ba6	function
+?Encode@CD3DXCodec_V8U8@@UAEXIIPAUD3DXCOLOR@@@Z	0x198c7c	function
+?Encode@CD3DXCodec_L6V5U5@@UAEXIIPAUD3DXCOLOR@@@Z	0x198d31	function
+?Encode@CD3DXCodec_Q8W8V8U8@@UAEXIIPAUD3DXCOLOR@@@Z	0x198e16	function
+?Encode@CD3DXCodec_V16U16@@UAEXIIPAUD3DXCOLOR@@@Z	0x198f2d	function
+?Decode@CD3DXCodec_A8L8@@UAEXIIPAUD3DXCOLOR@@@Z	0x19959c	function
+?Commit@CD3DXCodecYUV@@QAEJXZ	0x199702	function
+?Fetch@CD3DXCodecYUV@@QAEJIIH@Z	0x1998f5	function
+?Encode@CD3DXCodecYUV@@UAEXIIPAUD3DXCOLOR@@@Z	0x199bc6	function
+?Decode@CD3DXCodecYUV@@UAEXIIPAUD3DXCOLOR@@@Z	0x199c3e	function
+?Commit@CD3DXCodecDXT@@QAEJXZ	0x199dd1	function
+?Fetch@CD3DXCodecDXT@@QAEJIIH@Z	0x19a0d6	function
+?Encode@CD3DXCodecDXT@@UAEXIIPAUD3DXCOLOR@@@Z	0x19a358	function
+?Decode@CD3DXCodecDXT@@UAEXIIPAUD3DXCOLOR@@@Z	0x19a3de	function
+??1CD3DXCodecYUV@@UAE@XZ	0x19a617	function
+??1CD3DXCodecDXT@@UAE@XZ	0x19a642	function
+??0CD3DXCodecYUV@@QAE@PAUD3DX_BLT@@@Z	0x199625	function
+??0CD3DXCodecDXT@@QAE@PAUD3DX_BLT@@@Z	0x199cad	function
+??0CD3DXCodec_A8L8@@QAE@PAUD3DX_BLT@@@Z	0x19a58b	function
+??0CD3DXCodec_V8U8@@QAE@PAUD3DX_BLT@@@Z	0x19a5a7	function
+?Decode@CD3DXCodec_V8U8@@UAEXIIPAUD3DXCOLOR@@@Z	0x197e5c	function
+??0CD3DXCodec_L6V5U5@@QAE@PAUD3DX_BLT@@@Z	0x19a5c3	function
+?Decode@CD3DXCodec_L6V5U5@@UAEXIIPAUD3DXCOLOR@@@Z	0x197ec5	function
+??0CD3DXCodec_Q8W8V8U8@@QAE@PAUD3DX_BLT@@@Z	0x19a5df	function
+?Decode@CD3DXCodec_Q8W8V8U8@@UAEXIIPAUD3DXCOLOR@@@Z	0x197f5b	function
+??0CD3DXCodec_V16U16@@QAE@PAUD3DX_BLT@@@Z	0x19a5fb	function
+?Decode@CD3DXCodec_V16U16@@UAEXIIPAUD3DXCOLOR@@@Z	0x197fd9	function
+??0CD3DXCodec_UYVY@@QAE@PAUD3DX_BLT@@@Z	0x19a67c	function
+??0CD3DXCodec_YUY2@@QAE@PAUD3DX_BLT@@@Z	0x19a67c	merged
+??0CD3DXCodec_DXT1@@QAE@PAUD3DX_BLT@@@Z	0x19a694	function
+??0CD3DXCodec_DXT3@@QAE@PAUD3DX_BLT@@@Z	0x19a694	merged
+??0CD3DXCodec_DXT5@@QAE@PAUD3DX_BLT@@@Z	0x19a694	merged
+?Create@CD3DXCodec@@SAPAV1@PAUD3DX_BLT@@@Z	0x19a6ac	function
+?FloatToColor@@YAXPBMPAE@Z	0x19ee2b	function	tex/dxtn.cpp
+?ColorTo565@@YAXPBUDXTCOLOR@@PAG@Z	0x19ee60	function	tex/dxtn.cpp
+?ColorFrom565@@YAXPBGPAUDXTCOLOR@@@Z	0x19ee90	function	tex/dxtn.cpp
+?Square@@YAXQAY02$$CBMQAY02M@Z	0x19eedd	function	tex/dxtn.cpp
+?RoundEnds@@YAXPAM0HPAUDXTBLOCK@@@Z	0x19ef7c	function	tex/dxtn.cpp
+?ClipLine@@YAXPAM0@Z	0x19f007	function	tex/dxtn.cpp
+?EncodeOneColor@@YAXPBUDXTCOLOR@@PAUDXTBLOCK@@G@Z	0x19f139	function	tex/dxtn.cpp
+?EncodeColors@@YAXPBUDXTCOLOR@@PAUDXTBLOCK@@U1@2@Z	0x19f3cd	function
+?EncodeOpaque@@YAXPBUDXTCOLOR@@PAUDXTBLOCK@@@Z	0x19f877	function
+?EncodeDXT3@@YAXPBUDXTCOLOR@@PAE@Z	0x19f8a9	function
+?EncodeDXT5@@YAXPBUDXTCOLOR@@PAE@Z	0x19f902	function
+?EncodeDXT1@@YAXPAUDXTCOLOR@@PAUDXTBLOCK@@@Z	0x19ed6a	function
+?DecodeColors@@YAXPBUDXTBLOCK@@PAUDXTCOLOR@@@Z	0x19f19a	function
+?DecodeDXT3@@YAXPBEPAUDXTCOLOR@@@Z	0x19f27f	function
+?DecodeDXT5@@YAXPBEPAUDXTCOLOR@@@Z	0x19f2cd	function
+?DecodeDXT1@@YAXPBUDXTBLOCK@@PAUDXTCOLOR@@@Z	0x19edd3	function
+_g_bPremultiply	0x32ef10	data	tex/cd3dxcodec.cpp
+??_7CD3DXCodecYUV@@6B@	0x20f020	data
+??_7CD3DXCodecDXT@@6B@	0x20f05c	data
+??_7CD3DXCodec_A8L8@@6B@	0x20f0e0	data
+??_7CD3DXCodec_V8U8@@6B@	0x20f0ec	data
+??_7CD3DXCodec_L6V5U5@@6B@	0x20f0f8	data
+??_7CD3DXCodec_Q8W8V8U8@@6B@	0x20f104	data
+??_7CD3DXCodec_V16U16@@6B@	0x20f110	data
+??_7CD3DXCodec_UYVY@@6B@	0x20f020	merged
+??_7CD3DXCodec_YUY2@@6B@	0x20f020	merged
+??_7CD3DXCodec_DXT1@@6B@	0x20f05c	merged
+??_7CD3DXCodec_DXT3@@6B@	0x20f05c	merged
+??_7CD3DXCodec_DXT5@@6B@	0x20f05c	merged
+_g_fWeight	0x32f038	data	tex/dxtn.cpp
+_g_iStep4	0x32f044	data	tex/dxtn.cpp
+_g_iStep3	0x32f054	data	tex/dxtn.cpp
+?ColorToFloat@@YAXPBEPAM@Z	0x19edf9	function	tex/dxtn.cpp
+# cd3dxblt: copying and scaling pictures
+??0CD3DXBlt@@QAE@XZ	0x19344b	function
+??1CD3DXBlt@@QAE@XZ	0x193455	function
+?BltSame_DXTn@CD3DXBlt@@IAEJXZ	0x193473	function
+?BltBox2D_A8R8G8B8@CD3DXBlt@@IAEJXZ	0x1935f7	function
+?BltBox2D_X8R8G8B8@CD3DXBlt@@IAEJXZ	0x193759	function
+?BltBox2D_R5G6B5@CD3DXBlt@@IAEJXZ	0x193874	function
+?BltBox2D_X1R5G5B5@CD3DXBlt@@IAEJXZ	0x1939c6	function
+?BltBox2D_A1R5G5B5@CD3DXBlt@@IAEJXZ	0x193aee	function
+?BltBox2D_A4R4G4B4@CD3DXBlt@@IAEJXZ	0x193c3f	function
+?BltBox2D_A8@CD3DXBlt@@IAEJXZ	0x193d94	function
+?BltBox2D_A8L8@CD3DXBlt@@IAEJXZ	0x193e30	function
+??HD3DXCOLOR@@QBE?AU0@ABU0@@Z	0x193f80	function
+??DD3DXCOLOR@@QBE?AU0@M@Z	0x193fac	function
+?BltSame@CD3DXBlt@@IAEJXZ	0x193fd8	function
+?BltCopy@CD3DXBlt@@IAEJXZ	0x194107	function
+?BltNone@CD3DXBlt@@IAEJXZ	0x1941d5	function
+?BltPoint@CD3DXBlt@@IAEJXZ	0x1943af	function
+?BltBox2D@CD3DXBlt@@IAEJXZ	0x19459c	function
+?BltBox3D@CD3DXBlt@@IAEJXZ	0x1948f1	function
+?LF_SetupLinear@@YAPAULF_ENTRY@@IIH@Z	0x194c7b	function	tex/cd3dxblt.cpp
+?BltLinear2D@CD3DXBlt@@IAEJXZ	0x194d7f	function
+?BltLinear3D@CD3DXBlt@@IAEJXZ	0x1950a5	function
+??1TF_Row@@QAE@XZ	0x195590	function
+??_GTF_Row@@QAEPAXI@Z	0x1955be	function
+?TF_SetupTriangle@@YAPAEIIH@Z	0x1955e2	function	tex/cd3dxblt.cpp
+?BltTriangle2D@CD3DXBlt@@IAEJXZ	0x1958a3	function
+?BltTriangle3D@CD3DXBlt@@IAEJXZ	0x195cbb	function
+?Blt@CD3DXBlt@@QAEJPAUD3DX_BLT@@0K@Z	0x19620d	function
+_g_ulFPU	0xf98e50	data	tex/cd3dxblt.cpp
+# d3dx8tex: the calls that games use
+?IsBumpFormat@@YAHW4D3DFORMAT@@@Z	0x1929c0	function
+_D3DXLoadSurfaceFromMemory@40	0x1929fd	function
+_D3DXCheckTextureRequirements@28	0x192c07	function
+_D3DXLoadSurfaceFromSurface@32	0x192dc6	function
+_D3DXFilterTexture@16	0x192eef	function
+_D3DXCreateTextureFromFileInMemoryEx@60	0x193042	function
+_D3DBaseTexture_GetLevelCount@4	0x1832e0	function
+# jpeg/jzigzag.cpp, jpeg/jdinvert.cpp: two pieces of data that nothing reads
+?jpeg_zigzag_order@D3DX@@3QBHB	0x1ad8c8	data
+_const_invert	0x32f090	data
