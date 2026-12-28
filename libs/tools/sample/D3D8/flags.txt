@@ -1,3 +1,3 @@
-# The settings of cl.exe 7.1 for this library, one line. How they were found: work/xbox/libscope/REPORT.md, part 4.
+# The settings of cl.exe 7.1 for this library, one line. How they were found: docs/xbox/library-code.md, "The settings".
 # The part that talks to the graphics chip (0x184f7c to 0x18ce7f) looks like /O1; nothing of it was tried yet
 /O2

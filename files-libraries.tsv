@@ -1,5 +1,5 @@
 path	bytes	sha256	owner	from	needed for	goes to
-libs/README.md	23138	f714f6221a939b2943c9265aabeded2d53244847a8569578bb802c2fc69c70fa	this project	this project	the build with the library source	libs/README.md
+libs/README.md	23136	6de2a2fd3631a4f8554c81aef17c7539c2fe22d98bbe0b26a1a9d7fd404aced9	this project	this project	the build with the library source	libs/README.md
 libs/from-reference.tsv	6832	64b8b27f3def334f5ac078cfe01f5f3be2045f74cadad67056aa0a2e60fdd829	this project	this project	the build with the library source	libs/from-reference.tsv
 libs/pc/D3DX8/asm/cd3dxassembler.cpp	48122	3007b95158c1fca7e56f4f87d1000025d7e573c878b4b094485e9fb5097ed357	Microsoft, as far as it follows its code	written back as source by this project; the file's first lines say more	the build with the library source	libs/pc/D3DX8/asm/cd3dxassembler.cpp
 libs/pc/D3DX8/asm/cd3dxassembler.h	4628	e5be170511c45d0ff7b12c8fece433c5d6df30d6a617f78816ba3676921e9760	Microsoft, as far as it follows its code	written back as source by this project; the file's first lines say more	the build with the library source	libs/pc/D3DX8/asm/cd3dxassembler.h
@@ -170,31 +170,31 @@ libs/pc-by-behaviour/tools/run.py	4487	8b3c422d0956aa4ffee3b1321b486af8ea2323d1e
 libs/pc-by-behaviour/tools/test.cpp	13413	7b9e3f9061d13c948d06456a6380e58d1a54419d0186f73abbb83efdee5750bf	Microsoft, as far as it follows its code	written back as source by this project; the file's first lines say more	the build with the library source	libs/pc-by-behaviour/tools/test.cpp
 libs/tools/addresses.tsv	111703	eb48be73c583e380e88e2e607a486cec8e9bad60789f054aee0192a40498e084	this project	this project	the build with the library source	libs/tools/addresses.tsv
 libs/tools/frames.py	16529	960053b0b05b10cacc2ab9e0184fd53ce01a0c43e7a9e91a11250a10d6592c40	this project	this project	the build with the library source	libs/tools/frames.py
-libs/tools/judge.py	116507	926a99e7cf6c8e5425921dfd3206dabdf6d457c60b126f2dba9158e3e2e7949c	this project	this project	the build with the library source	libs/tools/judge.py
+libs/tools/judge.py	116651	913c1a45ede169412b862272423004a059bbf3f254bb1183d3801ff263deedc9	this project	this project	the build with the library source	libs/tools/judge.py
 libs/tools/judge_pc.py	74440	4ed1e95f69b6c3c12091ddccd75c1a024dd6457bf56432adf459c70f26e01ed2	this project	this project	the build with the library source	libs/tools/judge_pc.py
 libs/tools/pow_tables.py	7256	e9097ecfbcd707481b08943756e21d45871a692ce30e42a9ebc7efdde565636f	this project	this project	the build with the library source	libs/tools/pow_tables.py
 libs/tools/prove_judge.py	83354	2bd48ea74b088a026f1051f41c24a7afe99bf1e9db85f8ddb1d9b940d3788ce3	this project	this project	the build with the library source	libs/tools/prove_judge.py
 libs/tools/prove_judge_pc.py	45935	71807fda26cd8de0982a0b0ff39a447ba4de4500fa699d541f2575eda75c5a91	this project	this project	the build with the library source	libs/tools/prove_judge_pc.py
 libs/tools/sample/D3D8/device.h	1157	4d5d807fa63bcdf2289f37b993b2b7e447ffe9a09e9fa938086154617dd55985	this project	this project	the build with the library source	libs/tools/sample/D3D8/device.h
-libs/tools/sample/D3D8/flags.txt	230	4277711c235524573942296f8c25ea8937bedfac857b7289233fc8b0fe7a28ba	this project	this project	the build with the library source	libs/tools/sample/D3D8/flags.txt
+libs/tools/sample/D3D8/flags.txt	235	32d4f5a93b1500315355e90c014df395ad2476a176205cd91b44338f6ad5c558	this project	this project	the build with the library source	libs/tools/sample/D3D8/flags.txt
 libs/tools/sample/D3D8/pixeljar.cpp	1056	8e9e2e6debf1b6f5b9f9f93b72ed15dbb02e10766ed65d40f4d96115888f38ba	this project	this project	the build with the library source	libs/tools/sample/D3D8/pixeljar.cpp
 libs/tools/sample/D3D8/places.tsv	716	77247484c7855383c431d55cc0b0940f33e788f56b8091cb77f64afe2778fc76	this project	this project	the build with the library source	libs/tools/sample/D3D8/places.tsv
 libs/tools/sample/D3D8/present.cpp	806	091f96a209ba9527162804214b5f0b160220ca89680054b2f68a154674cb10f8	this project	this project	the build with the library source	libs/tools/sample/D3D8/present.cpp
 libs/tools/sample/D3D8/state.cpp	959	3e63c68aa7d249da9776084335989bd305294e24711dbc80156612ada74f8d1b	this project	this project	the build with the library source	libs/tools/sample/D3D8/state.cpp
 libs/tools/sample/D3D8/vshader.cpp	1270	fc1c607dae7c8dfd139c75ae25b9647a234d5567b85e217b3e0a963dbfde35df	this project	this project	the build with the library source	libs/tools/sample/D3D8/vshader.cpp
 libs/tools/sample/D3DX8/d3dx8math.cpp	832	bea12eb82f69bf7baeea416fde0b0a2c787ce128f6088565f6b73f663d1b2f9e	this project	this project	the build with the library source	libs/tools/sample/D3DX8/d3dx8math.cpp
-libs/tools/sample/D3DX8/flags.txt	123	32b95d798f4615cf65890c4612e0913c0be43337f052e0dab790b9abcee132ed	this project	this project	the build with the library source	libs/tools/sample/D3DX8/flags.txt
+libs/tools/sample/D3DX8/flags.txt	128	c0de5a273b97cdfee49643d9a55cdfc32f60b06382d3bed582e794667a17ac46	this project	this project	the build with the library source	libs/tools/sample/D3DX8/flags.txt
 libs/tools/sample/D3DX8/places.tsv	452	da40e039d6866ba9577728f6d4bb9f4c33f2f8f9550c2e64059a80c5ab7a9e5d	this project	this project	the build with the library source	libs/tools/sample/D3DX8/places.tsv
 libs/tools/sample/D3DX8/pngmem.c	424	3d53332ebb51f7ecba09e39f56e4f4be36a35e80d0631c8dce9d57450811aa57	this project	this project	the build with the library source	libs/tools/sample/D3DX8/pngmem.c
 libs/tools/sample/D3DX8/pngrio.c	866	60712f441bf34a34fd447bfd8ce9f67bc2506bbfe3c2bf0fdd37f12c55fda5eb	this project	this project	the build with the library source	libs/tools/sample/D3DX8/pngrio.c
 libs/tools/sample/D3DX8/pngrtran.c	437	5e29e1b82f00d797a8f49047777e91ac8088aa5c3b788768196ca043cc5e9d6b	this project	this project	the build with the library source	libs/tools/sample/D3DX8/pngrtran.c
 libs/tools/sample/D3DX8/pngseed.h	1254	cb2e4c77ac30eb48af6cde1cdb7045306f1cda8a5a556f3b4ad3d1c2742a0c1a	this project	this project	the build with the library source	libs/tools/sample/D3DX8/pngseed.h
 libs/tools/sample/DSOUND/dsapi.cpp	3079	66b9aae82cff3cfbdee2cc503dde07a9fe9957c4559ddb14b058947942bd2d8b	this project	this project	the build with the library source	libs/tools/sample/DSOUND/dsapi.cpp
-libs/tools/sample/DSOUND/flags.txt	123	32b95d798f4615cf65890c4612e0913c0be43337f052e0dab790b9abcee132ed	this project	this project	the build with the library source	libs/tools/sample/DSOUND/flags.txt
+libs/tools/sample/DSOUND/flags.txt	128	c0de5a273b97cdfee49643d9a55cdfc32f60b06382d3bed582e794667a17ac46	this project	this project	the build with the library source	libs/tools/sample/DSOUND/flags.txt
 libs/tools/sample/DSOUND/hrtf.cpp	1505	b4727d1af2da65c3d9e62196d3eae358c684d6f7edb998660819d34aad5fb973	this project	this project	the build with the library source	libs/tools/sample/DSOUND/hrtf.cpp
 libs/tools/sample/DSOUND/places.tsv	1149	7f162327f27fb038d811b773788c6522be48cde4fd1435a2f423d3d77ad63799	this project	this project	the build with the library source	libs/tools/sample/DSOUND/places.tsv
 libs/tools/sample/LIBCMT/controlfp.c	315	e2de6f4dacaaa187d2c21bd45ebbcc49b480ddee4c2d58fbaf3b31ffbcbdfb68	this project	this project	the build with the library source	libs/tools/sample/LIBCMT/controlfp.c
-libs/tools/sample/LIBCMT/flags.txt	123	32b95d798f4615cf65890c4612e0913c0be43337f052e0dab790b9abcee132ed	this project	this project	the build with the library source	libs/tools/sample/LIBCMT/flags.txt
+libs/tools/sample/LIBCMT/flags.txt	128	c0de5a273b97cdfee49643d9a55cdfc32f60b06382d3bed582e794667a17ac46	this project	this project	the build with the library source	libs/tools/sample/LIBCMT/flags.txt
 libs/tools/sample/LIBCMT/llshl.asm	804	142182edb1b95a5f3f208d44f84baf7b88e3bf92bd4d441359bed65d7e7da2c3	this project	this project	the build with the library source	libs/tools/sample/LIBCMT/llshl.asm
 libs/tools/sample/LIBCMT/onexit.c	1931	12edf7acb4189041971b301911c51ab0df381005ecbbe21744de98170c941e28	this project	this project	the build with the library source	libs/tools/sample/LIBCMT/onexit.c
 libs/tools/sample/LIBCMT/places.tsv	742	31fb71e497bc089f53c386ca7d7936f81a224821f55c0755336068132b543aa3	this project	this project	the build with the library source	libs/tools/sample/LIBCMT/places.tsv
@@ -202,20 +202,20 @@ libs/tools/sample/LIBCMT/rand.c	412	e3ed1d14e1f8e3e4a644ea249b38fe5d6e024eb315e5
 libs/tools/sample/LIBCMT/wcscmp.c	330	8fb310101af859537d269c2aa09c927e0bf78e4bd14eb4b3825f4f367fca055b	this project	this project	the build with the library source	libs/tools/sample/LIBCMT/wcscmp.c
 libs/tools/sample/LIBCMT/wcslen.c	233	59a50efc68e73f88598380f07bc44f8ae582a949cd9e7c7baffb0c828a50984e	this project	this project	the build with the library source	libs/tools/sample/LIBCMT/wcslen.c
 libs/tools/sample/XAPILIB/error.c	2675	d6ed7584c38f0ad2773f315edbb78a242332d1edd924c199d895eb45ceec3e09	this project	this project	the build with the library source	libs/tools/sample/XAPILIB/error.c
-libs/tools/sample/XAPILIB/flags.txt	123	32b95d798f4615cf65890c4612e0913c0be43337f052e0dab790b9abcee132ed	this project	this project	the build with the library source	libs/tools/sample/XAPILIB/flags.txt
+libs/tools/sample/XAPILIB/flags.txt	128	c0de5a273b97cdfee49643d9a55cdfc32f60b06382d3bed582e794667a17ac46	this project	this project	the build with the library source	libs/tools/sample/XAPILIB/flags.txt
 libs/tools/sample/XAPILIB/localfree.c	332	f5a27f4d2aa5f767ad4f859a91825a9fd4d863aaef60202e5f438a12cf8b3581	this project	this project	the build with the library source	libs/tools/sample/XAPILIB/localfree.c
 libs/tools/sample/XAPILIB/places.tsv	782	3ab2f3b3d83f946b78449ff1d5e1f2ec76d09c89d5745fcd337373ca4e79fe65	this project	this project	the build with the library source	libs/tools/sample/XAPILIB/places.tsv
 libs/tools/sample/XAPILIB/synch.c	368	ed216a027f587252aec5ca2a981b05a09f4af923a74fe16eb6e1d7c2c8557d2e	this project	this project	the build with the library source	libs/tools/sample/XAPILIB/synch.c
-libs/tools/sample/XGRAPHC/flags.txt	123	32b95d798f4615cf65890c4612e0913c0be43337f052e0dab790b9abcee132ed	this project	this project	the build with the library source	libs/tools/sample/XGRAPHC/flags.txt
+libs/tools/sample/XGRAPHC/flags.txt	128	c0de5a273b97cdfee49643d9a55cdfc32f60b06382d3bed582e794667a17ac46	this project	this project	the build with the library source	libs/tools/sample/XGRAPHC/flags.txt
 libs/tools/sample/XGRAPHC/header.cpp	3357	8f6e1a4e90170128d80cfccd5a1a38a89b7502a6a57abe50652ffbfefd94a94b	this project	this project	the build with the library source	libs/tools/sample/XGRAPHC/header.cpp
 libs/tools/sample/XGRAPHC/places.tsv	333	29b13ff9f56d13ce1c9881c53b3f309120f3d93e1f2b1caba16118b4a37d74db	this project	this project	the build with the library source	libs/tools/sample/XGRAPHC/places.tsv
 libs/tools/sample/XGRAPHC/swizzle.cpp	665	afd9087d5c6451398a23f3adca311b2b45ff60cce7eae33483ef083ace2154af	this project	this project	the build with the library source	libs/tools/sample/XGRAPHC/swizzle.cpp
 libs/tools/sample/XMV/bits.c	520	56e672e095c08af8b39e611790a6bd48db7157a7339195432a2ec00a8a3d77ec	this project	this project	the build with the library source	libs/tools/sample/XMV/bits.c
 libs/tools/sample/XMV/decoder.c	1585	50ea89d624f736637a87b1a27b921146172adcc109437580149a804c6436c145	this project	this project	the build with the library source	libs/tools/sample/XMV/decoder.c
-libs/tools/sample/XMV/flags.txt	123	32b95d798f4615cf65890c4612e0913c0be43337f052e0dab790b9abcee132ed	this project	this project	the build with the library source	libs/tools/sample/XMV/flags.txt
+libs/tools/sample/XMV/flags.txt	128	c0de5a273b97cdfee49643d9a55cdfc32f60b06382d3bed582e794667a17ac46	this project	this project	the build with the library source	libs/tools/sample/XMV/flags.txt
 libs/tools/sample/XMV/picture.c	1314	9c604d18f27a04f17bad0523095ffc87895c87810b7e5d94d372e6f553136d8f	this project	this project	the build with the library source	libs/tools/sample/XMV/picture.c
 libs/tools/sample/XMV/places.tsv	421	4a31ce2baed79c07217b9a0dfa290001f40399c67672f1eef7d3bed410b75679	this project	this project	the build with the library source	libs/tools/sample/XMV/places.tsv
-libs/tools/sample/XPP/flags.txt	123	32b95d798f4615cf65890c4612e0913c0be43337f052e0dab790b9abcee132ed	this project	this project	the build with the library source	libs/tools/sample/XPP/flags.txt
+libs/tools/sample/XPP/flags.txt	128	c0de5a273b97cdfee49643d9a55cdfc32f60b06382d3bed582e794667a17ac46	this project	this project	the build with the library source	libs/tools/sample/XPP/flags.txt
 libs/tools/sample/XPP/places.tsv	327	4c7c0e9dd94e1e6af6ae0e3ec809863699aaf0dc9148f209684019897057c7e1	this project	this project	the build with the library source	libs/tools/sample/XPP/places.tsv
 libs/tools/sample/XPP/usbinit.cpp	738	456b74f2c72f5fde69aa886ba62134150eb3d81f8f19bf0f81c6f776bc78eb16	this project	this project	the build with the library source	libs/tools/sample/XPP/usbinit.cpp
 libs/tools/sample/XPP/xid.c	1257	6d471c43026fe75bfd2366fc4a64204d18bf0732fc456b31fd7fac7694d0b819	this project	this project	the build with the library source	libs/tools/sample/XPP/xid.c
@@ -657,7 +657,7 @@ libs/xbox/XPP/xinit.cpp	1600	6118c5b7b1b4fd3b6676dbae3d7922da2be4bfd260eb7bee512
 libs/xbox/XPP/xpp.cpp	4094	eff7086070960538ac17b71160f4a0482d2e0c9353dc8b72ff957584e1790558	Microsoft, as far as it follows its code	written back as source by this project; the file's first lines say more	the build with the library source	libs/xbox/XPP/xpp.cpp
 libs/xbox/forms-for-the-bytes.md	14063	eba866f98947e20a80876a2de8119e4facad3c31cad9ef0b8dcbb14d7c9fd0a9	this project	this project	the build with the library source	libs/xbox/forms-for-the-bytes.md
 libs/xbox/forms-for-the-bytes.tsv	37141	1dd4f6b2a6de30d6764eb629d4131c48e8f87aec2859c05e6ac3d24faffc5d0c	this project	this project	the build with the library source	libs/xbox/forms-for-the-bytes.tsv
-libs/xbox/functions.tsv	34760	a48890eb1c0734b4e4da11b00e76159c11baa6c7b715f71c05e47d579a8bff52	this project	this project	the build with the library source	libs/xbox/functions.tsv
+libs/xbox/functions.tsv	34762	b81042894a9107ffaae0e57fd6f1be07859be901c3338a64eed9623a02cdf3bd	this project	this project	the build with the library source	libs/xbox/functions.tsv
 libs/xbox/kernel.tsv	2634	de77568f560f264e98c7d0c77082e09736449ed2059d93e970585956ea7b3faf	this project	this project	the build with the library source	libs/xbox/kernel.tsv
 libs/xbox/matched.txt	161985	f6c380cba42ce0a8fff0fa724206c46baa113b7890dd4607662b5e4a799d526d	this project	this project	the build with the library source	libs/xbox/matched.txt
 public-libraries/jpeg-6a/README	19873	fc0a9acfdabcddad7e5a9b156da2df8f0dd0295658332faa047d63b5c771f36e	the Independent JPEG Group	jpeg-6a, the public library as its makers gave it out	libs/tools/judge.py compares names with it; it is not compiled	toolchain/reference/open-libs/jpeg-6a/README

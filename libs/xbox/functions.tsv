@@ -1,5 +1,5 @@
 # Every library function of the Xbox program: where it begins, how many bytes it has (the jump tables of its switches with it, filler not), and whose it is. libs/tools/judge.py counts against this
-# list, and stops if the file is another: it knows the SHA-1. How it was made (work/xbox/libscope/scan.py, REPORT.md there, part 1): the instructions were followed from the program's start, from every
+# list, and stops if the file is another: it knows the SHA-1. How it was made (tools/xbox/library_scan.py, docs/xbox/library-code.md): the instructions were followed from the program's start, from every
 # call of the game and from the functions that two open lists of names know; each call, jump and address leads to the next function; what lay between was read straight on. Where it divides the code
 # wrongly, borders.tsv of a library corrects it with a reason. The line `listed` of the judge counts by this list as it is, so that the days can be compared.
 # address	bytes	library

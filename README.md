@@ -27,7 +27,7 @@ Three lists name every file for programs: path, bytes, sha256, owner, from, need
 |---|---|---|---|
 | [files.tsv](files.tsv) | the PC version, and its folder `package/` | 403 | 82,436,209 |
 | [files-xbox.tsv](files-xbox.tsv) | the Xbox version | 2, one of them also in the first list | 45,055,010 |
-| [files-libraries.tsv](files-libraries.tsv) | a build with the library source | 3,196 | 65,034,778 |
+| [files-libraries.tsv](files-libraries.tsv) | a build with the library source | 3,196 | 65,034,962 |
 
 To check a copy of this folder:
 ```
@@ -44,7 +44,7 @@ It says nothing if all is right. The checksums of the three lists stand in `tool
 | `directx-8.1-sdk/` | Microsoft | the DirectX 8.1 SDK: libraries, headers, source of the DirectShow base classes and of three sample files | 102 | 5,930,513 |
 | `gog/` | GOG; one file Microsoft's | from the folder of the game as GOG sells it, version "1.0 GOG v7 (87116)" | 7 | 17,805,674 |
 | `public-libraries/` | their makers | three public libraries, whole, with their own README and license files: `jpeg-6a` by the Independent JPEG Group, `libpng-1.0.5` by the authors of libpng, `zlib-1.1.4` by Jean-loup Gailly and Mark Adler. Microsoft built them into D3DX. They are only read, to check names in `libs/`; nothing of them is compiled from here | 315 | 3,935,821 |
-| `libs/` | see below | the library source, its lists and its checking tools | 661 | 8,637,393 |
+| `libs/` | see below | the library source, its lists and its checking tools | 661 | 8,637,577 |
 
 `package/` is a folder of the first repository: Konami's five small programs beside the PC game.
 

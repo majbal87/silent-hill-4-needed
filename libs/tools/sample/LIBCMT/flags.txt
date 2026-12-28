@@ -1,2 +1,2 @@
-# The settings of cl.exe 7.1 for this library, one line. How they were found: work/xbox/libscope/REPORT.md, part 4
+# The settings of cl.exe 7.1 for this library, one line. How they were found: docs/xbox/library-code.md, "The settings"
 /O1 /Oi

@@ -35,7 +35,7 @@ Paths on these pages that begin with `../` are seen from this folder, so they le
 **What a change is written from**
 - the program's own bytes, and Ghidra's text of them;
 - the public sources of zlib 1.1.4, libpng 1.0.5 and libjpeg 6a (`../toolchain/reference/open-libs`), which D3DX contains;
-- the C runtime's source that came with Visual C++ (`../toolchain/downloads/msvc700/*/Vc7/crt/src`), the PC DirectX 8.1 kit (`../toolchain/downloads/dx81sdk`), and Microsoft's PC library files that the PC build uses (`../tools/link/libs.py` lists them).
+- the C runtime's source that came with Visual C++ (`../toolchain/downloads/msvc700/Vc7/crt/src`), the PC DirectX 8.1 kit (`../toolchain/downloads/dx81sdk`), and Microsoft's PC library files that the PC build uses (`../tools/link/libs.py` lists them).
 
 **What stays closed:** files of Microsoft's Xbox kit (its headers, libraries, symbols) and leaked source.
 
