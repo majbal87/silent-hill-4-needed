@@ -1,4 +1,4 @@
-/* d3dxtrigsse.cpp: four sines and four cosines at once, for processors with SSE. Written anew from the library's code; proven by behaviour, not by bytes (../README.md). The name of the function and those of the constants
+/* d3dxtrigsse.cpp: four sines and four cosines at once, for processors with SSE. Written anew from the library's code; tested by behaviour, not proven by bytes (../README.md). The name of the function and those of the constants
  * (without the numbers that Intel's compiler hangs on them) are the library's, all others are ours. The member also has vmlsAcos4, acos2_ss, sse_sin4 and sse_sincos; the program does not have them, and they are not here. */
 #include "ssevec.h"
 

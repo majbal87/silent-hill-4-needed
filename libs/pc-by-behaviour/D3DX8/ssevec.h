@@ -1,5 +1,5 @@
 /* ssevec.h: what the SSE and SSE2 files of D3DX's mathematics share here. A register of these processors holds four floats, its lanes; lane 0 is the lowest and stands first in memory. The names in this file are ours.
- * All of these files are proven by behaviour, not by bytes: see ../README.md. */
+ * All of these files are tested by behaviour, not proven by bytes: see ../README.md. */
 #ifndef SSEVEC_H
 #define SSEVEC_H
 #include "d3dxmath.h"

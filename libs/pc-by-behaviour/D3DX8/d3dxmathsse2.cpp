@@ -1,4 +1,4 @@
-/* d3dxmathsse2.cpp: vectors, planes and matrices for processors with SSE2. Written anew from the library's code; proven by behaviour, not by bytes (../README.md). Nearly everything stands in d3dxmath_both.inl; only the two
+/* d3dxmathsse2.cpp: vectors, planes and matrices for processors with SSE2. Written anew from the library's code; tested by behaviour, not proven by bytes (../README.md). Nearly everything stands in d3dxmath_both.inl; only the two
  * rotations are the program's from this member alone. The member also has a sse2_D3DXVec2Normalize; the program does not have it, and it is not here. */
 #include "ssevec.h"
 

@@ -1,4 +1,4 @@
-/* d3dxquatsse2.cpp: quaternions for processors with SSE2. Written anew from the library's code; proven by behaviour, not by bytes (../README.md). The member also has sse2_D3DXQuaternionInverse and sse2_QuaternionSlerp;
+/* d3dxquatsse2.cpp: quaternions for processors with SSE2. Written anew from the library's code; tested by behaviour, not proven by bytes (../README.md). The member also has sse2_D3DXQuaternionInverse and sse2_QuaternionSlerp;
  * the program does not have them, and they are not here. */
 #include "ssevec.h"
 #include <math.h>

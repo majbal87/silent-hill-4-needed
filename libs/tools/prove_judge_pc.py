@@ -1,5 +1,5 @@
 """Does the PC judge see errors? Plants one error at a time into a copy of libs/tools/sample_pc/ and looks whether judge_pc.py names it. In the manner of prove_judge.py.
-The sample is a small part of libs/pc/ as it was on Dec 26, 2026 (seven members compiled from the owner's kit, six files of ours), and four files more as they were a day later (floor_pentium4, exsup, math,
+The sample is a small part of an early state of libs/pc/ (seven members compiled from the owner's kit, six files of ours, and four files more: floor_pentium4, exsup, math,
 x3d_vec3). It stays as it is while the real sources grow. The lists of what stands where (pieces.tsv, names.tsv, taken.tsv), the
 members' frames (frames.tsv) and the checksums of the kit's files (kit-files.tsv) are taken from libs/pc/ as they are.
   python3 -I libs/tools/prove_judge_pc.py [words of a plant ...]        without words: all of them, some minutes

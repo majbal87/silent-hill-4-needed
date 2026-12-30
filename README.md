@@ -27,7 +27,7 @@ Three lists name every file for programs: path, bytes, sha256, owner, from, need
 |---|---|---|---|
 | [files.tsv](files.tsv) | the PC version, and its folder `package/` | 403 | 82,436,209 |
 | [files-xbox.tsv](files-xbox.tsv) | the Xbox version | 2, one of them also in the first list | 45,055,010 |
-| [files-libraries.tsv](files-libraries.tsv) | a build with the library source | 3,196 | 65,034,962 |
+| [files-libraries.tsv](files-libraries.tsv) | a build with the library source | 3,196 | 65,034,451 |
 
 To check a copy of this folder:
 ```
@@ -44,7 +44,7 @@ It says nothing if all is right. The checksums of the three lists stand in `tool
 | `directx-8.1-sdk/` | Microsoft | the DirectX 8.1 SDK: libraries, headers, source of the DirectShow base classes and of three sample files | 102 | 5,930,513 |
 | `gog/` | GOG; one file Microsoft's | from the folder of the game as GOG sells it, version "1.0 GOG v7 (87116)" | 7 | 17,805,674 |
 | `public-libraries/` | their makers | three public libraries, whole, with their own README and license files: `jpeg-6a` by the Independent JPEG Group, `libpng-1.0.5` by the authors of libpng, `zlib-1.1.4` by Jean-loup Gailly and Mark Adler. Microsoft built them into D3DX. They are only read, to check names in `libs/`; nothing of them is compiled from here | 315 | 3,935,821 |
-| `libs/` | see below | the library source, its lists and its checking tools | 661 | 8,637,577 |
+| `libs/` | see below | the library source, its lists and its checking tools | 661 | 8,637,066 |
 
 `package/` is a folder of the first repository: Konami's five small programs beside the PC game.
 
@@ -60,9 +60,9 @@ Where each part was taken from, and how it is known to be the right one: [where-
 |---|---|---|
 | Xbox (`libs/xbox/`) | all 1,820 | `libs/tools/judge.py` compares every function with the program, byte for byte and link for link |
 | PC (`libs/pc/`) | 1,067 of 1,142 | `libs/tools/judge_pc.py`, the same against the program and Microsoft's library files |
-| PC (`libs/pc-by-behaviour/`) | the other 75, as 56 whole functions: proven by behaviour, not by bytes | `libs/pc-by-behaviour/tools/run.py` calls each with the same inputs as Microsoft's function, 200,000 of them (the two that only fill a table: once), and compares every bit |
+| PC (`libs/pc-by-behaviour/`) | the other 75, as 56 whole functions: tested by behaviour, not proven by bytes | `libs/pc-by-behaviour/tools/run.py` calls each with the same inputs as Microsoft's function, 200,000 of them (the two that only fill a table: once), and compares every bit |
 
-(Dec 27, 2026.) Of the PC's 1,067, 167 are not decompiled: they are Microsoft's published source of the C runtime, compiled from `visual-studio-net-2002/Vc7/crt/src`. The other 75 are all in eight files of D3DX that Microsoft built with Intel's compilers, whose bytes Microsoft's compiler cannot give.
+Of the PC's 1,067, 167 are not decompiled: they are Microsoft's published source of the C runtime, compiled from `visual-studio-net-2002/Vc7/crt/src`. The other 75 are all in eight files of D3DX that Microsoft built with Intel's compilers, whose bytes Microsoft's compiler cannot give.
 54 of these 56 functions gave the same in every bit; the two versions of `D3DXQuaternionRotationMatrix` differ in the bits of a NaN, in 29 and in 26 of the 200,000 inputs, and in nothing else.
 
 **Whose it is.** The code follows Microsoft's and was worked out from the two programs and from Microsoft's library files; the parts that are libjpeg, libpng and zlib are their makers', with Microsoft's changes, part of the C runtime is adapted from Microsoft's published source, and 387 functions of the Xbox part rest on an outside decompilation of the same libraries in another game. No rights to any of that are claimed or given here.

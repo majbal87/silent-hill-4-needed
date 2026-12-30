@@ -12,11 +12,11 @@ python3 -I tools/link/complete.py
 ```
 All of them end with exit status 0. (Beside them stands the test of the eight files in `pc-by-behaviour/`, `python3 -I libs/pc-by-behaviour/tools/run.py`, which ends with 1 today; its page says why.) A file here that you have changed is not overwritten when you fetch again.
 
-**How far it is** (Dec 27, 2026, by the two judges):
+**How far it is** (by the two judges):
 | Program | Library functions that match by their bytes | The rest |
 |---|---|---|
 | Xbox | 1,820 of 1,820 | nothing. 101,624 bytes of tables are source only in form (below) |
-| PC | 1,067 of 1,142; 218,286 of 228,814 bytes of code | 167 of the 1,067 are Microsoft's own published source of the C runtime, only compiled. The other 75 (56 whole functions) are all in eight files of D3DX that Microsoft built with Intel's compilers. They are written and proven by behaviour, not by bytes: [pc-by-behaviour/README.md](pc-by-behaviour/README.md) |
+| PC | 1,067 of 1,142; 218,286 of 228,814 bytes of code | 167 of the 1,067 are Microsoft's own published source of the C runtime, only compiled. The other 75 (56 whole functions) are all in eight files of D3DX that Microsoft built with Intel's compilers. They are written and tested by behaviour, not proven by bytes: [pc-by-behaviour/README.md](pc-by-behaviour/README.md) |
 
 Paths on these pages that begin with `../` are seen from this folder, so they lead into the game's repository. What stands under `../work/` is made by the tools, or was a working file that is in neither repository.
 
@@ -42,8 +42,7 @@ Paths on these pages that begin with `../` are seen from this folder, so they le
 ## Where the text comes from
 - **From the program's bytes:** most of XMV, D3D8 and DSOUND, Microsoft's own part of D3DX8, XGRAPHC, and parts of the others.
 - **From the reference: 387 functions.** The reference is an outside decompilation, that of Jet Set Radio Future (2Jet2Set/Jet2Decomp). It has the same libraries in an older version (4134; ours is 5849). These functions were written from it, some as its text stood, some changed, three of XPP anew with it beside them: XAPILIB 66, XPP 167, DSOUND 118, D3D8 34, XGRAPHC 2. So were headers with types, names and layouts, on which later functions stand. **[from-reference.tsv](from-reference.tsv) names every source file**; each says it in its first lines too (`XMV/convert.c`, which has two names from it, at the names).
-  - By its own pages the reference took names and layouts from the records in the debug library of Microsoft's Xbox kit 4361. So such names stand here, at second hand, though the kit itself was not used.
-  - It also has comments that no program holds (a bug's number, a person's name). They suggest that parts of it were made from Microsoft's unpublished source; that is an inference, not proven. Such comments had come into `XPP/usb.h` and four functions of XPP. They were taken out, and the comments there are our own. The code under them stayed.
+  - By its own pages the reference took names and layouts from the records in the debug library of Microsoft's Xbox kit 4361, so such names stand here at second hand.
 - **From Microsoft's published source of the C runtime: a large part of LIBCMT,** adapted (Visual C++ 7.0, `crt/src`). 2,379 of its 5,759 longer lines (more than twelve signs) stand there word for word; `memmove.asm`, `qsort.c` and `output.inl` nearly whole. Each such file names the file it follows and has its copyright line. What the published source does not have (the numbers to and from text, the x87 routines, exceptions) is written from the program. `convertutf.c` is not Microsoft's: its tables are those of the public ConvertUTF.c by Unicode, Inc., whose notice is not at hand.
 - **From public libraries: about two thirds of D3DX8** (libjpeg 6a, libpng 1.0.5, zlib 1.1.4), changed where D3DX differs; each file says so.
 - **Written by a script out of the program, as numbers: 101,624 bytes of data in DSOUND.** `hrtffilters.cpp` (71,104: the measured filters of the ears), `epdspimage.cpp` (29,036) and `gpdspimage.cpp` (1,484: the programs of the sound chip's two processors). They compile to the right bytes, but they are not written again as source.
@@ -53,7 +52,7 @@ Paths on these pages that begin with `../` are seen from this folder, so they le
 - **an open table of the numbers in `.XTLID`** (XboxDev/xtlid). The program's section `.XTLID` has a number and an address for 155 places, and no name. The table turns the numbers into names. Nobody says how it was made;
 - **an open set of byte patterns** (XbSymbolDatabase of the project Cxbx-Reloaded), and Ghidra's own patterns for the runtime. A pattern fits or not; that its name is right is not proven;
 - the reference (above);
-- general knowledge: the registers and commands of the graphics chip, with no source noted;
+- general knowledge: the registers and commands of the graphics chip;
 - us, for all others. Those are marked as ours.
 
 `../work/xbox/libnames.tsv` says for each name of the second and third kind which of the two gave it (`xtlid`, `signature`); more on both: `../docs/xbox/library-names.md`.

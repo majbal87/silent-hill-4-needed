@@ -1,6 +1,6 @@
 # What is worded for the bytes in the Xbox library sources
 
-Dec 27, 2026. For whoever asks: "How many of the library functions that match are natural source, and how many only give the right bytes? And what is assembly?" The same page about the game's own part: `docs/xbox/forms-for-the-bytes.md` in the game's repository.
+For whoever asks: "How many of the library functions that match are natural source, and how many only give the right bytes? And what is assembly?" The same page about the game's own part: `docs/xbox/forms-for-the-bytes.md` in the game's repository.
 
 A function *matches* when the compiler of 2003 turns our text into the same bytes as the program. Often several wordings would do. Sometimes only one does, and it is odd. The full list, one line for each function, helper or file: [forms-for-the-bytes.tsv](forms-for-the-bytes.tsv). At the place itself a comment says so, mostly with the words "for the compiler and our guess".
 

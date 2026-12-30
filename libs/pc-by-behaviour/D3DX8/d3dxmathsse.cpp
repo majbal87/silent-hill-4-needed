@@ -1,4 +1,4 @@
-/* d3dxmathsse.cpp: vectors, planes and matrices for processors with SSE. Written anew from the library's code; proven by behaviour, not by bytes (../README.md). What stands here the program has only once, and uses it on
+/* d3dxmathsse.cpp: vectors, planes and matrices for processors with SSE. Written anew from the library's code; tested by behaviour, not proven by bytes (../README.md). What stands here the program has only once, and uses it on
  * processors with SSE2 too; the rest is in d3dxmath_both.inl. The names of the functions, of their parameters and of the constants are the library's or the SDK's, all others are ours. The member also has a
  * sse_D3DXVec2Normalize, sse_D3DXMatrixRotationX, sse_D3DXMatrixRotationY and sse_D3DXColorAdjustSaturation; the program does not have them, and they are not here. */
 #include "ssevec.h"

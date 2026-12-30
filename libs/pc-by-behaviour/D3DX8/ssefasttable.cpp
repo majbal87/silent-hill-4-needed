@@ -1,5 +1,5 @@
 /* ssefasttable.cpp: puts the functions for SSE into the table through which D3DX's mathematics is called (libs/pc/D3DX8/math/d3dxmath.h). D3DXCpuOptimizations calls it on a processor with SSE but without SSE2. Written anew
- * from the library's code; proven by behaviour, not by bytes (../README.md). */
+ * from the library's code; tested by behaviour, not proven by bytes (../README.md). */
 #include "d3dxmath.h"
 
 #define SSE(name)   sse_##name

@@ -1,5 +1,5 @@
 """Does the judge see errors? Plants one error at a time into a copy of libs/tools/sample/ and looks whether judge.py names it.
-The sample is libs/xbox/ as it was on Dec 26, 2026 (40 functions and 2 variables, which all match, with their lists). It stays as it is while the real sources grow, so this proof does not depend on them.
+The sample is an early state of libs/xbox/ (40 functions and 2 variables, which all match, with their lists). It stays as it is while the real sources grow, so this proof does not depend on them.
   python3 -I libs/tools/prove_judge.py [words of a plant ...]        without words: all of them, three to four minutes
   ... --judge <file>                                                 another judge in place of libs/tools/judge.py: one that is being changed, before it takes the old one's place. It must lie in libs/tools/,
                                                                      because a judge finds the project two folders above itself

@@ -217,8 +217,8 @@ D3DX8	pngrio.obj	2	103	3	142	C++ 9178	public libpng; Xbox png/pngrio.cpp
 D3DX8	png.obj	7	299	1	8	C++ 9178	public libpng; Xbox png/png.cpp
 D3DX8	init.obj	0	0	2	32	C 9178	here D3DX8/core/init.c
 D3DX8	dxtn.obj	18	7092	18	300	C++ 9178	here D3DX8/tex/dxtn.cpp (to begin with: Xbox tex/dxtn.cpp)
-D3DX8	ssefasttable.obj	1	272	0	0	Intel C++ 4.5	none that gives these bytes: made by Intel's compiler. Written, and proven by behaviour, in libs/pc-by-behaviour/D3DX8/ssefasttable.cpp
-D3DX8	ssefasttable2.obj	1	272	0	0	Intel C++ W2.0	none that gives these bytes: made by Intel's compiler. Written, and proven by behaviour, in libs/pc-by-behaviour/D3DX8/ssefasttable2.cpp
+D3DX8	ssefasttable.obj	1	272	0	0	Intel C++ 4.5	none that gives these bytes: made by Intel's compiler. Written, and tested by behaviour, in libs/pc-by-behaviour/D3DX8/ssefasttable.cpp
+D3DX8	ssefasttable2.obj	1	272	0	0	Intel C++ W2.0	none that gives these bytes: made by Intel's compiler. Written, and tested by behaviour, in libs/pc-by-behaviour/D3DX8/ssefasttable2.cpp
 D3DX8	d3dxmathx3d.obj	2	763	38	314	C++ 9178	here D3DX8/math/d3dxmathx3d.cpp
 D3DX8	d3dxmathx86.obj	9	1176	3	4104	C++ 9178	here D3DX8/math/d3dxmathx86.cpp
 D3DX8	cd3dxtext.obj	0	0	1	4	C++ 9178	here D3DX8/text/cd3dxtext.cpp
@@ -232,10 +232,10 @@ D3DX8	inflate.obj	5	1248	5	107	C++ 9178	public zlib; Xbox zlib/inflate.cpp
 D3DX8	pngmem.obj	6	242	1	14	C++ 9178	here D3DX8/png/pngmem.cpp (to begin with: public libpng, Xbox png/pngmem.cpp)
 D3DX8	pngrutil.obj	17	4872	49	1214	C++ 9178	public libpng; Xbox png/pngrutil.cpp
 D3DX8	crc32.obj	1	265	1	1024	C++ 9178	public zlib; Xbox zlib/crc32.cpp
-D3DX8	d3dxmathsse.obj	32	4224	47	704	Intel C++ 4.5	none that gives these bytes: made by Intel's compiler. Written, and proven by behaviour, in libs/pc-by-behaviour/D3DX8/d3dxmathsse.cpp
-D3DX8	d3dxquatsse.obj	7	912	19	224	Intel C++ 4.5	none that gives these bytes: made by Intel's compiler. Written, and proven by behaviour, in libs/pc-by-behaviour/D3DX8/d3dxquatsse.cpp
-D3DX8	d3dxmathsse2.obj	28	3280	31	480	Intel C++ W2.0	none that gives these bytes: made by Intel's compiler. Written, and proven by behaviour, in libs/pc-by-behaviour/D3DX8/d3dxmathsse2.cpp
-D3DX8	d3dxquatsse2.obj	3	496	17	192	Intel C++ W2.0	none that gives these bytes: made by Intel's compiler. Written, and proven by behaviour, in libs/pc-by-behaviour/D3DX8/d3dxquatsse2.cpp
+D3DX8	d3dxmathsse.obj	32	4224	47	704	Intel C++ 4.5	none that gives these bytes: made by Intel's compiler. Written, and tested by behaviour, in libs/pc-by-behaviour/D3DX8/d3dxmathsse.cpp
+D3DX8	d3dxquatsse.obj	7	912	19	224	Intel C++ 4.5	none that gives these bytes: made by Intel's compiler. Written, and tested by behaviour, in libs/pc-by-behaviour/D3DX8/d3dxquatsse.cpp
+D3DX8	d3dxmathsse2.obj	28	3280	31	480	Intel C++ W2.0	none that gives these bytes: made by Intel's compiler. Written, and tested by behaviour, in libs/pc-by-behaviour/D3DX8/d3dxmathsse2.cpp
+D3DX8	d3dxquatsse2.obj	3	496	17	192	Intel C++ W2.0	none that gives these bytes: made by Intel's compiler. Written, and tested by behaviour, in libs/pc-by-behaviour/D3DX8/d3dxquatsse2.cpp
 D3DX8	x3d_quat.obj	14	5482	1	8	C++ 9178	here D3DX8/math/x3d_quat.cpp
 D3DX8	x3d_matx.obj	22	15792	0	0	C++ 9178	here D3DX8/math/x3d_matx.cpp
 D3DX8	x3d_vec3.obj	12	2750	0	0	C++ 9178	here D3DX8/math/x3d_vec3.cpp
@@ -257,8 +257,8 @@ D3DX8	jquant1.obj	13	2566	2	268	C++ 9178	public jpeg-6a; Xbox jpeg/jquant1.cpp
 D3DX8	infblock.obj	4	2247	5	186	C++ 9178	here D3DX8/zlib/infblock.cpp (to begin with: public zlib, Xbox zlib/infblock.cpp)
 D3DX8	adler32.obj	1	281	0	0	C++ 9178	public zlib; Xbox zlib/adler32.cpp
 D3DX8	zutil.obj	1	16	8	140	C++ 9178	here D3DX8/zlib/zutil.cpp (to begin with: public zlib, Xbox zlib/zutil.cpp)
-D3DX8	d3dxtrigsse.obj	1	496	93	1504	Intel C++ 4.5	none that gives these bytes: made by Intel's compiler. Written, and proven by behaviour, in libs/pc-by-behaviour/D3DX8/d3dxtrigsse.cpp
-D3DX8	d3dxtrigsse2.obj	2	576	80	1312	Intel C++ W2.0	none that gives these bytes: made by Intel's compiler. Written, and proven by behaviour, in libs/pc-by-behaviour/D3DX8/d3dxtrigsse2.cpp
+D3DX8	d3dxtrigsse.obj	1	496	93	1504	Intel C++ 4.5	none that gives these bytes: made by Intel's compiler. Written, and tested by behaviour, in libs/pc-by-behaviour/D3DX8/d3dxtrigsse.cpp
+D3DX8	d3dxtrigsse2.obj	2	576	80	1312	Intel C++ W2.0	none that gives these bytes: made by Intel's compiler. Written, and tested by behaviour, in libs/pc-by-behaviour/D3DX8/d3dxtrigsse2.cpp
 D3DX8	math.obj	19	3256	61	344	ML 6 8444	here D3DX8/math/math.asm
 D3DX8	jidctred.obj	3	1296	0	0	C++ 9178	public jpeg-6a; Xbox jpeg/jidctred.cpp
 D3DX8	jidctint.obj	1	76	0	0	C++ 9178	public jpeg-6a; Xbox jpeg/jidctint.cpp

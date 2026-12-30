@@ -1,4 +1,4 @@
-/* d3dxquatsse.cpp: quaternions for processors with SSE. Written anew from the library's code; proven by behaviour, not by bytes (../README.md). The names of the functions and of the constants are the library's (without the
+/* d3dxquatsse.cpp: quaternions for processors with SSE. Written anew from the library's code; tested by behaviour, not proven by bytes (../README.md). The names of the functions and of the constants are the library's (without the
  * numbers that Intel's compiler hangs on the constants), all others are ours. */
 #include "ssevec.h"
 #include <math.h>

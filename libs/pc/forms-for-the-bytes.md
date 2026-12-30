@@ -1,6 +1,6 @@
 # What is worded for the bytes in the PC library sources
 
-Dec 27, 2026. For whoever asks: "How many of the library functions that match are natural source, and how many only give the right bytes? And what is assembly?" The same page for the Xbox: `../xbox/forms-for-the-bytes.md`.
+For whoever asks: "How many of the library functions that match are natural source, and how many only give the right bytes? And what is assembly?" The same page for the Xbox: `../xbox/forms-for-the-bytes.md`.
 
 A function *matches* when the compiler turns our text into the same bytes as Microsoft's library and the program have. Often several wordings would do. Sometimes only one does, and it is odd. The full list, one line for each place: [forms-for-the-bytes.tsv](forms-for-the-bytes.tsv). At the place itself a comment says so.
 

@@ -1,8 +1,8 @@
-# The eight members of D3DX that Intel's compilers made: proven by behaviour, not by bytes
+# The eight members of D3DX that Intel's compilers made: tested by behaviour, not proven by bytes
 
 **What this is.** Everything else in `libs/pc` is judged by its bytes. These files cannot be. Eight members of `d3dx8.lib` (D3DX's mathematics for processors with SSE and SSE2) were made by two compilers of Intel, 4.5 and "Special Edition W2.0", as the objects say. Neither is at hand, and Microsoft's compiler gives other bytes. So these sources do what Microsoft's functions do, but they do not give their bytes. They stand apart from `libs/pc` for that reason: `libs/tools/judge_pc.py` does not see them, and its totals do not count them. In the program that equals the original byte for byte these eight members are Microsoft's.
 
-**What "proven by behaviour" means here.** Microsoft's function, taken out of `d3dx8.lib`, and ours, compiled with the project's compiler, stand in one test program. Both are called with the same inputs at the same addresses, and afterwards every bit of the memory around must be equal, and so must what they return. That is no proof for all inputs: it says that among so many inputs, chosen to be hard, no difference was found.
+**What "tested by behaviour" means here.** Microsoft's function, taken out of `d3dx8.lib`, and ours, compiled with the project's compiler, stand in one test program. Both are called with the same inputs at the same addresses, and afterwards every bit of the memory around must be equal, and so must what they return. That is no proof for all inputs: it says that among so many inputs, chosen to be hard, no difference was found.
 
 ## Files
 | | |

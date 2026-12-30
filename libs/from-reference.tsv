@@ -8,7 +8,7 @@
 # LIBCMT: no text. Some names came from the reference's list of functions; at most four names have no other source (LIBCMT/places.tsv names them). D3DX8: nothing, the reference has no such library.
 # Not counted: functions written later. They are written from the program, but they stand on the headers below, whose names and layouts are the reference's.
 # what of it: text (functions began as the reference's text, as it was or changed), form (written anew with the reference's function beside it), names (of types, members, numbers), layouts (which member lies where; the judge has proved those that a matching function uses)
-# functions, bytes: how many functions of the file rest on it, and how long they are. functions in the file: all that the judge found equal there on Dec 26, 2026
+# functions, bytes: how many functions of the file rest on it, and how long they are. functions in the file: all that the judge found equal there when this list was made
 library	file	what of it	functions	bytes	functions in the file	note
 D3D8	D3D8/clear.cpp	text	1	1000	1	
 D3D8	D3D8/d3d8types.h	names	0	0	0	
@@ -75,7 +75,7 @@ XPP	XPP/schedule.cpp	text	7	1232	7
 XPP	XPP/transfer.cpp	text	13	1510	13	
 XPP	XPP/tree.cpp	text	1	163	1	
 XPP	XPP/typeinfo.cpp	form	2	98	2	written anew; the head names the reference's file
-XPP	XPP/usb.h	types, names, layouts, macros	0	0	0	until Dec 26, 2026 it also had comments that were not ours and macros that nothing uses; both are out
+XPP	XPP/usb.h	types, names, layouts, macros	0	0	0	
 XPP	XPP/usbd.cpp	text	6	441	7	
 XPP	XPP/usbdev.cpp	text	19	1252	19	
 XPP	XPP/usbinit.cpp	text	4	910	4	

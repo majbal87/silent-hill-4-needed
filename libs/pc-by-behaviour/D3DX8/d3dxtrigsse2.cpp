@@ -1,4 +1,4 @@
-/* d3dxtrigsse2.cpp: sines and cosines for processors with SSE2: four angles at once, and one. Written anew from the library's code; proven by behaviour, not by bytes (../README.md). The names of the functions and those of
+/* d3dxtrigsse2.cpp: sines and cosines for processors with SSE2: four angles at once, and one. Written anew from the library's code; tested by behaviour, not proven by bytes (../README.md). The names of the functions and those of
  * the constants (without the numbers that Intel's compiler hangs on them) are the library's, but for SINCOS0 to SINCOS4 and MMSPI; all others are ours. The member also has a sse2_atan2; the program does not have it, and it is not here. */
 #include "ssevec.h"
 #include <emmintrin.h>
